@@ -121,8 +121,12 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "description": "适用于本站 OutlineSave 付费购买与使用的服务条款。"
     },
     "refund.html": {
-      "title": "退款政策 – OutlineSave",
-      "description": "通过 Paddle 在本站完成的符合条件的 OutlineSave 数字购买之退款政策。"
+      "title": "退款政策 – Wisteria Software",
+      "description": "通过 Paddle 申请退款的资格和方式，以及此前购买的退款权益。"
+    },
+    "refund-previous.html": {
+      "title": "旧版退款政策 – OutlineSave",
+      "description": "通过 Paddle 完成的数字购买所适用的旧版退款政策。"
     },
     "outlinesave.html": {
       "title": "OutlineSave – AI 对话目录、标记与 HTML/PDF 导出",
@@ -389,7 +393,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m016": "5. 数字交付",
       "m017": "产品以电子方式交付。许可密钥在购买成功后通过邮件发送。不寄送实体商品。",
       "m018": "6. 退款",
-      "m019": "退款请求按照我们的退款政策处理。详情请参阅退款政策页面。",
+      "m019": "退款申请由我们的授权经销商及交易商户 Paddle 处理。有关退款资格、申请方式以及适用于该笔购买的政策版本，请参阅<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
       "m020": "7. 责任限制",
       "m021": "产品按「现状」提供，不作任何明示或暗示担保。Wisteria Software Ltd. 不对因使用产品而产生的间接、附带或后果性损害承担责任。",
       "m022": "8. 变更",
@@ -399,6 +403,22 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "refund": {
       "m001": "退款政策",
+      "m002": "Wisteria Software · <time datetime=\"2026-12-30T00:00:00+08:00\">2026 年 12 月 30 日 00:00（北京时间，UTC+8）</time>起生效",
+      "m003": "1. 生效日期与此前订单",
+      "m004": "生效前完成的订单继续适用<a href=\"refund-previous.html?lang=zh-CN\">旧版退款政策</a>，保留原有的购买后 14 天内全额退款承诺。",
+      "m005": "消费者的法定权利及购买时已获得的退款权益继续保留。",
+      "m006": "2. 退款资格",
+      "m007": "自生效时间起通过 Paddle 在本站完成的数字产品订单，退款资格、期限及条件按消费者所在国家或地区的适用法律及 <a href=\"https://www.paddle.com/legal/refund-policy\">Paddle 官方退款政策</a>执行。",
+      "m008": "所有退款申请均由我们的授权经销商及交易商户 Paddle 处理。",
+      "m009": "3. 如何申请退款",
+      "m010": "如需申请退款，请访问<a href=\"https://paddle.net/\">Paddle 买家支持</a>，或使用 Paddle 收据邮件中的链接。",
+      "m011": "如需退款协助，或已超过适用退款期限并希望申请酌情处理，请联系 Wisteria 客服 <a href=\"mailto:support@wisteriasoftware.uk\">support@wisteriasoftware.uk</a>。经审核获批的退款仍由 Paddle 处理。",
+      "m012": "4. 取消续费与全额退款",
+      "m013": "取消自动续费后，订阅权益保留至已付费周期结束。退款需另行申请。",
+      "m014": "全额退款生效后，对应购买的 OutlineSave Pro 权益终止。其他有效授权及已有本地数据不受影响。"
+    },
+    "refund_previous": {
+      "m001": "旧版退款政策",
       "m002": "OutlineSave",
       "m003": "1. 数字产品",
       "m004": "本退款政策适用于通过 Paddle 在本站完成的符合条件的数字购买。",
@@ -475,7 +495,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "next_title": "免费开始，需要时再升级 Pro",
       "free_note": "免费版可查找全部目录，使用书签与标记，HTML / PDF 每周共用 <span data-free-export-weekly-limit>3</span> 次导出，每周一 00:00 UTC（北京时间 08:00）补满，当周剩余额度不累计。Markdown / JSON 导出不限次数。“用目录继续定位”与直接点击目录适用同一免费跳转额度。Pro 解锁全部目录跳转和不限次 HTML / PDF 导出。",
       "trust": "订阅可随时取消续费，当前付费周期内权益保留。也可选择一次性授权。",
-      "refund_link": "14 天退款政策 <span aria-hidden=\"true\">→</span>",
+      "refund_link": "退款政策 <span aria-hidden=\"true\">→</span>",
       "sales_intro_link": "了解 Outlinesave 的完整功能 <span aria-hidden=\"true\">→</span>"
     },
     "outline_pro": {
@@ -522,7 +542,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
   "redesign_backup": "ChatGPT 标记备份与恢复",
   "redesign_drive": "Google Drive 手动备份",
   "redesign_faq_cancel_q": "取消续费后，还能继续使用吗？",
-  "redesign_faq_cancel_a": "可以。在插件的账户卡中点击“管理订阅”，进入 Paddle 账单页面取消续费。当前付费周期内 PRO 权益保留，到期后才结束。",
+  "redesign_faq_cancel_a": "可以。在插件的账户卡中点击“管理订阅”，进入 Paddle 账单页面取消续费。当前付费周期内 PRO 权益保留，到期后才结束。退款需另行申请。详情见<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
   "redesign_faq_activation_q": "付款后，如何激活？",
   "redesign_faq_activation_a": "付款确认且激活码准备好后，支付成功页会显示激活码，付款邮箱也会收到邮件。在插件内输入即可激活。订阅续费沿用同一激活码，无需每年重新输入。已购买的一年授权和终身授权继续按原规则使用。",
   "redesign_faq_search_q": "为什么查得到，继续定位却需要 PRO？",
@@ -534,7 +554,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
   "redesign_faq_old_q": "已有的一年授权、终身授权还有效吗？",
   "redesign_faq_old_a": "有效。已购买的一年授权和终身授权继续按原规则使用，停止新售不影响原有权益。插件仍保留输入激活码／推广码的入口。",
   "redesign_faq_refund_q": "购买后可以退款吗？",
-  "redesign_faq_refund_a": "购买后适用 14 天退款政策。申请资格及办理方式请查看<a href=\"refund.html\">退款政策</a>。",
+  "redesign_faq_refund_a": "退款资格、期限及申请方式请参阅<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
   "redesign_faq_privacy_q": "对话和备份保存在什么地方？",
   "redesign_faq_privacy_a": "对话内容主要在浏览器本地处理，不上传到 Wisteria 服务器。Google Drive 备份需要连接自己的 Google 账号并手动触发，所选内容直接保存到你自己的 Drive。",
   "redesign_hero": "长对话，直接跳到<br>你要的答案。",
@@ -547,7 +567,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
   "redesign_choose": "按你的使用习惯选择。",
   "redesign_paddle": "Paddle 安全支付",
   "redesign_local": "本地优先",
-  "redesign_refund": "14 天退款政策",
+  "redesign_refund": "退款政策",
   "redesign_payment_details": "付款确认后，在成功页或付款邮箱获取激活码。",
   "redesign_compare": "Free 与 PRO，一眼看懂。",
   "redesign_per_chat": "目录跳转额度按每个聊天计算。",
@@ -625,7 +645,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "hero_subtitle": "搜索 AI 对话目录，快速定位回答，导出可搜索的离线 HTML。",
       "cta_lifetime": "获取终身授权",
       "cta_compare": "比较方案",
-      "hero_note": "7 天 Pro 试用 · 14 天退款 · 一次性付款 · 非订阅",
+      "hero_note": "7 天 Pro 试用 · 退款政策 · 一次性付款 · 非订阅",
       "kicker_local": "本地优先",
       "kicker_upload": "不上传聊天内容",
       "kicker_activation": "激活后即可使用",
@@ -667,7 +687,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "trust_private_body": "AI 对话内容保留在浏览器本地。",
       "trust_activation_title": "付款方式由你选择",
       "trust_activation_body": "季度或年度订阅自动续费，终身许可一次付款。取消续费不影响当前已付周期。",
-      "trust_refund_title": "14 天退款政策",
+      "trust_refund_title": "退款政策",
       "trust_refund_body": "退款资格和办理方式见退款政策。",
       "faq_title": "常见问题",
       "hero_download": "Chrome 商店下载 ↗",
@@ -713,7 +733,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "faq_subscription_q": "订阅如何续费、取消？旧授权会受影响吗？",
       "faq_subscription_a": "季度和年度订阅均自动续费。可在 Paddle 账单门户取消续费，当前付费周期内 Pro 权益保留；续费沿用同一激活码。终身许可证为一次付款，不自动续费。以前购买的一年授权和终身授权继续按原规则使用。",
       "faq_refund_q": "购买后可以申请退款吗？",
-      "faq_refund_a": "购买后适用 14 天退款政策。申请资格及办理方式请查看<a href=\"refund.html\">退款政策</a>。",
+      "faq_refund_a": "退款资格、期限及申请方式请参阅<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
       "faq_group_payment": "支付与激活",
       "faq_activate_q": "付款后如何激活 Pro？",
       "faq_activate_a": "付款确认且激活码准备好后，支付成功页会显示激活码，付款邮箱也会收到邮件。将短码复制到 OutlineSave 的激活界面，并按扩展显示的状态完成激活。",
