@@ -121,8 +121,8 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "description": "适用于本站 OutlineSave 付费购买与使用的服务条款。"
     },
     "refund.html": {
-      "title": "退款政策 – Wisteria Software",
-      "description": "通过 Paddle 申请退款的资格和方式，以及此前购买的退款权益。"
+      "title": "退款政策 – OutlineSave",
+      "description": "通过 Paddle 在本站完成的符合条件的 OutlineSave 数字购买之退款政策。"
     },
     "refund-previous.html": {
       "title": "旧版退款政策 – OutlineSave",
@@ -393,7 +393,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m016": "5. 数字交付",
       "m017": "产品以电子方式交付。许可密钥在购买成功后通过邮件发送。不寄送实体商品。",
       "m018": "6. 退款",
-      "m019": "退款申请由我们的授权经销商及交易商户 Paddle 处理。有关退款资格、申请方式以及适用于该笔购买的政策版本，请参阅<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
+      "m019": "退款请求按照我们的退款政策处理。详情请参阅<a href=\"refund.html?lang=zh-CN\">退款政策</a>页面。",
       "m020": "7. 责任限制",
       "m021": "产品按「现状」提供，不作任何明示或暗示担保。Wisteria Software Ltd. 不对因使用产品而产生的间接、附带或后果性损害承担责任。",
       "m022": "8. 变更",
@@ -403,19 +403,18 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "refund": {
       "m001": "退款政策",
-      "m002": "Wisteria Software · <time datetime=\"2026-12-30T00:00:00+08:00\">2026 年 12 月 30 日 00:00（北京时间，UTC+8）</time>起生效",
-      "m003": "1. 生效日期与此前订单",
-      "m004": "生效前完成的订单继续适用<a href=\"refund-previous.html?lang=zh-CN\">旧版退款政策</a>，保留原有的购买后 14 天内全额退款承诺。",
-      "m005": "消费者的法定权利及购买时已获得的退款权益继续保留。",
-      "m006": "2. 退款资格",
-      "m007": "自生效时间起通过 Paddle 在本站完成的数字产品订单，退款资格、期限及条件按消费者所在国家或地区的适用法律及 <a href=\"https://www.paddle.com/legal/refund-policy\">Paddle 官方退款政策</a>执行。",
-      "m008": "所有退款申请均由我们的授权经销商及交易商户 Paddle 处理。",
+      "m002": "OutlineSave",
+      "m003": "1. 数字产品",
+      "m004": "本退款政策适用于通过 Paddle 在本站完成的符合条件的数字购买。",
+      "m005": "OutlineSave 为以电子方式交付的数字软件产品，不寄送实体商品。",
+      "m006": "2. 14 天退款政策",
+      "m007": "根据 Paddle 的买家保护标准与适用的消费者法规，客户有权在购买后 14 天内获得全额退款。",
+      "m008": "退款由我们的 Merchant of Record——Paddle 处理。",
       "m009": "3. 如何申请退款",
-      "m010": "如需申请退款，请访问<a href=\"https://paddle.net/\">Paddle 买家支持</a>，或使用 Paddle 收据邮件中的链接。",
-      "m011": "如需退款协助，或已超过适用退款期限并希望申请酌情处理，请联系 Wisteria 客服 <a href=\"mailto:support@wisteriasoftware.uk\">support@wisteriasoftware.uk</a>。经审核获批的退款仍由 Paddle 处理。",
-      "m012": "4. 取消续费与全额退款",
-      "m013": "取消自动续费后，订阅权益保留至已付费周期结束。退款需另行申请。",
-      "m014": "全额退款生效后，对应购买的 OutlineSave Pro 权益终止。其他有效授权及已有本地数据不受影响。"
+      "m010": "如需退款，请直接通过购买收据邮件联系 Paddle，或联系我们的支持团队：",
+      "m011": "<a href=\"mailto:support@wisteriasoftware.uk\">support@wisteriasoftware.uk</a>",
+      "m012": "4. 处理时间",
+      "m013": "获批的退款由 Paddle 处理，到账原支付方式可能需要 5–10 个工作日。"
     },
     "refund_previous": {
       "m001": "旧版退款政策",
@@ -495,7 +494,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "next_title": "免费开始，需要时再升级 Pro",
       "free_note": "免费版可查找全部目录，使用书签与标记，HTML / PDF 每周共用 <span data-free-export-weekly-limit>3</span> 次导出，每周一 00:00 UTC（北京时间 08:00）补满，当周剩余额度不累计。Markdown / JSON 导出不限次数。“用目录继续定位”与直接点击目录适用同一免费跳转额度。Pro 解锁全部目录跳转和不限次 HTML / PDF 导出。",
       "trust": "订阅可随时取消续费，当前付费周期内权益保留。也可选择一次性授权。",
-      "refund_link": "退款政策 <span aria-hidden=\"true\">→</span>",
+      "refund_link": "14 天退款政策 <span aria-hidden=\"true\">→</span>",
       "sales_intro_link": "了解 Outlinesave 的完整功能 <span aria-hidden=\"true\">→</span>"
     },
     "outline_pro": {
@@ -567,7 +566,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
   "redesign_choose": "按你的使用习惯选择。",
   "redesign_paddle": "Paddle 安全支付",
   "redesign_local": "本地优先",
-  "redesign_refund": "退款政策",
+  "redesign_refund": "14 天退款政策",
   "redesign_payment_details": "付款确认后，在成功页或付款邮箱获取激活码。",
   "redesign_compare": "Free 与 PRO，一眼看懂。",
   "redesign_per_chat": "目录跳转额度按每个聊天计算。",
