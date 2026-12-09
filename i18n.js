@@ -293,7 +293,7 @@
       }).join("");
       header.innerHTML = [
         '<div class="nav-wrap">',
-        `<a class="brand" data-i18n-base-href="index.html" href="index.html">${layout.brand || "Wisteria Software"}</a>`,
+        `<a class="brand" data-i18n-base-href="index.html" href="index.html"><img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain"></a>`,
         '<nav aria-label="Primary">',
         '<button type="button" class="nav-link nav-mobile-toggle" data-i18n-key="menu" aria-controls="shared-nav-items" aria-expanded="false">Menu</button>',
         `<div class="nav-items" id="shared-nav-items">${navLinks}</div>`,
