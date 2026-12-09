@@ -62,3 +62,7 @@ body.os-next-shell > footer > p{font-size:16px;line-height:1.65}
 
 #os-next .osx-hero .osx-brand{display:flex;align-items:center;justify-content:center;gap:.12em}
 #os-next .osx-hero .osx-brand-icon{width:1.23em;height:1.23em;flex:none}
+
+#os-next .osx-section-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.15rem 1.2rem;margin:.55rem 0 .75rem;font-size:.94rem;line-height:1.45}
+#os-next .osx-section-links a{display:inline-flex;align-items:center;min-height:32px;color:#6337a2;font-weight:600;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:.07em}
+#os-next .osx-section-links a:hover{color:#3f2070}
