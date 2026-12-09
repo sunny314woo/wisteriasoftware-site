@@ -850,19 +850,19 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "reviewsTitle": "用户怎么说",
       "reviewsCTA": "在 Chrome 应用商店查看评价 ↗",
       "faqTitle": "常见问题",
-      "offlineQuestion": "不用 OutlineSave 或 ChatGPT 了，导出的聊天还能看吗？",
-      "offlineAnswer": "能。导出的 HTML 可以直接离线打开，不用登录或安装插件。目录和书签仍能用，原有排版、代码、公式、流程图和可保存的图片会保留。若生成了配套附件文件夹，请和 HTML 一起保存。",
-      "searchQuestion": "怎么在一段很长的 ChatGPT 对话里找以前的回答？",
-      "searchAnswer": "从目录点回原文，或用关键词搜提问和回答标题。看到重点时可以先加书签、划线或写备注，下次直接找标记。",
-      "partialQuestion": "怎么只保存 ChatGPT 对话里选中的几段？",
-      "partialAnswer": "给想保留的问答加书签，按书签或颜色筛选，再下载筛选后的内容。",
-      "privacyQuestion": "导出会把聊天正文上传吗？",
-      "privacyAnswer": "导出由浏览器处理，OutlineSave 不会把聊天正文发到自己的服务器。原始对话仍由聊天平台处理。",
+      "offlineQuestion": "不装插件，能先看导出的文件长什么样吗？",
+      "offlineAnswer": "可以。在线体验里能直接试目录、搜索和书签。保存到电脑的 HTML，以后不用登录 ChatGPT 或安装 OutlineSave 也能打开。",
+      "privacyQuestion": "导出时，我的聊天会传到你们的服务器吗？",
+      "privacyAnswer": "不会。聊天导出在浏览器里完成，正文不会发到 OutlineSave 的服务器。Google Drive 标注备份需要你主动授权，也不备份完整聊天。",
       "pricingCTA": "查看套餐与价格 ↗",
-      "freeQuestion": "免费版能做什么？",
-      "freeAnswer": "可以搜索完整目录，免费跳转到 ChatGPT 每个聊天的前 <span data-free-directory-limit>100</span> 条一级目录和已加载的内容。HTML 和 PDF 合计每周可免费导出 <span data-free-export-weekly-limit>3</span> 次；Markdown、JSON 导出不限次数。",
+      "freeQuestion": "免费版能用到什么程度？",
+      "freeAnswer": "可以查看和搜索完整目录，免费跳转每段 ChatGPT 聊天的前 <span data-free-directory-limit>100</span> 条一级目录和已加载的内容。HTML 和 PDF 合计每周可免费导出 <span data-free-export-weekly-limit>3</span> 次，Markdown 和 JSON 导出不限次数。",
       "navigationVideoLabel": "目录跳转演示",
-      "exportVideoLabel": "HTML 导出演示"
+      "exportVideoLabel": "HTML 导出演示",
+      "longChatQuestion": "很长的 ChatGPT 对话，能补齐目录、导出整段聊天吗？",
+      "longChatAnswer": "可以。目录会分批补齐，可以搜索提问和回答标题。导出会读取当前聊天中仍可访问的历史消息，不只保存屏幕上这一段。请保持聊天页面打开，直到导出完成；目前不支持一次导出整个账号。",
+      "compatibilityQuestion": "我用 Edge 或 Gemini，也能用吗？",
+      "compatibilityAnswer": "可以。插件支持 Chrome 和 Edge，也支持 ChatGPT、Gemini、Claude、DeepSeek。具体功能因平台而异，例如这里介绍的标注备份针对 ChatGPT。"
     }
   }
 };
