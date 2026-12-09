@@ -59,3 +59,6 @@ body.os-next-shell > footer > p{font-size:16px;line-height:1.65}
 @media (max-width:510px){
   html[lang="zh-Hans"] #os-next h1{word-break:keep-all;font-size:clamp(29px,9vw,35px)}
 }
+
+#os-next .osx-hero .osx-brand{display:flex;align-items:center;justify-content:center;gap:.12em}
+#os-next .osx-hero .osx-brand-icon{width:1.23em;height:1.23em;flex:none}
