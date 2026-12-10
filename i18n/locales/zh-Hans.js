@@ -820,7 +820,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m016": "可以，但需要先在 Chrome 中允许。打开 <code>chrome://extensions</code>，进入 OutlineSave 的“详细信息”，开启“允许在无痕模式下运行”。Chrome 默认会在无痕模式下停用扩展。"
     },
     "outlinesaveNext": {
-      "heroTitle": "ChatGPT 长对话<wbr>完整目录与离线导出",
+      "heroTitle": "ChatGPT 长聊，快速跳转、离线保存",
       "heroSubtitle": "两级目录，快速跳回旧回答。整段聊天，离线保存、随时搜索。",
       "chromeCTA": "添加到 Chrome",
       "edgeCTA": "添加到 Edge",
@@ -829,8 +829,8 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "quickPricing": "定价",
       "platforms": "支持 4 个 AI 平台",
       "navigationImageAlt": "侧边小浮窗",
-      "navigationTitle": "500 多条消息，也能补齐目录",
-      "navigationCopy": "分批补齐两级目录，搜提问或回答标题，直接跳回旧回答。",
+      "navigationTitle": "<span>完整目录</span><span><strong>500+</strong> 条消息</span>",
+      "navigationCopy": "两级目录，快速跳回旧回答，也能按关键词找。",
       "markTitle": "书签、标注和备注",
       "bookmarkTitle": "给问答加书签",
       "bookmarkCopy": "按颜色整理重点。",
@@ -842,13 +842,13 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "noteCopy": "把想法留在原文旁边。",
       "noteImageAlt": "备注输入框",
       "demoCTA": "在线体验导出的 HTML ↗",
-      "exportTitle": "整段导出，不只保存屏幕上这一段",
-      "exportCopy": "页面还没显示、但能读取的历史问答，也会一起保存。可以导出可搜索的离线 HTML，或保存为 PDF。",
+      "exportTitle": "导出整段对话",
+      "exportCopy": "保存为可搜索的离线 HTML 或 PDF；也可导出 Markdown 和 JSON，这两种格式不带目录。",
       "demoURL": "/democn",
       "backupImageAlt": "Google Drive 自动备份开关和立即备份按钮",
-      "backupCTA": "如何设置自动备份 ↗",
-      "backupTitle": "把标注备份到 Google Drive",
-      "backupCopy": "书签、高亮、划线和备注可手动或自动备份。不会备份聊天正文。",
+      "backupCTA": "设置备份 ↗",
+      "backupTitle": "Google Drive 备份",
+      "backupCopy": "自动备份书签和标注，不备份聊天正文。",
       "backupURL": "https://blog.wisteriasoftware.uk/Product-Docs/zh/chatgpt-bookmark-backup-restore/",
       "reviewsTitle": "用户怎么说",
       "reviewsCTA": "在 Chrome 应用商店查看评价 ↗",
@@ -867,7 +867,23 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "longChatQuestion": "很长的 ChatGPT 对话，能补齐目录、导出整段聊天吗？",
       "longChatAnswer": "可以。目录会分批补齐，可以搜索提问和回答标题。导出会读取当前聊天中仍可访问的历史消息，不只保存屏幕上这一段。请保持聊天页面打开，直到导出完成；目前不支持一次导出整个账号。",
       "compatibilityQuestion": "我用 Edge 或 Gemini，也能用吗？",
-      "compatibilityAnswer": "可以。插件支持 Chrome 和 Edge，也支持 ChatGPT、Gemini、Claude、DeepSeek。具体功能因平台而异，例如这里介绍的标注备份针对 ChatGPT。"
+      "compatibilityAnswer": "可以。插件支持 Chrome 和 Edge，也支持 ChatGPT、Gemini、Claude、DeepSeek。具体功能因平台而异，例如这里介绍的标注备份针对 ChatGPT。",
+      "exportDemoCTA": "试用 HTML 演示 ↗",
+      "toolbarAria": "目录工具栏",
+      "toolbarOutline": "目录",
+      "toolbarPrevious": "上一条",
+      "toolbarNext": "下一条",
+      "toolbarSearch": "搜索",
+      "toolbarBookmarks": "标记或筛选",
+      "toolbarExport": "导出",
+      "guidesTitle": "使用指南",
+      "guideMissing": "目录不显示怎么办？",
+      "guideMark": "标记并导出重点回答",
+      "guideBackup": "备份和恢复书签",
+      "guideMissingURL": "https://blog.wisteriasoftware.uk/Product-Docs/zh/chatgpt-long-conversation-outline-incomplete-or-missing/",
+      "guideMarkURL": "https://blog.wisteriasoftware.uk/Outline/outline/bookmarks-and-highlights/",
+      "guideBackupURL": "https://blog.wisteriasoftware.uk/Product-Docs/zh/chatgpt-bookmark-backup-restore/"
+
     }
   }
 };
