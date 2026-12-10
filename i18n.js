@@ -295,9 +295,12 @@
         }).join("");
         return `<div class="nav-menu"><button type="button" class="nav-link nav-disclosure${active}" data-i18n-key="${parentKey}" aria-expanded="false" aria-controls="${id}">${item.label}</button><div id="${id}" class="nav-submenu" hidden>${submenu}</div></div>`;
       }).join("");
+      const headerWordmark = header.hasAttribute("data-company-wordmark")
+        ? '<span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:#30253c;font-size:18px;font-weight:750;letter-spacing:-.35px"><img src="asset/wisteria-header-mark.svg" width="29" height="31" alt="">Wisteria Software</span>'
+        : '<img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain">';
       header.innerHTML = [
         '<div class="nav-wrap">',
-        `<a class="brand" data-i18n-base-href="index.html" href="${sharedPublicHref("index.html")}"><img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain"></a>`,
+        `<a class="brand" data-i18n-base-href="index.html" href="${sharedPublicHref("index.html")}">${headerWordmark}</a>`,
         '<nav aria-label="Primary">',
         '<button type="button" class="nav-link nav-mobile-toggle" data-i18n-key="menu" aria-controls="shared-nav-items" aria-expanded="false">Menu</button>',
         `<div class="nav-items" id="shared-nav-items">${navLinks}</div>`,
