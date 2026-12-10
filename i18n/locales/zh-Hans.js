@@ -574,7 +574,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "redesign_backup": "ChatGPT 标记备份与恢复",
       "redesign_drive": "Google Drive 手动备份",
       "redesign_faq_cancel_q": "取消续费后，还能继续使用吗？",
-      "redesign_faq_cancel_a": "可以。在插件的账户卡中点击“管理订阅”，进入 Paddle 账单页面取消续费。当前付费周期内 PRO 权益保留，到期后才结束。退款需另行申请。详情见<a href=\"refund.html?lang=zh-CN\">退款政策</a>。",
+      "redesign_faq_cancel_a": "可以。在插件的账户卡中点击“管理订阅”，进入 Paddle 账单页面取消续费。当前付费周期内 PRO 权益保留，到期后才结束。退款需另行申请。详情见<a href=\"/refund?lang=zh-CN\">退款政策</a>。",
       "redesign_faq_activation_q": "付款后，如何激活？",
       "redesign_faq_activation_a": "付款确认且激活码准备好后，支付成功页会显示激活码，付款邮箱也会收到邮件。在插件内输入即可激活。订阅续费沿用同一激活码，无需每年重新输入。已购买的一年授权和终身授权继续按原规则使用。",
       "redesign_faq_search_q": "为什么查得到，继续定位却需要 PRO？",

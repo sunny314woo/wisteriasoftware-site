@@ -198,12 +198,18 @@
   }
 
   function hrefFile(anchor) {
-    const href = anchor.getAttribute("href") || "";
+    const href = anchor.dataset.i18nBaseHref || anchor.getAttribute("href") || "";
     return href.split("#")[0].split("?")[0].replace(/^\//, "");
   }
 
   function currentDictionary(language) {
     return dictionaries[language] || {};
+  }
+
+  function sharedPublicHref(href) {
+    const pathname = href.split(/[?#]/, 1)[0];
+    const publicPath = pathname === "index.html" ? "./" : pathname.replace(/\.html$/, "");
+    return publicPath + href.slice(pathname.length);
   }
 
   /**
@@ -248,16 +254,14 @@
    * Side effects: none.
    */
   function localizedHref(href, language) {
-    if (language === defaultLocale) return href;
+    const publicHref = sharedPublicHref(href);
+    if (language === defaultLocale) return publicHref;
     try {
-      const normalizedHref = href.split("#")[0].split("?")[0] === "index.html"
-        ? "/"
-        : href;
-      const url = new URL(normalizedHref, window.location.origin);
+      const url = new URL(publicHref, window.location.origin);
       url.searchParams.set("lang", publicLanguageCode(language));
       return `${url.pathname}${url.search}${url.hash}`;
     } catch (error) {
-      return href;
+      return publicHref;
     }
   }
 
@@ -279,7 +283,7 @@
         const active = isCurrent(item) || children.some(isCurrent) ? " active" : "";
         const parentKey = item.i18nKey || itemPage(item.href);
         if (!children.length) {
-          return `<a class="nav-link${active}" data-i18n-key="${parentKey}" data-i18n-base-href="${item.href}" href="${item.href}">${item.label}</a>`;
+          return `<a class="nav-link${active}" data-i18n-key="${parentKey}" data-i18n-base-href="${item.href}" href="${sharedPublicHref(item.href)}">${item.label}</a>`;
         }
         const id = `shared-nav-submenu-${index}`;
         const submenu = children.map((child) => {
@@ -287,13 +291,13 @@
           const childKey = child.i18nKey || childFile;
           const activeClass = isCurrent(child) ? " active" : "";
           const currentAttribute = childFile === current ? ' aria-current="page"' : "";
-          return `<a class="nav-link nav-submenu-link${activeClass}" data-i18n-key="${childKey}" data-i18n-base-href="${child.href}" href="${child.href}"${currentAttribute}>${child.label}</a>`;
+          return `<a class="nav-link nav-submenu-link${activeClass}" data-i18n-key="${childKey}" data-i18n-base-href="${child.href}" href="${sharedPublicHref(child.href)}"${currentAttribute}>${child.label}</a>`;
         }).join("");
         return `<div class="nav-menu"><button type="button" class="nav-link nav-disclosure${active}" data-i18n-key="${parentKey}" aria-expanded="false" aria-controls="${id}">${item.label}</button><div id="${id}" class="nav-submenu" hidden>${submenu}</div></div>`;
       }).join("");
       header.innerHTML = [
         '<div class="nav-wrap">',
-        `<a class="brand" data-i18n-base-href="index.html" href="index.html"><img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain"></a>`,
+        `<a class="brand" data-i18n-base-href="index.html" href="${sharedPublicHref("index.html")}"><img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain"></a>`,
         '<nav aria-label="Primary">',
         '<button type="button" class="nav-link nav-mobile-toggle" data-i18n-key="menu" aria-controls="shared-nav-items" aria-expanded="false">Menu</button>',
         `<div class="nav-items" id="shared-nav-items">${navLinks}</div>`,
@@ -308,7 +312,7 @@
       const links = groups.map((group) => {
         const items = layout.footer.filter((item) => (item.group || "products") === group.id).map((item) => {
           const keyAttr = item.i18nKey ? ` data-i18n-key="${item.i18nKey}"` : "";
-          return `<li><a${keyAttr} data-i18n-base-href="${item.href}" href="${item.href}">${item.label}</a></li>`;
+          return `<li><a${keyAttr} data-i18n-base-href="${item.href}" href="${sharedPublicHref(item.href)}">${item.label}</a></li>`;
         }).join("");
         return `<div class="footer-group"><h2 data-footer-group="${group.id}">${group.label}</h2><ul role="list">${items}</ul></div>`;
       }).join("");

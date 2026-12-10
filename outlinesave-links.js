@@ -10,8 +10,10 @@
     });
     links.forEach(link => {
       const url = new URL(link.dataset.outlinesaveLink, document.baseURI);
-      if (document.documentElement.dataset.staticLanguage === 'zh-Hans' && /^\/(outlinesave|outline-pro)\.html$/.test(url.pathname)) {
-        url.pathname = '/zh-Hans' + url.pathname;
+      const page = url.pathname.match(/^(\/(?:zh-Hans\/)?(?:outlinesave|outline-pro))(?:\.html)?$/)?.[1];
+      if (page) {
+        const localize = document.documentElement.dataset.staticLanguage === 'zh-Hans' && !page.startsWith('/zh-Hans/');
+        url.pathname = localize ? '/zh-Hans' + page : page;
       }
       url.searchParams.set('lang', document.documentElement.lang === 'zh-Hans' ? 'zh-CN' : 'en');
       if (source) url.searchParams.set('source', source);

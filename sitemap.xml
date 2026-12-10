@@ -16,7 +16,7 @@
     <lastmod>2026-05-02</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/product.html</loc>
+    <loc>https://wisteriasoftware.uk/product</loc>
     <lastmod>2026-04-30</lastmod>
   </url>
   <url>
@@ -34,40 +34,50 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/outline-pro.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro.html" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro.html" />
+    <loc>https://wisteriasoftware.uk/outline-pro</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro" />
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/zh-Hans/outline-pro.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro.html" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro.html" />
+    <loc>https://wisteriasoftware.uk/zh-Hans/outline-pro</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro" />
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/pricing.html</loc>
+    <loc>https://wisteriasoftware.uk/demo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/demo" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/democn" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/demo" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/democn</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/demo" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/democn" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/demo" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/inbox</loc>
     <lastmod>2026-04-30</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/inbox.html</loc>
+    <loc>https://wisteriasoftware.uk/support</loc>
     <lastmod>2026-04-30</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/support.html</loc>
+    <loc>https://wisteriasoftware.uk/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy" />
     <lastmod>2026-04-30</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy.html" />
-    <lastmod>2026-04-30</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow-privacy.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow-privacy</loc>
     <lastmod>2026-07-06</lastmod>
   </url>
   <url>
@@ -79,38 +89,38 @@
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepseek-api-guide.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepseek-api-guide</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/openai-compatible-api-guide.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/openai-compatible-api-guide</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepl-api-guide.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepl-api-guide</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/microsoft-translator-api-guide.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/microsoft-translator-api-guide</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/tencent-cloud-api-guide.html</loc>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/tencent-cloud-api-guide</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/zh-Hans/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy.html" />
+    <loc>https://wisteriasoftware.uk/zh-Hans/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy" />
     <lastmod>2026-05-02</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/terms.html</loc>
+    <loc>https://wisteriasoftware.uk/terms</loc>
     <lastmod>2026-04-30</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/refund.html</loc>
+    <loc>https://wisteriasoftware.uk/refund</loc>
     <lastmod>2026-04-30</lastmod>
   </url>
 </urlset>
