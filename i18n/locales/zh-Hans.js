@@ -855,6 +855,8 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "faqTitle": "常见问题",
       "offlineQuestion": "不装插件，能先看导出的文件长什么样吗？",
       "offlineAnswer": "可以。在线体验里能直接试目录、搜索和书签。保存到电脑的 HTML，以后不用登录 ChatGPT 或安装 OutlineSave 也能打开。",
+      "lifetimeDeviceQuestion": "OutlineSave 终身版可以用几台设备？换电脑怎么办？",
+      "lifetimeDeviceAnswer": "一个终身版激活码支持 3 个浏览器安装。同一台电脑上的 Chrome 和 Edge 分别算一次激活。购买后，激活码会发到你付款时填写的邮箱，请保留这封邮件。重装系统、换电脑或换浏览器，都不用重新购买。重新安装 OutlineSave，用邮件里的原激活码即可。换浏览器时，如果激活名额已用完，系统会自动腾出较久未使用的旧安装名额，不用手动解绑。遇到激活问题，请联系技术支持。",
       "privacyQuestion": "导出时，我的聊天会传到你们的服务器吗？",
       "privacyAnswer": "不会。聊天导出在浏览器里完成，正文不会发到 OutlineSave 的服务器。Google Drive 标注备份需要你主动授权，也不备份完整聊天。",
       "pricingCTA": "查看套餐与价格 ↗",
