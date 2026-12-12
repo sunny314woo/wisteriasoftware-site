@@ -25,7 +25,7 @@
         "url": "https://wisteriasoftware.uk/",
         "email": "support@wisteriasoftware.uk"
       },
-      "dateModified": "2026-10-30"
+      "dateModified": "2026-12-12"
     }
   </script>
   <link rel="stylesheet" href="style.css?v=20261016-navigation" />
@@ -50,7 +50,7 @@
       <p class="subtitle">
         适用于 <strong>Wisteria Software</strong> 产品，包括 <strong>ChatGPT 对话目录、搜索与导出｜OutlineSave</strong>、
         <strong>Inbox Capture</strong> 和 <strong>Inbox Local / Wisteria Inbox</strong><br />
-        <strong>最后更新：</strong>2026 年 10 月 30 日
+        <strong>最后更新：</strong>2026 年 12 月 12 日
       </p>
     </div>
 
@@ -60,8 +60,7 @@
       </p>
       <ul>
         <li><strong>本地处理</strong>：ChatGPT、Gemini、Claude 和 DeepSeek 的对话内容均在您的浏览器本地处理。</li>
-        <li><strong>不上传我们的服务器</strong>：我们不会将聊天内容上传到 Wisteria Software 的服务器。只有当你主动使用 Google Drive
-          备份时，所选导出文件才会直接发送到你自己的 Google Drive。</li>
+        <li><strong>不上传我们的服务器</strong>：我们不会将聊天内容上传到 Wisteria Software 的服务器。只有当你主动使用 Google Drive 备份时，所选导出文件或工作区备份才会直接发送到你自己的 Google Drive。</li>
         <li><strong>无广告追踪</strong>：我们不使用广告追踪器，绝不出售个人数据。</li>
         <li><strong>极简数据收集</strong>：收集激活、计费和客户支持所需的有限信息，以及有限的产品使用统计。</li>
         <li><strong>支付安全</strong>：所有支付均由我们的记录商 (Merchant of Record) <strong>Paddle</strong> 安全处理。</li>
@@ -129,8 +128,12 @@
     </section>
 
     <section>
-      <h2 data-i18n="content.privacy.m028">4. Inbox</h2>
-      <p data-i18n="content.privacy.m029"><strong>Inbox</strong> 是可选下载的本地 AI 对话与知识管理工具，目前仅提供适用于 Apple Silicon（M 系列芯片）Mac 的版本。导出的内容导入后，在你的设备上集中管理，不经过或存储在 Wisteria Software 的服务器上。</p>
+      <h2 data-i18n="content.privacy.m028">4. Inbox Local</h2>
+      <p data-i18n="content.privacy.m029">Inbox Local 是一款可下载的本地 AI 对话和知识管理工具。导入的内容保留在你的本地工作区，除非你主动导出或使用已连接的服务。</p>
+      <p data-i18n="content.privacy.inboxDriveData">如果你选择连接 Google Drive，Inbox Local 会使用 <code>drive.file</code> 权限创建备份文件，并读取或更新由应用创建或由你明确授予访问权限的文件。应用会使用文件名、文件 ID 和备份内容列出备份并恢复你选定的版本。Inbox Local 不申请访问整个云盘的权限。</p>
+      <p data-i18n="content.privacy.inboxDriveStorage">备份可以包含工作区文件夹、已保存的对话、笔记、标签和附件。Inbox Local 将备份从你的设备直接发送到你的 Google Drive。Google 根据其<a href="https://policies.google.com/privacy">隐私政策</a>将备份保存在你的账号中。应用将授权令牌保存在你的设备上，用于连接 Google。Wisteria Software 的服务器不会接收你的云盘文件或授权令牌。</p>
+      <p data-i18n="content.privacy.inboxDriveDisconnect">你可以在 Inbox Local 中断开 Google Drive，也可在<a href="https://myaccount.google.com/connections">Google 账号</a>中撤销连接。在 Inbox Local 断开连接会删除应用保存在本机的令牌。已上传的备份会继续留在你的云盘中，直到你在云盘中删除它们。</p>
+      <p data-i18n="content.privacy.inboxDriveLimitedUse">Inbox Local 使用 Google 用户数据来完成你选择的备份和恢复操作。应用使用和传输从 Google API 获取的信息时，遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括其中的有限使用要求。我们不会出售这些数据，也不会将其用于广告或 AI 模型训练。</p>
     </section>
 
     <section>
@@ -200,7 +203,7 @@
   <footer data-shared-footer></footer>
 
   <script src="i18n/config.js?v=20261016-navigation" defer></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261116-growth-privacy" defer></script>
+  <script src="i18n/locales/zh-Hans.js?v=20261212-inbox-oauth" defer></script>
   <script src="i18n.js?v=20261210-extensionless-urls" defer></script>
   <script src="analytics.js" defer></script>
 </body>

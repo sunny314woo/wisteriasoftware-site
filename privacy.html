@@ -28,7 +28,7 @@
         "url": "https://wisteriasoftware.uk/",
         "email": "support@wisteriasoftware.uk"
       },
-      "dateModified": "2026-10-30"
+      "dateModified": "2026-12-12"
     }
   </script>
 </head>
@@ -45,7 +45,7 @@
       <p class="subtitle" data-i18n="content.privacy.m002">
         For <strong>Wisteria Software</strong> products, including <strong>OutlineSave</strong>,
         <strong>Inbox Capture</strong>, and <strong>Inbox Local / Wisteria Inbox</strong><br>
-        <strong>Last updated:</strong> October 30, 2026
+        <strong>Last updated:</strong> December 12, 2026
       </p>
     </div>
 
@@ -57,7 +57,7 @@
         <li data-i18n="content.privacy.m004"><strong>Local Processing</strong>: ChatGPT, Gemini, Claude, and DeepSeek conversation content is processed locally in your
           browser.</li>
         <li data-i18n="content.privacy.m005"><strong>Not Uploaded to Our Servers</strong>: We do not upload your chats to Wisteria Software servers.
-          When you explicitly use Google Drive backup, the selected export is sent directly to your own Google Drive.</li>
+          If you choose Google Drive backup, the selected export or workspace backup goes directly to your own Google Drive.</li>
         <li data-i18n="content.privacy.m006"><strong>No Advertising Trackers</strong>: We do not use advertising trackers or sell personal data.</li>
         <li data-i18n="content.privacy.m007"><strong>Minimal Data Collection</strong>: We only collect limited information such as email address, license
           status, and payment information for activation, billing, and support, plus limited product usage statistics.</li>
@@ -138,8 +138,12 @@
     </section>
 
     <section>
-      <h2 data-i18n="content.privacy.m028">4. Inbox</h2>
-      <p data-i18n="content.privacy.m029"><strong>Inbox</strong> is an optional, downloadable tool for managing AI conversations and knowledge locally. It is currently available only for Macs with Apple Silicon (M-series chips). Imported exports are managed on your device and are not routed through or stored on Wisteria Software servers.</p>
+      <h2 data-i18n="content.privacy.m028">4. Inbox Local</h2>
+      <p data-i18n="content.privacy.m029">Inbox Local is a downloadable tool for managing AI conversations and knowledge on your device. Imported content stays in your local workspace unless you choose to export it or use a connected service.</p>
+      <p data-i18n="content.privacy.inboxDriveData">If you choose to connect Google Drive, Inbox Local uses the <code>drive.file</code> permission to create backup files and to read or update the files it creates or you explicitly give it access to. It can use file names, IDs and backup contents to list backups and restore the one you select. Inbox Local does not request access to your entire Drive.</p>
+      <p data-i18n="content.privacy.inboxDriveStorage">A backup can include workspace folders, saved conversations, notes, tags and attachments. Inbox Local sends the backup directly from your device to your Google Drive. Google stores it in your account under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. The app keeps authorization tokens on your device to connect to Google. Wisteria Software does not receive your Drive files or authorization tokens on its servers.</p>
+      <p data-i18n="content.privacy.inboxDriveDisconnect">You can disconnect Drive in Inbox Local or remove the connection from your <a href="https://myaccount.google.com/connections">Google Account</a>. Disconnecting in Inbox Local removes its locally stored tokens. Files already backed up remain in your Drive until you delete them there.</p>
+      <p data-i18n="content.privacy.inboxDriveLimitedUse">Inbox Local uses Google user data to provide the backup and restore actions you choose. Its use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. We do not sell this data or use it for advertising or AI model training.</p>
     </section>
 
     <section>
@@ -225,7 +229,7 @@
   <footer data-shared-footer=""></footer>
 
   <script src="i18n/config.js?v=20261016-navigation" defer=""></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261116-growth-privacy" defer=""></script>
+  <script src="i18n/locales/zh-Hans.js?v=20261212-inbox-oauth" defer=""></script>
   <script src="i18n.js?v=20261210-extensionless-urls" defer=""></script>
   <script src="analytics.js" defer=""></script>
 

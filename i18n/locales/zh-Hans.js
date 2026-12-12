@@ -112,6 +112,10 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "title": "Inbox – Wisteria Software",
       "description": "Inbox 帮助你捕捉、整理并回顾 AI 对话、截图与笔记。目前提供适用于 macOS 的 Inbox Local，并以 Inbox Capture 作为浏览器伴侣。"
     },
+    "inbox-terms.html": {
+      "title": "Inbox Local 服务条款 – Wisteria Software",
+      "description": "了解 Inbox Local 的工作区内容、Google Drive 备份和支持条款。"
+    },
     "support.html": {
       "title": "支持 – Wisteria Suite",
       "description": "OutlineSave、Inbox Capture 与适用于 macOS 的 Inbox Local 的支持页面。"
@@ -240,10 +244,10 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "privacy": {
       "m001": "隐私政策",
-      "m002": "适用于 <strong>Wisteria Software</strong> 产品，包括 <strong>OutlineSave</strong>、<strong>Inbox Capture</strong> 和 <strong>Inbox Local / Wisteria Inbox</strong><br /><strong>最后更新：</strong>2026 年 10 月 30 日",
+      "m002": "适用于 <strong>Wisteria Software</strong> 产品，包括 <strong>OutlineSave</strong>、<strong>Inbox Capture</strong> 和 <strong>Inbox Local / Wisteria Inbox</strong><br /><strong>最后更新：</strong>2026 年 12 月 12 日",
       "m003": "<strong>隐私摘要：</strong>",
       "m004": "<strong>本地处理</strong>：ChatGPT、Gemini、Claude 和 DeepSeek 对话内容在你的浏览器本地处理。",
-      "m005": "<strong>不上传我们的服务器</strong>：我们不会将聊天内容上传到 Wisteria Software 的服务器。只有当你主动使用 Google Drive 备份时，所选导出文件才会直接发送到你自己的 Google Drive。",
+      "m005": "<strong>不上传我们的服务器</strong>：我们不会将聊天内容上传到 Wisteria Software 的服务器。只有当你主动使用 Google Drive 备份时，所选导出文件或工作区备份才会直接发送到你自己的 Google Drive。",
       "m006": "<strong>无广告追踪</strong>：我们不使用广告追踪器，也不出售个人数据。",
       "m007": "<strong>极简数据收集</strong>：收集激活、计费和客户支持所需的有限信息，以及有限的产品使用统计。",
       "m008": "<strong>支付安全</strong>：所有支付均由我们的 Merchant of Record <strong>Paddle</strong> 安全处理。",
@@ -268,8 +272,12 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m025": "<strong>Inbox Capture</strong> 用于捕捉用户选定的浏览器内容，并发送到本地 Inbox 工作流。你捕捉的内容主要在你的设备上处理。",
       "m026": "如果启用了本地集成，Inbox Capture 可能会从浏览器连接到同一设备上运行的服务，例如 <code>127.0.0.1</code> 或 <code>localhost</code> 这样的本地端点，以便将捕捉内容传入你的本地 Inbox 环境。",
       "m027": "仅因为你使用本地捕捉流程，我们不会把捕捉的页面内容经由我们的服务器转发。如果未来某项功能引入对捕捉内容的云端处理，该功能应在使用点明确说明。",
-      "m028": "4. Inbox",
-      "m029": "<strong>Inbox</strong> 是可选下载的本地 AI 对话与知识管理工具，目前仅提供适用于 Apple Silicon（M 系列芯片）Mac 的版本。导出的内容导入后，在你的设备上集中管理，不经过或存储在 Wisteria Software 的服务器上。",
+      "m028": "4. Inbox Local",
+      "m029": "Inbox Local 是一款可下载的本地 AI 对话和知识管理工具。导入的内容保留在你的本地工作区，除非你主动导出或使用已连接的服务。",
+      "inboxDriveData": "如果你选择连接 Google Drive，Inbox Local 会使用 <code>drive.file</code> 权限创建备份文件，并读取或更新由应用创建或由你明确授予访问权限的文件。应用会使用文件名、文件 ID 和备份内容列出备份并恢复你选定的版本。Inbox Local 不申请访问整个云盘的权限。",
+      "inboxDriveStorage": "备份可以包含工作区文件夹、已保存的对话、笔记、标签和附件。Inbox Local 将备份从你的设备直接发送到你的 Google Drive。Google 根据其<a href=\"https://policies.google.com/privacy\">隐私政策</a>将备份保存在你的账号中。应用将授权令牌保存在你的设备上，用于连接 Google。Wisteria Software 的服务器不会接收你的云盘文件或授权令牌。",
+      "inboxDriveDisconnect": "你可以在 Inbox Local 中断开 Google Drive，也可在<a href=\"https://myaccount.google.com/connections\">Google 账号</a>中撤销连接。在 Inbox Local 断开连接会删除应用保存在本机的令牌。已上传的备份会继续留在你的云盘中，直到你在云盘中删除它们。",
+      "inboxDriveLimitedUse": "Inbox Local 使用 Google 用户数据来完成你选择的备份和恢复操作。应用使用和传输从 Google API 获取的信息时，遵循 <a href=\"https://developers.google.com/terms/api-services-user-data-policy\">Google API 服务用户数据政策</a>，包括其中的有限使用要求。我们不会出售这些数据，也不会将其用于广告或 AI 模型训练。",
       "m032": "5. 支付、支持和第三方服务",
       "m033": "我们使用选定的第三方服务商来支持支付、托管、内容分发、安全和基础设施运行。",
       "m034": "支付由 <strong>Paddle</strong> 作为 Merchant of Record 处理。Paddle 可能会在其自身隐私与合规框架下处理账单、结账和交易信息。",
@@ -352,7 +360,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m008": "<strong>无广告用途：</strong>我们不出售用户数据，不用于定向广告，也不建立广告画像。"
     },
     "inbox": {
-      "m001": "Inbox",
+      "m001": "Inbox Local",
       "m002": "把 AI 对话变成你真正拥有的知识。",
       "m003": "ChatGPT 与其他 AI 工具里最好的想法不该消失在滚动记录里。Inbox 帮助你捕捉、整理并回顾重要内容，让对话结束后工作仍然有用。",
       "m004": "下载适用于 macOS 的 Inbox Local",
@@ -405,7 +413,23 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m051": "留住 AI 工作流中有用的部分，而不是让它们消失在聊天记录里。",
       "m052": "别再丢掉你用 AI 创造的价值。",
       "m053": "用适用于 macOS 的 Inbox Local 保存、结构化并真正拥有它们。",
-      "m054": "下载适用于 macOS 的 Inbox Local"
+      "m054": "下载适用于 macOS 的 Inbox Local",
+      "driveBackupTitle": "可选的 Google Drive 备份",
+      "driveBackupDescription": "在支持云盘备份的版本中，你可以在 Inbox Local 中连接 Google 账号，将工作区备份到自己的 Google Drive，也可以选择一份备份恢复。你的工作区默认保留在本机。",
+      "privacyLink": "隐私政策",
+      "termsLink": "Inbox Local 服务条款"
+    },
+    "inboxTerms": {
+      "title": "Inbox Local 服务条款",
+      "effective": "自 2026 年 12 月 12 日起生效",
+      "scopeTitle": "关于 Inbox Local",
+      "scope": "Inbox Local 是由 Wisteria Software Ltd. 提供的桌面应用，用于整理 AI 对话、笔记及其他已保存的资料。本条款适用于 Inbox Local 及其可选的 Google Drive 备份功能。",
+      "contentTitle": "你的工作区",
+      "content": "你保留对工作区内容依法享有的权利。请仅使用 Inbox Local 保存和备份你有权处理的资料。你可以自行决定何时连接 Google Drive，以及恢复哪份备份。",
+      "backupTitle": "Google Drive 备份",
+      "backup": "在支持云盘备份的版本中，你可以授权 Inbox Local 在自己的 Google Drive 中创建和管理备份。你的 Google 账号和云盘空间受 <a href=\"https://policies.google.com/terms\">Google 服务条款</a>及账号限制约束。你可随时在 Inbox Local 断开连接，或在 Google 账号中撤销访问权限。断开连接后，仍可在 Google Drive 中管理已有的备份文件。",
+      "rightsTitle": "隐私与支持",
+      "rights": "关于 Inbox Local 的数据处理方式，请参阅我们的<a href=\"/privacy\">隐私政策</a>。如需帮助，请联系 <a href=\"mailto:support@wisteriasoftware.uk\">support@wisteriasoftware.uk</a>。本条款不限制适用法律规定的强制性权利。"
     },
     "terms": {
       "m001": "服务条款",
