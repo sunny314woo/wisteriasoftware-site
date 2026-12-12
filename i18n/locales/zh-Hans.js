@@ -42,7 +42,11 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "terms.html": "服务条款",
       "refund.html": "退款政策"
     },
-    "company": "© 2026 Wisteria Software Ltd.<br />在英格兰和威尔士注册。<br />公司编号：16965144<br />邮箱："
+    "company": {
+      "registration": "在英格兰和威尔士注册。",
+      "number": "公司编号：",
+      "email": "邮箱："
+    }
   },
   "runtime": {
     "paymentSuccess": {

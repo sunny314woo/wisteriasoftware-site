@@ -87,8 +87,12 @@
         { group: "legal", href: "terms.html", label: "Terms of Service" },
         { group: "legal", href: "refund.html", label: "Refund Policy" },
       ],
-      companyHtml:
-        "© 2026 Wisteria Software Ltd.<br />Registered in England and Wales.<br />Company No. 16965144<br />Email: <a href=\"mailto:support@wisteriasoftware.uk\">support@wisteriasoftware.uk</a>",
+      company: {
+        year: 2026,
+        legalName: "Wisteria Software Ltd.",
+        number: "16965144",
+        email: "support@wisteriasoftware.uk",
+      },
     },
     // 【MODIFIED】Legacy path pages are compatibility-only; the official first-stage language model is query/runtime.
     legacyPathPrefixes: ["/zh-Hans"],

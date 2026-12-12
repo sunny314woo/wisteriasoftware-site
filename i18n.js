@@ -127,30 +127,18 @@
     }
   }
 
-  /**
-   * 【MODIFIED】Chooses the initial language without redirecting away from the English default path.
-   * Input priority: query parameter, saved user choice, legacy localized path, browser language, default locale.
-   * Output: locale code.
-   * Side effects: explicit query parameters and legacy path entries are saved so child pages keep the selected language.
-   */
+  // A localized link selects this view. Only the buttons pin a language across visits.
   function preferredLanguage() {
     const queried = queryLanguage();
     if (queried) {
-      saveLanguage(queried, true);
+      if (!document.querySelector("header[data-shared-header]")) saveLanguage(queried, true);
       return queried;
     }
     const staticLanguage = document.documentElement.dataset.staticLanguage;
     if (selectable.has(staticLanguage)) return staticLanguage;
-    const saved = readSavedLanguage();
-    if (supported.has(saved)) return saved;
     const pathLocale = pathLanguage();
-    if (selectable.has(pathLocale) && pathLocale !== defaultLocale) {
-      saveLanguage(pathLocale, true);
-      return pathLocale;
-    }
-    const browserLanguage =
-      navigator.languages && navigator.languages.length ? navigator.languages[0] : navigator.language;
-    return normalizeLanguage(browserLanguage);
+    if (selectable.has(pathLocale) && pathLocale !== defaultLocale) return pathLocale;
+    return readSavedLanguage() || normalizeLanguage(navigator.languages?.[0] || navigator.language);
   }
 
   function rememberOriginalHtml(element) {
@@ -308,9 +296,16 @@
         }).join("");
         return `<div class="footer-group"><h2 data-footer-group="${group.id}">${group.label}</h2><ul role="list">${items}</ul></div>`;
       }).join("");
+      const company = layout.company;
       footer.innerHTML = [
+        '<div class="footer-company">',
+        `<div class="footer-wordmark"><img src="asset/wisteria-header-mark.svg" width="26" height="28" alt="">${layout.brand}</div>`,
+        `<p>© ${company.year} ${company.legalName}<br>`,
+        '<span data-i18n="shared.company.registration">Registered in England and Wales.</span><br>',
+        `<span data-i18n="shared.company.number">Company No. </span>${company.number}<br>`,
+        `<span data-i18n="shared.company.email">Email: </span><a href="mailto:${company.email}">${company.email}</a></p>`,
+        '</div>',
         `<div class="footer-links">${links}</div>`,
-        `<p>${layout.companyHtml || ""}</p>`,
       ].join("");
     }
   }
@@ -332,7 +327,7 @@
       nav.classList.toggle("is-mobile-open", open);
     });
     nav.addEventListener("click", (event) => {
-      if (event.target.closest("a, .language-toggle")) closeAll();
+      if (event.target.closest("a, .language-option")) closeAll();
     });
     document.addEventListener("click", (event) => { if (!nav.contains(event.target)) closeAll(); });
     document.addEventListener("focusin", (event) => {
@@ -399,16 +394,6 @@
       if (!translated) recordMissing("shared.footer", key, language, pageKey());
       anchor.textContent = language !== defaultLocale && translated ? translated : anchor.dataset.i18nOriginalText;
       anchor.setAttribute("href", localizedHref(anchor.dataset.i18nBaseHref || anchor.getAttribute("href") || "", language));
-    });
-
-    document.querySelectorAll("footer > p").forEach((paragraph) => {
-      const mailLink = paragraph.querySelector("a");
-      if (!mailLink) return;
-      rememberOriginalHtml(paragraph);
-      paragraph.innerHTML =
-        language !== defaultLocale && shared.company
-          ? `${shared.company}<a href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a>`
-          : paragraph.dataset.i18nOriginalHtml;
     });
   }
 
@@ -486,96 +471,33 @@
     return languageUrl(language);
   }
 
-  /**
-   * 【MODIFIED】Injects the language selector into the shared navigation.
-   * @param {string} language - Initial active locale.
-   * Output: none.
-   * Side effects: mutates navigation DOM, updates URL query on user selection, writes localStorage through saveLanguage.
-   */
-  function ensureLanguageControl(language) {
+  function ensureLanguageControl() {
     const nav = document.querySelector("header nav");
-    if (!nav || document.querySelector(".language-control")) return;
-
+    if (!nav || nav.querySelector(".language-control")) return;
     const control = document.createElement("div");
     control.className = "language-control";
-
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "language-toggle";
-    button.setAttribute("aria-haspopup", "menu");
-    button.setAttribute("aria-expanded", "false");
-    button.setAttribute("aria-label", "Language");
-    button.innerHTML = [
-      '<span class="language-icon" aria-hidden="true">🌐</span>',
-      '<span class="language-label">Language</span>',
-      '<span class="language-caret" aria-hidden="true">▾</span>',
-    ].join("");
-
-    const menu = document.createElement("ul");
-    menu.className = "language-menu";
-    menu.setAttribute("role", "menu");
-    menu.hidden = true;
-
-    function closeMenu() {
-      menu.hidden = true;
-      button.setAttribute("aria-expanded", "false");
-    }
-
-    selectableLocales.forEach((locale) => {
-      const item = document.createElement("li");
-      item.setAttribute("role", "none");
-
+    control.setAttribute("role", "group");
+    for (const [code, label] of [["zh-Hans", "中"], ["en", "EN"]]) {
       const option = document.createElement("button");
       option.type = "button";
       option.className = "language-option";
-      option.setAttribute("role", "menuitemradio");
-      option.setAttribute("data-language", locale.code);
-      option.textContent = locale.label;
-      option.addEventListener("click", () => {
-        closeMenu();
-        selectLanguage(locale.code);
-      });
-
-      item.append(option);
-      menu.append(item);
-    });
-
-    button.addEventListener("click", () => {
-      const isOpen = button.getAttribute("aria-expanded") === "true";
-      if (isOpen) {
-        closeMenu();
-      } else {
-        menu.hidden = false;
-        button.setAttribute("aria-expanded", "true");
-      }
-    });
-
-    document.addEventListener("click", (event) => {
-      if (!control.contains(event.target)) closeMenu();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu();
-    });
-
-    control.append(button);
-    control.append(menu);
+      option.dataset.language = code;
+      option.lang = code;
+      option.setAttribute("aria-label", localeByCode[code].label);
+      option.textContent = label;
+      option.addEventListener("click", () => selectLanguage(code));
+      control.append(option);
+    }
     nav.append(control);
   }
 
   function syncLanguageControl(language) {
-    const button = document.querySelector(".language-toggle");
-    const label = document.querySelector(".language-label");
-    if (button && label) {
-      const locale = localeByCode[language];
-      label.textContent = language === "zh-Hans" ? "中文" : language === "en" ? "EN" : locale?.label || "Language";
+    const control = document.querySelector("header .language-control");
+    if (!control) return;
+    control.setAttribute("aria-label", language === "zh-Hans" ? "语言" : "Language");
+    for (const option of control.querySelectorAll(".language-option")) {
+      option.setAttribute("aria-pressed", String(option.dataset.language === language));
     }
-
-    document.querySelectorAll(".language-option").forEach((option) => {
-      const isActive = option.getAttribute("data-language") === language;
-      option.classList.toggle("is-active", isActive);
-      option.setAttribute("aria-checked", isActive ? "true" : "false");
-    });
   }
 
   /**
@@ -598,7 +520,7 @@
 
   const initialLanguage = preferredLanguage();
   renderSharedLayout();
-  ensureLanguageControl(initialLanguage);
+  ensureLanguageControl();
   ensureNavigation();
   applyLanguage(initialLanguage);
 
