@@ -1,0 +1,33 @@
+/* Shared, direct links. Keep the language menu and keyboard controls. */
+header[data-shared-header] {z-index:40;background:#fff;box-shadow:0 2px 14px #31294506}
+header[data-shared-header] .nav-wrap {max-width:1120px;min-height:78px;padding:11px 28px;flex-wrap:nowrap;gap:10px;align-items:center}
+header[data-shared-header] .nav-wrap .brand {display:flex;align-items:center;gap:8px;color:#30253c;font-size:20px;letter-spacing:-.025em;font-weight:710;white-space:nowrap;line-height:1.3}
+header[data-shared-header] .brand img {width:32px;height:35px}
+header[data-shared-header] nav,header[data-shared-header] .nav-items {gap:6px;flex-wrap:nowrap}
+header[data-shared-header] .nav-link {padding:9px 16px;min-height:42px;line-height:1.35;font-size:17px;color:#353040;letter-spacing:-.015em;white-space:nowrap;font-weight:580;text-decoration:none;background:none}
+header[data-shared-header] .nav-link:hover,header[data-shared-header] .nav-link.active {color:#6d40a1}
+header[data-shared-header] .nav-link.active {font-weight:700}
+header[data-shared-header] .language-toggle {font-size:15px;background:none;color:#554763;border:0;border-radius:0;padding:5px 0 5px 16px}
+header[data-shared-header] .language-control::before {content:"";height:20px;border-left:1px solid #ded9e5}
+header[data-shared-header] .language-icon,header[data-shared-header] .language-caret {display:none}
+header[data-shared-header] .language-label {display:block}
+@media(max-width:1000px){
+ header[data-shared-header] .nav-link {padding-inline:9px;font-size:16px}
+}
+@media(max-width:850px){
+ header[data-shared-header] .nav-wrap {position:relative;min-height:64px;padding:8px 16px;gap:4px}
+ header[data-shared-header] .nav-wrap .brand {font-size:clamp(14px,3.9vw,16px);gap:5px}
+ header[data-shared-header] .brand img {width:24px;height:26px}
+ header[data-shared-header] .nav-mobile-toggle {display:inline-flex;align-items:center;order:3;justify-content:center;padding-inline:4px}
+ header[data-shared-header] nav {gap:4px}
+ header[data-shared-header] .language-toggle {width:auto;min-height:42px;padding-inline:9px;font-size:14px}
+ header[data-shared-header] .nav-items {display:flex;align-items:center;position:static;box-shadow:none;padding:0;border:0}
+ header[data-shared-header] nav:not(.is-mobile-open) .nav-items a:not([data-i18n-key="pricing.html"]){display:none}
+ header[data-shared-header] .nav-link {padding-inline:5px;font-size:15px}
+ header[data-shared-header] nav.is-mobile-open .nav-items {position:absolute;inset:calc(100% - 4px) 12px auto auto;flex-direction:column;gap:2px;align-items:stretch;padding:8px;min-width:188px;background:white;border:1px solid #e7e2ed;border-radius:13px;box-shadow:0 10px 32px #34214317}
+ header[data-shared-header] nav.is-mobile-open .nav-items a {padding-inline:14px}
+}
+@media(max-width:375px){
+ header[data-shared-header] .nav-wrap {padding-inline:11px}
+ header[data-shared-header] nav:not(.is-mobile-open) .nav-items {display:none}
+}

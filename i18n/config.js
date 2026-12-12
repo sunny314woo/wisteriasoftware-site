@@ -65,24 +65,11 @@
     sharedLayout: {
       brand: "Wisteria Software",
       nav: [
-        {
-          href: "product.html",
-          label: "Products",
-          children: [
-            { href: "outlinesave.html", label: "OutlineSave", activePages: ["outline-pro.html"] },
-            { href: "englishflow/", label: "EnglishFlow" },
-            { href: "inbox.html", label: "Inbox" },
-          ],
-        },
-        {
-          href: "support.html",
-          label: "Help & Support",
-          i18nKey: "help-support",
-          children: [
-            { href: "support.html#help-guides", label: "Help & Guides", i18nKey: "support-help-guides" },
-            { href: "support.html#contact", label: "Contact Support", i18nKey: "support-contact" },
-          ],
-        },
+        { href: "outlinesave.html", label: "OutlineSave" },
+        { href: "demo.html", label: "Demo", i18nKey: "demo", zhHref: "/democn" },
+        { href: "outline-pro.html#pricing", label: "Pricing", i18nKey: "pricing.html" },
+        { href: "https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/", label: "Guides", i18nKey: "guide", zhHref: "https://blog.wisteriasoftware.uk/Outline/outline/getting-started/" },
+        { href: "support.html", label: "Support" },
       ],
       footerGroups: [
         { id: "products", label: "Products" },

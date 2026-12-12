@@ -1,4 +1,3 @@
-/* Faithful implementation of the selected checkmark mockup. */
 .outline-pro-storefront { --pro-ink:#1d1f25; --pro-muted:#535761; --pro-line:#e8e2d9; --pro-accent:#c53e00; color:var(--pro-ink); background:#fffdf9; }
 .op-page { max-width:1120px; margin:auto; padding:24px 28px 42px; }
 .op-page *, .op-mock-dialog * { box-sizing:border-box; }
@@ -6,31 +5,6 @@
 .op-page a { text-underline-offset:4px; }
 .op-page :is(a,button,summary):focus-visible,.op-mock-dialog button:focus-visible { outline:3px solid #c53e00; outline-offset:4px; }
 .op-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
-.op-hero { display:grid; grid-template-columns:1.08fr 1fr; gap:35px; align-items:center; margin-top:0; padding-bottom:32px; }
-.op-eyebrow { color:var(--pro-accent); font-size:21px; font-weight:700; letter-spacing:-.02em; }
-.op-pro-label { display:inline-flex; align-items:center; padding:2px 7px; border:1px solid #d9d3f3; border-radius:5px; font-size:11px; line-height:1.4; }
-.op-hero h1 { margin:18px 0 19px; font-size:clamp(35px,4.4vw,54px); line-height:1.18; letter-spacing:-.04em; }
-.op-lead { font-size:19px; line-height:1.65; color:var(--pro-ink); font-weight:500; }
-.op-hero-link { display:inline-flex; align-items:center; gap:8px; margin-top:20px; font-size:14px; font-weight:600; }
-.op-product-figure { margin:0; min-width:0; }
-.op-product-window { display:grid; grid-template-columns:26% 1fr; overflow:hidden; border:1px solid #e3ddd4; border-radius:14px; background:#fff; box-shadow:0 8px 30px #24202a0b; }
-.op-product-bar { padding:11px 15px; display:flex; align-items:center; gap:5px; border-bottom:1px solid #edf0f5; background:#fafafd; }
-.op-product-bar i { width:6px; height:6px; border:1px solid #c5c8d3; border-radius:50%; }
-.op-product-bar span { margin-left:auto; margin-right:auto; padding-right:25px; color:#757b8b; font-size:10px; }
-.op-product-demo { padding:13px 12px; font-size:12px; min-width:0; }
-.op-demo-toolbar { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
-.op-demo-toolbar strong { font-size:13px; letter-spacing:-.02em; }
-.op-demo-toolbar span { color:#717582; font-size:15px; word-spacing:7px; }
-.op-demo-search { display:flex; justify-content:space-between; border:1px solid #ad9ee4; box-shadow:0 0 0 2px #f6f3ff; padding:7px 10px; border-radius:7px; }
-.op-demo-count { margin:9px 1px!important; color:#717582; font-size:10px; }
-.op-demo-result { padding:7px 9px; background:#f7f7f9; border:1px solid #e9e9ee; border-radius:7px; line-height:1.55; }
-.op-demo-result small { color:#717582; }
-.op-demo-result mark { color:#1c2332; background:#ffeb9d; padding:1px 2px; border-radius:2px; }
-.op-demo-row { display:grid; grid-template-columns:9px 28px 1fr 11px; gap:6px; align-items:center; padding-top:10px; }
-.op-demo-row>span:nth-child(2) { color:#707789; font-variant-numeric:tabular-nums; }
-.op-demo-row>span:nth-child(3) { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.op-demo-row .bookmark { width:8px; height:12px; background:#9681ec; clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%); }
-.op-product-figure figcaption { margin-top:10px; color:#60636e; font-size:13px; text-align:center; }
 .op-pricing { margin-top:0; scroll-margin-top:100px; }
 .op-section-head { display:block; margin-bottom:17px; }
 .op-section-head h2 { font-size:29px; line-height:1.25; font-weight:750; letter-spacing:-.025em; }
@@ -131,11 +105,6 @@
 .op-price-card:not(.op-price-card-recommended) .op-button { min-height:38px; padding:7px 12px; border-color:#343640; font-size:16px; }
 .op-price-card .op-monthly span { display:none; }
 .op-activation-note { margin-top:3px!important; text-align:center; font-size:13px; line-height:1.55; color:#343640; }
-.op-demo-context { overflow:hidden; padding:12px 8px; border-right:1px solid #f0eff3; font-size:12px; }
-.op-demo-context>div { margin-top:30px; filter:blur(3px); }
-.op-demo-context i { display:block; background:#bfc1c6; height:7px; margin:14px 0; width:93%; opacity:.6; }
-.op-demo-context i:nth-child(even) { width:66%; }
-.op-book-illustration { display:block; width:100%; height:auto; max-height:175px; object-fit:contain; }
 .op-search-explainer>div { border-left:1px solid var(--pro-line); padding-left:25px; }
 .op-search-details { margin-top:9px; }
 .op-search-details summary { color:var(--pro-accent); font-weight:650; font-size:16px; cursor:pointer; list-style:none; text-decoration:underline; text-underline-offset:4px; }
@@ -143,11 +112,6 @@
 .op-search-details .op-faq-answer { padding:13px 0 0; font-size:14px; }
 @media(max-width:900px) {
  .op-page { padding-inline:22px; }
- .op-hero { gap:22px; }
- .op-eyebrow { font-size:18px; }
- .op-hero h1 { font-size:43px; }
- .op-lead { font-size:16px; }
- .op-product-demo { font-size:11px; padding:12px 9px; }
  .op-annual-content { grid-template-columns:1.05fr 1fr; gap:4px; }
  .op-price-card-recommended { padding:22px; }
  .op-price-card-recommended .op-monthly strong { font-size:69px; }
@@ -162,11 +126,6 @@
 @media(max-width:620px) {
  .outline-pro-storefront header .brand { font-size:18px; }
  .op-page { padding:22px 18px 35px; }
- .op-hero { grid-template-columns:1fr; gap:20px; padding-bottom:26px; }
- .op-eyebrow { font-size:17px; }
- .op-hero h1 { font-size:37px; margin-block:13px; }
- .op-lead { font-size:16px; }
- .op-product-figure { max-width:430px; width:100%; justify-self:center; }
  .op-section-head h2 { font-size:25px; }
  .op-price-grid { grid-template-columns:1fr; gap:15px; }
  .op-price-card { padding:20px; }
@@ -203,10 +162,7 @@
 .op-price-card-lifetime { padding-block:17px; }
 .op-lifetime-price { margin-top:9px; font-size:42px; line-height:1.1; font-weight:750; letter-spacing:-.04em; }
 .op-lifetime-price strong { font-weight:750; }
-.op-renewal-assurance { margin-top:17px!important; text-align:center; font-size:15px; line-height:1.7; color:#45434a; }
-.op-renewal-assurance strong { color:#262329; font-weight:700; }
 @media(max-width:620px) {
- .op-renewal-assurance { font-size:13px; }
  .op-lifetime-price { font-size:38px; }
 }
 
@@ -217,3 +173,122 @@
 .op-price-alternatives .op-renewal { margin-top:4px; font-size:13px; }
 
 .op-section-head .op-reference-note { margin-top:9px; font-size:14px; line-height:1.6; color:#55515a; }
+
+/* Plan comparison and compact billing terms. */
+.op-page .op-pricing>.op-section-head{text-align:center}
+.op-page #pricing-title{margin:0 0 9px}
+.op-page .reference-usd{text-align:center}
+body.outline-pro-storefront{background:#fffefa;--pro-accent:#be400f;--pro-line:#e6e1da;--pro-muted:#544f53}
+.op-page .op-pricing>.op-section-head{margin:13px auto 29px}
+.op-page #pricing-title{color:#27232b;font-size:clamp(36px,3.65vw,49px);line-height:1.26;letter-spacing:-.04em;font-weight:740}
+.op-page .op-pricing .op-reference-note{font-size:17px;color:#645f64}
+.op-price-grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px}
+.op-price-card{background:#fff;box-shadow:none;border:1px solid #e4ded8;border-radius:16px}
+.op-page .op-price-card-recommended{background:linear-gradient(115deg,#fff4e5 0%,#fff8ef 78%);border-color:#edb48c;padding:28px 32px 30px;box-shadow:0 6px 20px #8c4b1010}
+.op-page .op-price-card-recommended .op-plan-heading{justify-content:space-between;gap:10px;flex-wrap:wrap}
+.op-plan-heading h3{line-height:1.3}
+.op-page .year-saving{color:#9b390d;font-size:16px;line-height:1.5;font-weight:560}
+.op-page .year-saving strong{font-size:1.1em;font-weight:750}
+.op-page .op-annual-content{margin:20px 0 23px;grid-template-columns:1.02fr 1fr;gap:14px}
+.op-page .op-price-card-recommended .op-monthly-caption{font-size:18px}
+.op-page .op-price-card-recommended .op-monthly{margin:2px 0 8px}
+.op-page .op-price-card-recommended .op-monthly strong{font-size:clamp(68px,6.4vw,86px);color:#c6430a}
+.op-page .op-price-card-recommended .op-price-terms{font-size:19px;margin-top:5px!important}
+.op-page .op-price-card-recommended .op-price-terms .op-renewal{color:#55504b;font-size:15px}
+.op-page .op-price-card-recommended .op-plan-features{gap:17px;margin:0;padding:16px 0 16px 25px;border-color:#efd3bb}
+.op-page .op-price-card-recommended .op-button{margin:0;background:#ce440b;border-color:#ce440b;color:white;min-height:55px;font-size:20px;box-shadow:0 3px 8px #bd450c1a}
+.op-page .op-price-card-recommended .op-button:hover{background:#b63b08;border-color:#b63b08}
+.op-price-alternatives{grid-template-rows:auto auto;gap:14px}
+.op-price-alternatives .op-price-card{padding:21px 24px 20px;justify-content:center}
+.op-price-alternatives .op-plan-heading h3{font-size:22px;letter-spacing:-.015em}
+.op-price-alternatives .op-monthly{margin:8px 0 0}
+.op-price-alternatives .op-monthly strong{font-size:36px;letter-spacing:-.04em;color:#2e2931}
+.op-price-alternatives .op-monthly span{display:block;font-size:14px;font-weight:460;color:#635e62}
+.op-price-alternatives .op-quarterly-total,.op-price-alternatives .op-price-terms{margin:6px 0 0!important;color:#59555a;font-size:15px;font-weight:450;line-height:1.55}
+.op-price-alternatives .op-quarterly-total strong{font-size:16px;color:#39343b;font-weight:620}
+.op-price-alternatives .op-price-card.op-price-card-lifetime .op-plan-heading{justify-content:space-between;gap:5px}
+.op-price-alternatives .op-price-card-lifetime .op-plan-heading h3{font-size:20px;font-weight:640}
+.op-price-alternatives .op-lifetime-price{font-size:23px;color:#37323b;margin:0}
+.op-price-alternatives .op-lifetime-price strong{font-weight:630}
+.op-page .op-price-alternatives .op-price-card .op-button-secondary{background:white;border-color:#bdb6b0;color:#37323b;font-size:16px;font-weight:570;margin-top:15px;min-height:40px}
+.op-page .op-price-alternatives .op-price-card .op-button-secondary:hover{background:#fffbf5;border-color:#8e7461}
+.op-page .op-plan-assurance{margin:12px 0 8px;font-weight:560;color:#403941}
+.op-page .op-payment-details,.op-page .reference-usd{margin:2px auto 0!important;font-size:13px;color:#69636b;line-height:1.55}
+.op-page .op-comparison{margin-top:42px}
+.op-page .op-search-details summary{text-decoration:none}
+@media(max-width:980px){
+.op-page .op-price-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px}
+.op-page .op-price-card-recommended{padding:22px}
+.op-page .op-price-card-recommended .op-plan-heading h3{font-size:25px}
+.op-page .op-price-card-recommended .op-plan-features{font-size:14px;gap:12px;padding:12px 0 12px 14px}
+.op-page .op-price-card-recommended .op-monthly strong{font-size:60px}
+.op-page .op-price-card-recommended .op-price-terms{font-size:17px}
+.op-page .year-saving{font-size:14px}
+.op-price-alternatives .op-price-card{padding:19px}
+.op-price-alternatives .op-price-card-lifetime .op-plan-heading h3{font-size:18px}
+.op-price-alternatives .op-lifetime-price{font-size:20px}
+.op-page .op-price-card-recommended .op-monthly-caption{font-size:16px}
+}
+@media(max-width:790px){
+.op-page .op-price-grid{grid-template-columns:minmax(0,1fr)}
+.op-price-alternatives{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+.op-page .op-annual-content{margin:18px 0}
+.op-price-alternatives .op-price-card{justify-content:space-between}
+}
+@media(max-width:620px){
+.op-page .op-pricing>.op-section-head{margin:7px 0 23px}
+.op-page #pricing-title{font-size:clamp(22px,6.4vw,35px);line-height:1.28}
+.op-page .op-pricing .op-reference-note{font-size:14px;margin:8px 0 0}
+.op-page .op-annual-content{gap:8px;margin:17px 0 21px;grid-template-columns:1fr 1fr}
+.op-page .op-price-card-recommended,.op-price-alternatives .op-price-card{padding:20px 18px}
+.op-page .op-price-card-recommended .op-monthly strong{font-size:clamp(43px,13.7vw,60px)}
+.op-page .op-price-card-recommended .op-plan-heading h3{font-size:23px}
+.op-page .op-price-card-recommended .op-plan-features{font-size:13px;gap:10px;padding-left:12px}
+.op-page .op-price-card-recommended .op-plan-features li{gap:5px}
+.op-page .op-price-card-recommended .op-price-terms,.op-page .op-price-card-recommended .op-monthly-caption{font-size:15px}
+.op-page .op-price-card-recommended .op-price-terms .op-renewal,.op-page .year-saving{font-size:13px}
+.op-page .op-price-card-recommended .op-button{min-height:48px;font-size:18px}
+.op-price-alternatives{grid-template-columns:1fr}
+.op-price-alternatives .op-price-card{padding:16px 18px}
+.op-price-alternatives .op-plan-heading h3{font-size:19px}
+.op-price-alternatives .op-monthly strong{font-size:30px}
+.op-price-alternatives .op-quarterly-total,.op-price-alternatives .op-price-terms{font-size:14px}
+.op-page .op-payment-details,.op-page .reference-usd{font-size:12px}
+}
+.op-page #pricing-title,.op-page .op-reference-note{text-wrap:balance}
+.op-page .op-price-card-recommended .op-monthly-caption{margin-top:0!important}
+.op-price-alternatives .op-quarterly-monthly small{font-size:15px;font-weight:500;color:#514c53}
+@media(max-width:380px){.op-page #pricing-title{font-size:6.35vw}}
+@media(max-width:360px){.op-page .op-price-card-recommended .op-plan-heading h3{font-size:20px}.op-page .op-price-card-recommended .op-plan-features{font-size:12px}.op-page .op-price-card-recommended .op-monthly strong{font-size:12.8vw}}
+@media(max-width:620px){html[lang=en] .op-page #pricing-title{font-size:clamp(26px,7.4vw,32px)}.op-page .op-price-card-recommended .op-plan-features li{text-wrap:pretty}}
+@media(max-width:380px){html[lang=en] .op-page .op-price-card-recommended .op-button{font-size:16px;padding-inline:6px}}
+.op-page .plan-cancel{color:#605950;line-height:1.55;font-size:14px;margin:4px 0 0!important;text-wrap:pretty}
+.op-page .op-price-card-recommended .op-price-terms{display:flex;align-items:baseline;flex-wrap:wrap;gap:0;font-size:17px}
+.op-page .op-price-card-recommended .op-price-terms .op-renewal{font-size:15px}
+.op-page .op-price-card-recommended .op-annual-content{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:12px;margin:18px 0 21px}
+.op-page .op-plan-assurance{margin:20px auto 8px}
+.op-page .op-price-alternatives .op-price-card{padding-block:18px}
+.op-page .op-price-alternatives .op-price-card .op-button-secondary{margin-top:12px}
+.op-page .op-price-card-recommended .op-price-terms span:first-child{white-space:nowrap}
+@media(max-width:1100px){
+ .op-page .plan-cancel{font-size:13px}
+ .op-page .op-price-card-recommended .op-plan-features{padding-left:16px;font-size:15px}
+}
+@media(max-width:960px){
+ .op-page .op-price-card-recommended .op-price-terms,.op-page .op-price-card-recommended .op-price-terms .op-renewal{font-size:14px}
+}
+@media(max-width:620px){
+ .op-page .op-price-card-recommended .op-annual-content{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:16px 0 17px;gap:7px}
+ .op-page .op-price-card-recommended .op-plan-features{font-size:13px;padding-left:10px;gap:12px}
+ .op-page .op-price-card-recommended .op-price-terms{display:block}
+ .op-page .op-price-card-recommended .op-price-terms .op-renewal{display:block}
+ .op-page .op-price-card-recommended .plan-cancel{line-height:1.5;font-size:13px}
+ .op-page .op-price-alternatives .op-price-card{padding-block:16px}
+}
+.op-page .op-price-card-recommended .op-price-terms{column-gap:9px}
+.op-page .plan-cancel{text-wrap:balance}
+@media(max-width:620px){
+ .op-page .op-price-card-recommended .op-price-terms{column-gap:8px}
+}
+.op-page .plan-cancel span{display:inline-block;max-width:100%}
+@media(max-width:380px){.op-page .op-price-card-recommended .plan-cancel{font-size:12px;letter-spacing:-.03em}}

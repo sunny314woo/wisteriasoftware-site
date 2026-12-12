@@ -1,96 +1,746 @@
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support – Wisteria Suite</title>
-  <meta name="description" content="Support page for OutlineSave, Inbox Capture, and Inbox Local for macOS.">
-  <link rel="canonical" href="https://wisteriasoftware.uk/support">
-  <link rel="stylesheet" href="style.css?v=20261016-navigation">
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#6d3fcb">
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support – Wisteria Software</title>
+    <meta name="description" content="Support page for OutlineSave, Inbox Capture, and Inbox Local for macOS." />
+    <link rel="canonical" href="https://wisteriasoftware.uk/support" />
+    <link rel="stylesheet" href="style.css?v=20261016-navigation" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#6d3fcb" />
+    <link rel="stylesheet" href="support.css?v=20261212" />
+    <link rel="stylesheet" href="site-header.css?v=20261212">
 </head>
 
-<body>
-  <!-- Header -->
-  <!-- 【MODIFIED】Shared navigation mount: i18n.js renders the homepage-standard navbar here. -->
-  <header data-shared-header=""></header>
+  <body class="company-support">
+    <!-- Header -->
+    <!-- 【MODIFIED】Shared navigation mount: i18n.js renders the homepage-standard navbar here. -->
+    <header data-shared-header=""></header>
 
-  <main>
-    <div class="hero compact-hero">
-      <h1 data-i18n="content.support.m001">Support</h1>
-      <p class="subtitle" data-i18n="content.support.m002">
-        Help and contact information for <strong>OutlineSave</strong>, <strong>Inbox Capture</strong>, and
-        <strong>Inbox Local for macOS</strong>.
-      </p>
-    </div>
-
-    <section>
-      <p data-i18n="content.support.m003">
-        Use this page for installation questions, billing help, release status, and bug reports across Wisteria Suite.
-      </p>
-      <div id="help-guides" class="contact-box">
-        <h2 data-i18n="content.support.m004">Help &amp; Guides</h2>
-        <p data-i18n="content.support.m005">
-          Browse step-by-step tutorials, FAQs, export guides, and troubleshooting in the Wisteria Help Center.
-        </p>
-        <div class="hero-actions">
-          <a class="btn-link primary" href="https://blog.wisteriasoftware.uk/help/" target="_blank" rel="noopener noreferrer" data-i18n="content.support.m006">Browse Help &amp; Guides</a>
+    <main id="help-center">
+      <div class="help-top">
+        <h1 data-i18n="content.support.heading">How can we help?</h1>
+        <div class="help-search">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="10" cy="10" r="7"></circle>
+            <path d="m15 15 6 6"></path>
+          </svg>
+          <input
+            id="help-query"
+            autocomplete="off"
+            type="search"
+            aria-label="Search help"
+            placeholder="Search activation, subscriptions, PDF exports…"
+            data-i18n-aria-label="content.support.queryarialabel"
+            data-i18n-placeholder="content.support.queryplaceholder"
+            data-i18n-attrs="aria-label,placeholder"
+          />
         </div>
-        <div class="support-quick-answers">
-          <h3 data-i18n="content.support.m012">OutlineSave quick answers</h3>
-          <h4 data-i18n="content.support.m013">Do I need a separate OutlineSave account?</h4>
-          <p data-i18n="content.support.m014">
-            No separate OutlineSave account is required. The extension works locally with the current supported AI chat page. If you are not logged in to ChatGPT, its own page display or loading restrictions may affect some extension features.
-          </p>
-          <h4 data-i18n="content.support.m015">Can I use OutlineSave in Incognito mode?</h4>
-          <p data-i18n="content.support.m016">
-            Yes, if you allow it in Chrome. Open <code>chrome://extensions</code>, select OutlineSave’s Details, and enable “Allow in Incognito”. Chrome disables extensions in Incognito by default.
-          </p>
-        </div>
+        <button id="help-jump" type="button">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2" y="4.5" width="20" height="15" rx="3"></rect>
+            <path d="m3 7 9 6 9-6"></path>
+          </svg>
+          <span data-i18n="content.support.jump">Contact support</span>
+        </button>
       </div>
-    </section>
+      <div class="help-layout" id="help-guides">
+        <section
+          class="help-results"
+          aria-label="Frequently asked questions"
+          data-i18n-aria-label="content.support.faqarialabel"
+          data-i18n-attrs="aria-label"
+        >
+          <p role="status" id="result-count" hidden=""></p>
+          <section class="topic">
+            <h2>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="8" cy="9" r="5"></circle>
+                <path d="m12 12 9 9m-5-5 3-3m0 6 3-3"></path>
+              </svg>
+              <span data-i18n="content.support.category0">Purchase and activation</span>
+            </h2>
+            <details open="">
+              <summary>
+                <span data-i18n="content.support.activationQuestion">Where do I enter my activation code?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.activationAnswer">
+                  Once payment is confirmed, copy the code from the confirmation page or the email sent to your checkout
+                  address. Open OutlineSave in the browser toolbar, select Activate and paste the code. Look for Pro to
+                  confirm activation.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#activation"
+                  data-i18n-href="content.support.activationLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.activationLink">See activation steps</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.noEmailQuestion">
+                  I paid but haven’t received the email. What can I do?
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.noEmailAnswer">
+                  Check the payment confirmation page and your spam folder. If payment is still pending, avoid paying
+                  twice. If the code has not arrived after 30 minutes, email support with your checkout email, order
+                  reference and approximate payment time.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.newDeviceQuestion">Do I need to buy again on a new computer?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.newDeviceAnswer">
+                  Use your original code to activate again. A lifetime license covers three browser installations.
+                  Chrome and Edge on one computer count separately. When all slots are taken, the least recently used
+                  installation is released automatically.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#activation"
+                  data-i18n-href="content.support.newDeviceLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.newDeviceLink">Read the activation guide</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+          </section>
+          <section class="topic">
+            <h2>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2.5" y="5" width="19" height="14" rx="3"></rect>
+                <path d="M3 10h18M6 15h4"></path>
+              </svg>
+              <span data-i18n="content.support.category1">Subscriptions and refunds</span>
+            </h2>
+            <details>
+              <summary>
+                <span data-i18n="content.support.billingQuestion">How do I check my renewal date or cancel?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.billingAnswer">
+                  Select the avatar at the top left of the outline to see your license and expiry date. Choose Manage
+                  subscription to cancel renewal in Paddle. Your Pro access continues through the paid term. Lifetime
+                  licenses do not renew.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#manage-subscription"
+                  data-i18n-href="content.support.billingLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.billingLink">View billing instructions</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.refundQuestion">How do I request a refund?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.refundAnswer">
+                  Eligible purchases qualify for a full refund within 14 days of purchase. Contact Paddle through your
+                  receipt email, or send the order reference and checkout email to support. Cancelling renewal does not
+                  request a refund.
+                </p>
+                <a href="/refund?lang=en" data-i18n-href="content.support.refundLinkhref" data-i18n-attrs="href">
+                  <span data-i18n="content.support.refundLink">Read the refund policy</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.freeQuestion">What changes with Pro?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.freeAnswer">
+                  Free lets you search the complete outline and jump to the first 100 top-level entries per ChatGPT chat
+                  and already loaded content. HTML and PDF share three weekly exports. Pro unlocks all outline jumps and
+                  unlimited HTML and PDF exports.
+                </p>
+                <a href="/outline-pro#pricing" data-i18n-href="content.support.freeLinkhref" data-i18n-attrs="href">
+                  <span data-i18n="content.support.freeLink">Compare plans</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+          </section>
+          <section class="topic">
+            <h2>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2.5" y="4" width="19" height="16" rx="3"></rect>
+                <path d="M3 9h18M9 9v11M6 6.5h.1M8.5 6.5h.1"></path>
+              </svg>
+              <span data-i18n="content.support.category2">Installation and navigation</span>
+            </h2>
+            <details>
+              <summary>
+                <span data-i18n="content.support.toolbarQuestion">
+                  I installed the extension. Where is the outline?
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.toolbarAnswer">
+                  Reload your open chat and look for the dot or toolbar on the right. Hover over the dot, then select
+                  the outline icon. If the toolbar is missing, open OutlineSave from the browser’s extensions menu and
+                  turn on the floating toolbar.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#getting-started"
+                  data-i18n-href="content.support.toolbarLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.toolbarLink">See the illustrated guide</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.loadingQuestion">Why is part of a long outline missing?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.loadingAnswer">
+                  Long conversations load in batches. Keep the chat open and look for a Continue loading or Retry
+                  prompt. Clear any bookmark filters if a question is missing.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#outline-loading"
+                  data-i18n-href="content.support.loadingLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.loadingLink">Learn about loading</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.incognitoQuestion">Can I use OutlineSave in Chrome Incognito?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.incognitoAnswer">
+                  Yes. Open the Chrome extensions page and select Details for OutlineSave. Enable Allow in Incognito.
+                  Chrome turns this off by default.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.m013">Do I need a separate OutlineSave account?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.m014">
+                  No separate OutlineSave account is required. The extension works locally with the current supported AI
+                  chat page. If you are not logged in to ChatGPT, its own page display or loading restrictions may
+                  affect some extension features.
+                </p>
+              </div>
+            </details>
+          </section>
+          <section class="topic">
+            <h2>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3H4v16h16V9M14 3h7v7m0-7L10 14"></path>
+              </svg>
+              <span data-i18n="content.support.category3">Exports and backups</span>
+            </h2>
+            <details>
+              <summary>
+                <span data-i18n="content.support.exportQuestion">
+                  How can I export the full chat or just bookmarks?
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.exportAnswer">
+                  Select Download, then Full conversation. To save selected answers, filter by bookmark and choose the
+                  bookmarked range for HTML or PDF. Keep the chat open until the export finishes.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#export"
+                  data-i18n-href="content.support.exportLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.exportLink">See export steps</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.backupQuestion">Do automatic backups include chat text?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.backupAnswer">
+                  Automatic backup is off by default. When enabled, it saves ChatGPT bookmarks and annotations without
+                  chat text or activation codes. Download a local backup before changing devices and choose the saved
+                  file to restore it.
+                </p>
+                <a
+                  href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#backup-restore"
+                  data-i18n-href="content.support.backupLinkhref"
+                  data-i18n-attrs="href"
+                >
+                  <span data-i18n="content.support.backupLink">See backup and restore steps</span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </details>
+          </section>
+          <section class="topic">
+            <h2>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"></path>
+              </svg>
+              <span data-i18n="content.support.category4">Other products</span>
+            </h2>
+            <details>
+              <summary>
+                <span data-i18n="content.support.inboxQuestion">
+                  Where can I get help with Inbox Capture or Inbox Local?
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.inboxAnswer">
+                  For Inbox Capture installation or capture issues, include the browser and extension version. For Inbox
+                  Local for macOS download, setup or startup problems, include your macOS and app versions. Use the
+                  support address on this page.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="content.support.englishFlowQuestion">How can I report an EnglishFlow issue?</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-7-7v14"></path>
+                </svg>
+              </summary>
+              <div class="answer">
+                <p data-i18n="content.support.englishFlowAnswer">
+                  Include the browser, extension version, affected website and steps to reproduce the issue. Remove
+                  private text and API keys from screenshots.
+                </p>
+              </div>
+            </details>
+          </section>
+          <div id="help-empty" hidden="">
+            <h2 data-i18n="content.support.empty">No matching answers</h2>
+            <p data-i18n="content.support.emptyCopy">Try another keyword or contact support directly.</p>
+            <button type="button" id="reset-help" data-i18n="content.support.reset">Show all questions</button>
+          </div>
+        </section>
+        <aside class="help-contact" id="contact">
+          <h2 data-i18n="content.support.contact">Contact support</h2>
+          <p data-i18n="content.support.response">We usually reply in 1–2 business days.</p>
+          <a class="mail-address" href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a>
+          <button id="copy-mail" type="button" data-i18n="content.support.copy">Copy email address</button>
+          <div class="help-info">
+            <h3 data-i18n="content.support.feedback">Send feedback in OutlineSave</h3>
+            <p data-i18n="content.support.instructions0">
+              Click the OutlineSave icon in your browser toolbar and choose Feedback to report a problem or suggest a
+              feature.
+            </p>
+            <p data-i18n="content.support.instructions1">
+              Tell us where you installed it (Chrome Web Store or Microsoft Edge Add-ons), your extension version and
+              what happened.
+            </p>
+            <p data-i18n="content.support.instructions2">
+              Add a screenshot if you can. Leave your email if you’d like a reply.
+            </p>
+            <a
+              href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/#feedback"
+              data-i18n-href="content.support.stepshref"
+              data-i18n-attrs="href"
+            >
+              <span data-i18n="content.support.steps">See feedback instructions</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-6-6 6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+          <nav class="help-resources">
+            <a
+              href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/"
+              data-i18n-href="content.support.resource0href"
+              data-i18n-attrs="href"
+            >
+              <span data-i18n="content.support.resource0">OutlineSave guide</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-6-6 6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="/demo" data-i18n-href="content.support.resource1href" data-i18n-attrs="href">
+              <span data-i18n="content.support.resource1">Explore the HTML demo</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-6-6 6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="https://blog.wisteriasoftware.uk/help/">
+              <span data-i18n="content.support.resource2">Help center</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-6-6 6 6-6 6"></path>
+              </svg>
+            </a>
+          </nav>
+        </aside>
+      </div>
+    </main>
 
-    <section class="product-grid">
-      <article class="product-card">
-        <span class="status-pill available">OutlineSave</span>
-        <p data-i18n="content.support.m007">Installation, activation, billing, refund, and bug-report questions.</p>
-      </article>
-      <article class="product-card">
-        <span class="status-pill available">Inbox Capture</span>
-        <p data-i18n="content.support.m008">Installation, setup, and support questions for the Chrome extension.</p>
-      </article>
-      <article class="product-card">
-        <span class="status-pill download">Inbox Local for macOS</span>
-        <p data-i18n="content.support.m009">Download, setup, and local app issues on Apple Silicon Macs.</p>
-      </article>
-    </section>
+    <!-- Footer (static) -->
+    <!-- Footer -->
+    <!-- 【MODIFIED】Shared footer mount: i18n.js renders the homepage-standard footer here. -->
+    <footer data-shared-footer=""></footer>
+    <script src="i18n/config.js?v=20261212-outlinesave" defer=""></script>
+    <script src="i18n/locales/zh-Hans.js?v=20261212-outlinesave" defer=""></script>
+    <script src="i18n.js?v=20261212-outlinesave" defer=""></script>
+    <script src="analytics.js" defer=""></script>
 
-    <section id="contact" class="contact-box">
-      <h2 data-i18n="content.support.m010">Contact</h2>
-      <p>
-        📧 Email:
-        <a href="mailto:support@wisteriasoftware.uk">
-          support@wisteriasoftware.uk
-        </a>
-      </p>
-      <p class="subtitle" data-i18n="content.support.m011">
-        We usually respond within 1–2 business days.
-      </p>
-    </section>
-  </main>
-
- <!-- Footer (static) -->
-  <!-- Footer -->
-  <!-- 【MODIFIED】Shared footer mount: i18n.js renders the homepage-standard footer here. -->
-  <footer data-shared-footer=""></footer>
-  <script src="i18n/config.js?v=20261016-navigation" defer=""></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261016-navigation" defer=""></script>
-  <script src="i18n.js?v=20261210-extensionless-urls" defer=""></script>
-  <script src="analytics.js" defer=""></script>
-
-
-</body></html>
+    <script defer src="support.js?v=20261212"></script>
+  </body>
+</html>

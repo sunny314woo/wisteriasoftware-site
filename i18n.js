@@ -277,27 +277,16 @@
     if (header && layout.nav) {
       const current = pageKey();
       const itemPage = (href) => href.split("#")[0].split("?")[0].replace(/^\//, "");
-      const isCurrent = (item) => itemPage(item.href) === current || (item.activePages || []).includes(current);
-      const navLinks = layout.nav.map((item, index) => {
-        const children = Array.isArray(item.children) ? item.children : [];
-        const active = isCurrent(item) || children.some(isCurrent) ? " active" : "";
-        const parentKey = item.i18nKey || itemPage(item.href);
-        if (!children.length) {
-          return `<a class="nav-link${active}" data-i18n-key="${parentKey}" data-i18n-base-href="${item.href}" href="${sharedPublicHref(item.href)}">${item.label}</a>`;
-        }
-        const id = `shared-nav-submenu-${index}`;
-        const submenu = children.map((child) => {
-          const childFile = itemPage(child.href);
-          const childKey = child.i18nKey || childFile;
-          const activeClass = isCurrent(child) ? " active" : "";
-          const currentAttribute = childFile === current ? ' aria-current="page"' : "";
-          return `<a class="nav-link nav-submenu-link${activeClass}" data-i18n-key="${childKey}" data-i18n-base-href="${child.href}" href="${sharedPublicHref(child.href)}"${currentAttribute}>${child.label}</a>`;
-        }).join("");
-        return `<div class="nav-menu"><button type="button" class="nav-link nav-disclosure${active}" data-i18n-key="${parentKey}" aria-expanded="false" aria-controls="${id}">${item.label}</button><div id="${id}" class="nav-submenu" hidden>${submenu}</div></div>`;
+      const isCurrent = (item) => itemPage(item.href) === current;
+      const navLinks = layout.nav.map((item) => {
+        const key = item.i18nKey || itemPage(item.href);
+        const currentPage = isCurrent(item) ? ' class="nav-link active" aria-current="page"' : ' class="nav-link"';
+        const alternate = item.zhHref ? ` data-zh-href="${item.zhHref}"` : "";
+        const productLink = ["outline-pro.html", "outlinesave.html"].includes(itemPage(item.href))
+          ? ` data-outlinesave-link="/${sharedPublicHref(item.href)}"` : "";
+        return `<a${currentPage} data-i18n-key="${key}" data-i18n-base-href="${item.href}"${alternate}${productLink} href="${sharedPublicHref(item.href)}">${item.label}</a>`;
       }).join("");
-      const headerWordmark = header.hasAttribute("data-company-wordmark")
-        ? '<span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:#30253c;font-size:18px;font-weight:750;letter-spacing:-.35px"><img src="asset/wisteria-header-mark.svg" width="29" height="31" alt="">Wisteria Software</span>'
-        : '<img src="asset/wisteria-header-floral.svg" width="132" height="36" alt="Wisteria" style="display:block;width:132px;height:36px;object-fit:contain">';
+      const headerWordmark = `<img src="asset/wisteria-header-mark.svg" width="29" height="31" alt=""><span>${layout.brand}</span>`;
       header.innerHTML = [
         '<div class="nav-wrap">',
         `<a class="brand" data-i18n-base-href="index.html" href="${sharedPublicHref("index.html")}">${headerWordmark}</a>`,
@@ -326,19 +315,13 @@
     }
   }
 
-  // Link lists use disclosure buttons, with the same destinations on touch and desktop.
+  // The same list is always available, with a disclosure on small screens.
   function ensureNavigation() {
     const nav = document.querySelector("header nav");
     if (!nav) return;
     const mobileButton = nav.querySelector(".nav-mobile-toggle");
-    const groups = [...nav.querySelectorAll(".nav-menu")];
-    const mobile = window.matchMedia ? window.matchMedia("(max-width: 760px)") : null;
-    function closeGroup(group) {
-      group.querySelector(".nav-disclosure").setAttribute("aria-expanded", "false");
-      group.querySelector(".nav-submenu").hidden = true;
-    }
+    const mobile = window.matchMedia ? window.matchMedia("(max-width: 850px)") : null;
     function closeAll() {
-      groups.forEach(closeGroup);
       nav.classList.remove("is-mobile-open");
       mobileButton.setAttribute("aria-expanded", "false");
     }
@@ -347,15 +330,6 @@
       closeAll();
       mobileButton.setAttribute("aria-expanded", String(open));
       nav.classList.toggle("is-mobile-open", open);
-    });
-    groups.forEach((group) => {
-      const button = group.querySelector(".nav-disclosure");
-      button.addEventListener("click", () => {
-        const open = button.getAttribute("aria-expanded") !== "true";
-        groups.forEach(closeGroup);
-        button.setAttribute("aria-expanded", String(open));
-        group.querySelector(".nav-submenu").hidden = !open;
-      });
     });
     nav.addEventListener("click", (event) => {
       if (event.target.closest("a, .language-toggle")) closeAll();
@@ -366,18 +340,16 @@
     });
     nav.addEventListener("keydown", (event) => {
       if (event.key !== "Escape") return;
-      const group = event.target.closest(".nav-menu");
       const wasMobileOpen = nav.classList.contains("is-mobile-open");
       closeAll();
       if (wasMobileOpen && mobile?.matches) mobileButton.focus();
-      else if (group) group.querySelector(".nav-disclosure").focus();
     });
     if (mobile) mobile.addEventListener("change", () => {
       const focusWasInside = nav.contains(document.activeElement);
       const focusWasToggle = document.activeElement === mobileButton;
       closeAll();
       if (mobile.matches && focusWasInside) mobileButton.focus();
-      else if (!mobile.matches && focusWasToggle) groups[0]?.querySelector(".nav-disclosure").focus();
+      else if (!mobile.matches && focusWasToggle) nav.querySelector(".nav-items a")?.focus();
     });
   }
 
@@ -397,7 +369,12 @@
       const translated = shared.nav && shared.nav[key];
       if (!translated) recordMissing("shared.nav", key, language, pageKey());
       anchor.textContent = language !== defaultLocale && translated ? translated : anchor.dataset.i18nOriginalText;
-      if (anchor.tagName === "A") anchor.setAttribute("href", localizedHref(anchor.dataset.i18nBaseHref || anchor.getAttribute("href") || "", language));
+      if (anchor.tagName === "A") {
+        const base = anchor.dataset.i18nBaseHref || anchor.getAttribute("href") || "";
+        anchor.setAttribute("href", anchor.dataset.zhHref
+          ? (language === "zh-Hans" ? anchor.dataset.zhHref : sharedPublicHref(base))
+          : localizedHref(base, language));
+      }
     });
 
     const brand = document.querySelector("header .brand");
@@ -591,7 +568,7 @@
     const label = document.querySelector(".language-label");
     if (button && label) {
       const locale = localeByCode[language];
-      label.textContent = locale ? locale.label : "Language";
+      label.textContent = language === "zh-Hans" ? "中文" : language === "en" ? "EN" : locale?.label || "Language";
     }
 
     document.querySelectorAll(".language-option").forEach((option) => {
