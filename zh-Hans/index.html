@@ -1,203 +1,354 @@
-<!DOCTYPE html>
-<html lang="zh-Hans" data-static-language="zh-Hans">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <base href="../" />
-  <title>Wisteria Software｜AI 时代的个人知识管理</title>
-  <meta name="description"
-    content="找回、整理并复用 AI 对话。用 OutlineSave 搜索 ChatGPT 对话目录、添加高亮和笔记，并导出为离线 HTML 或 PDF。" />
-  <link rel="canonical" href="https://wisteriasoftware.uk/zh-Hans/" />
-  <link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/" />
-  <link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/" />
-  <link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Wisteria Software｜AI 时代的个人知识管理" />
-  <meta property="og:description" content="找回、整理并复用 AI 对话。用 OutlineSave 搜索 ChatGPT 对话目录、添加高亮和笔记，并导出为离线 HTML 或 PDF。" />
-  <meta property="og:url" content="https://wisteriasoftware.uk/zh-Hans/" />
-  <meta property="og:site_name" content="Wisteria Software" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Wisteria Software｜AI 时代的个人知识管理" />
-  <meta name="twitter:description" content="找回、整理并复用 AI 对话。用 OutlineSave 搜索 ChatGPT 对话目录、添加高亮和笔记，并导出为离线 HTML 或 PDF。" />
-  <script type="application/ld+json">
+<!DOCTYPE html><html lang="zh-Hans" data-static-language="zh-Hans" data-current-language="zh-Hans" data-i18n-original-title="Wisteria Software | OutlineSave for ChatGPT navigation and export"><head><base href="../">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisteria Software｜OutlineSave 为 ChatGPT 长对话生成目录，标注与导出</title>
+    <meta name="description" content="用 OutlineSave 在 ChatGPT 长对话中按目录跳转、添加书签、标注重点并导出 HTML 或 PDF。支持 Chrome 和 Edge。了解 Wisteria Software 的 EnglishFlow 和 Inbox。" data-i18n-original-content="Explore OutlineSave for Chrome and Edge. Navigate long ChatGPT conversations, bookmark answers and export chats as HTML or PDF. Discover EnglishFlow and Inbox.">
+    <link rel="canonical" href="https://wisteriasoftware.uk/zh-Hans/">
+    <link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/">
+    <link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wisteria Software｜OutlineSave 为 ChatGPT 长对话生成目录，标注与导出">
+    <meta property="og:description" content="用 OutlineSave 在 ChatGPT 长对话中按目录跳转、添加书签、标注重点并导出 HTML 或 PDF。支持 Chrome 和 Edge。了解 Wisteria Software 的 EnglishFlow 和 Inbox。">
+    <meta property="og:url" content="https://wisteriasoftware.uk/zh-Hans/">
+    <meta property="og:site_name" content="Wisteria Software">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wisteria Software｜OutlineSave 为 ChatGPT 长对话生成目录，标注与导出">
+    <meta name="twitter:description" content="用 OutlineSave 在 ChatGPT 长对话中按目录跳转、添加书签、标注重点并导出 HTML 或 PDF。支持 Chrome 和 Edge。了解 Wisteria Software 的 EnglishFlow 和 Inbox。">
+    <link rel="stylesheet" href="style.css?v=20261016-navigation">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#6d3fcb">
+    <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
       "@id": "https://wisteriasoftware.uk/#organization",
-      "name": "Wisteria Software Ltd.",
+      "name": "Wisteria Software",
       "url": "https://wisteriasoftware.uk/",
-      "email": "support@wisteriasoftware.uk"
+      "email": "support@wisteriasoftware.uk",
+      "legalName": "Wisteria Software Ltd.",
+      "logo": "https://wisteriasoftware.uk/apple-touch-icon.png"
     },
     {
       "@type": "WebSite",
-      "@id": "https://wisteriasoftware.uk/zh-Hans/#website",
+      "@id": "https://wisteriasoftware.uk/#website",
       "name": "Wisteria Software",
-      "url": "https://wisteriasoftware.uk/zh-Hans/",
-      "inLanguage": "zh-Hans",
+      "url": "https://wisteriasoftware.uk/",
+      "inLanguage": [
+        "en",
+        "zh-Hans"
+      ],
       "publisher": {
         "@id": "https://wisteriasoftware.uk/#organization"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://wisteriasoftware.uk/zh-Hans/#page",
+      "url": "https://wisteriasoftware.uk/zh-Hans/",
+      "name": "Wisteria Software｜OutlineSave 为 ChatGPT 长对话生成目录，标注与导出",
+      "description": "用 OutlineSave 在 ChatGPT 长对话中按目录跳转、添加书签、标注重点并导出 HTML 或 PDF。支持 Chrome 和 Edge。了解 Wisteria Software 的 EnglishFlow 和 Inbox。",
+      "inLanguage": "zh-Hans",
+      "isPartOf": {
+        "@id": "https://wisteriasoftware.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://wisteriasoftware.uk/outline-pro#software"
+      },
+      "image": "https://wisteriasoftware.uk/asset/outline-pro/html-export.png"
     },
     {
       "@type": "SoftwareApplication",
       "name": "OutlineSave",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome, Microsoft Edge",
-      "description": "支持 ChatGPT 对话目录搜索、高亮、备注、彩色书签，以及 HTML、PDF、Markdown 和 JSON 导出。兼容 Gemini、Claude 和 DeepSeek，功能因平台而异。",
+      "description": "给 ChatGPT 长对话加上完整目录。点击问题跳回回答，标注重要段落，保存到本地随时回看。",
       "publisher": {
         "@id": "https://wisteriasoftware.uk/#organization"
       },
-      "url": "https://wisteriasoftware.uk/zh-Hans/outlinesave.html"
+      "url": "https://wisteriasoftware.uk/outlinesave",
+      "@id": "https://wisteriasoftware.uk/outline-pro#software",
+      "installUrl": "https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "EnglishFlow",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Chrome",
+      "description": "在 Reddit 和 X 上双语阅读，结合上下文起草回复。",
+      "url": "https://wisteriasoftware.uk/englishflow/",
+      "publisher": {
+        "@id": "https://wisteriasoftware.uk/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Baby Player",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "tvOS",
+      "description": "为家庭设计的开源 Apple TV 播放器，支持 Jellyfin 和 Samba。",
+      "url": "https://wisteriasoftware.uk/product#baby-player"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Inbox",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "macOS",
+      "description": "在 Mac 上整理 AI 对话、网页摘录和工作笔记。",
+      "url": "https://wisteriasoftware.uk/inbox",
+      "publisher": {
+        "@id": "https://wisteriasoftware.uk/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Inbox Capture",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Chrome",
+      "description": "把网页中的文字、图片和截图直接收进 Inbox。",
+      "url": "https://wisteriasoftware.uk/inbox#inbox-capture",
+      "publisher": {
+        "@id": "https://wisteriasoftware.uk/#organization"
+      }
     }
   ]
 }
-  </script>
-  <link rel="stylesheet" href="style.css?v=20261016-navigation" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-  <meta name="theme-color" content="#6d3fcb" />
-  <link rel="stylesheet" href="outlinesave-site.css?v=20261111-approved">
-  <style>
-    .suite-home .home-intro{margin:0;max-width:42rem}
-    .suite-home .hero-title{max-width:19ch;line-height:1.08;text-wrap:balance}
-    html[lang="zh-Hans"] .suite-home .hero-title{max-width:13em;line-height:1.2}
-    .suite-home .home-workflow .site-workflow{margin-top:16px;gap:15px}
-    .suite-home .home-workflow .site-workflow li>span{color:#6e587d}
-    .suite-home .os-featured{background:linear-gradient(145deg,#fff 54%,#f7f3fb);border:1px solid #e7e0ed;border-radius:24px;padding:clamp(20px,4vw,36px);display:grid;gap:24px}
-    .suite-home .os-featured-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,4vw,42px);align-items:center}
-    .suite-home .os-featured h3{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 9px;font-weight:750}
-    .suite-home .os-featured .home-tagline{color:#26242d;font-weight:620;font-size:clamp(20px,2.7vw,29px);line-height:1.35;margin:0 0 10px;text-wrap:balance}
-    .suite-home .home-platform,.suite-home .home-scope{margin:0;font-size:13px;color:#625a6c}
-    .suite-home .os-featured .hero-actions{margin:17px 0 10px;gap:8px}
-    .suite-home .home-installs a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px}
-    .suite-home .home-installs a:first-child{background:#eee7f8;border-color:#ded2ee;color:#45315d}
-    .suite-home .home-installs a:last-child{background:#e5f2ee;border-color:#cfe4dc;color:#25483c}
-    .suite-home .home-installs a:first-child:hover{background:#e4d9f3;border-color:#d3c2e8;color:#45315d}
-    .suite-home .home-installs a:last-child:hover{background:#d8ebe3;border-color:#bad8cb;color:#25483c}
-    .suite-home .home-installs img{display:block}
-    .suite-home .home-detail{display:inline-flex;align-items:center;min-height:38px;color:#4f3b6b;font-size:14px;font-weight:650;text-underline-offset:4px}
-    .suite-home .home-shot{margin:0;display:block;color:#4f3b6b;text-decoration:none;font-size:14px;font-weight:650}
-    .suite-home .home-shot img{display:block;width:100%;height:auto;aspect-ratio:1235/830;border:1px solid #e7e0ed;border-radius:13px;background:#fff}
-    .suite-home .home-shot span{display:block;margin-top:6px;text-decoration:underline;text-underline-offset:4px}
-    .suite-home .home-features,.suite-home .home-plans{display:grid;gap:10px;margin:0;align-items:stretch}
-    .suite-home .home-features{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;list-style:none}
-    .suite-home .home-plans{grid-template-columns:minmax(0,2fr) minmax(0,1fr);border-top:1px solid #e7e0ed;padding-top:15px}
-    .suite-home .home-features li{border:1px solid #e7e0ed;border-radius:12px;padding:13px 14px;background:#fff}
-    .suite-home .home-features strong,.suite-home .home-plans dt{font-weight:700;color:#3a3144}
-    .suite-home .home-features p,.suite-home .home-plans dd{font-size:14px;line-height:1.6;margin:4px 0 0;color:#625a6c}
-    .suite-home .home-notes{display:grid;gap:4px}
-    .suite-home .home-more{margin-top:34px}
-    @media(max-width:700px){
-      .suite-home .os-featured-top,.suite-home .home-features,.suite-home .home-plans{grid-template-columns:1fr}
-      .suite-home .home-shot{max-width:27rem}
-    }
-  </style>
-</head>
+</script>
 
-<body class="suite-home">
-
-  <!-- Header -->
-  <!-- 【MODIFIED】Shared navigation mount: i18n.js renders the homepage-standard navbar here. -->
-  <header data-shared-header data-company-wordmark></header>
-
-  <!-- Main -->
-  <main>
-    <section class="hero split-hero" aria-labelledby="home-title">
-      <div>
-        <h1 class="hero-title" id="home-title">AI 时代，属于你的个人知识空间。</h1>
-        <p class="subtitle home-intro">找回聊过的答案，留住值得保留的内容，下次用得上。</p>
-        <div class="hero-actions">
-          <a class="btn-link primary" href="/zh-Hans/#outlinesave">了解 OutlineSave</a>
-          <a class="btn-link secondary" href="/zh-Hans/#suite">查看产品套组</a>
-        </div>
-      </div>
-      <aside class="hero-card home-workflow" aria-labelledby="home-workflow-title">
-        <h2 id="home-workflow-title">从 AI 对话到个人知识</h2>
-        <ol class="site-workflow">
-          <li><span aria-hidden="true">01</span><div><strong>找回对话</strong><p>搜索长对话，定位之前的答案。</p></div></li>
-          <li><span aria-hidden="true">02</span><div><strong>留住重点</strong><p>标记关键段落，记下自己的想法。</p></div></li>
-          <li><span aria-hidden="true">03</span><div><strong>整理复用</strong><p>在本地整理，下次需要时再打开。</p></div></li>
-        </ol>
-      </aside>
-    </section>
-
-    <section id="suite" aria-labelledby="suite-title">
-      <h2 id="suite-title">Wisteria Suite</h2>
-      <article class="os-featured" id="outlinesave" aria-labelledby="home-os-title">
-        <div class="os-featured-top">
-          <div>
-            <h3 id="home-os-title">OutlineSave</h3>
-            <p class="home-tagline">让 AI 长对话沉淀为你的个人知识。</p>
-            <p class="home-platform">ChatGPT · Gemini · Claude · DeepSeek</p>
-            <div class="hero-actions home-installs">
-                <a class="btn-link primary" href="https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN" target="_blank" rel="noopener noreferrer"><img src="asset/browser-chrome.svg" width="21" height="21" alt="">安装 Chrome 版</a>
-                <a class="btn-link secondary" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe" target="_blank" rel="noopener noreferrer"><img src="asset/browser-edge.svg" width="21" height="21" alt="">安装 Edge 版</a>
+    <meta property="og:image" content="https://wisteriasoftware.uk/asset/outline-pro/html-export.png">
+    <meta name="twitter:image" content="https://wisteriasoftware.uk/asset/outline-pro/html-export.png">
+    <link rel="stylesheet" href="site-header.css?v=20261212">
+    <link rel="stylesheet" href="home.css?v=20261212">
+    <noscript>
+      <style>
+        .nav-mobile-toggle,
+        .language-control,
+        .demo-hint,
+        .iconbtn {
+          display: none !important;
+        }
+        .entry {
+          pointer-events: none;
+        }
+        header[data-shared-header] noscript nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          padding: 8px;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body class="suite-home">
+    <header data-shared-header="" data-company-wordmark=""><div class="nav-wrap"><a class="brand" data-i18n-base-href="index.html" href="/?lang=zh-CN" aria-label="Wisteria Software 首页"><img src="asset/wisteria-header-mark.svg" width="29" height="31" alt=""><span>Wisteria Software</span></a><nav aria-label="主导航"><button type="button" class="nav-link nav-mobile-toggle" data-i18n-key="menu" aria-controls="shared-nav-items" aria-expanded="false" data-i18n-original-text="Menu">菜单</button><div class="nav-items" id="shared-nav-items"><a class="nav-link" data-i18n-key="outlinesave.html" data-i18n-base-href="outlinesave.html" data-outlinesave-link="/outlinesave" href="/outlinesave?lang=zh-CN" data-i18n-original-text="OutlineSave">OutlineSave</a><a class="nav-link" data-i18n-key="demo" data-i18n-base-href="demo.html" data-zh-href="/democn" href="/democn" data-i18n-original-text="Demo">演示</a><a class="nav-link" data-i18n-key="pricing.html" data-i18n-base-href="outline-pro.html#pricing" data-outlinesave-link="/outline-pro#pricing" href="/outline-pro?lang=zh-CN#pricing" data-i18n-original-text="Pricing">价格</a><a class="nav-link" data-i18n-key="guide" data-i18n-base-href="https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/" data-zh-href="https://blog.wisteriasoftware.uk/Outline/outline/getting-started/" href="https://blog.wisteriasoftware.uk/Outline/outline/getting-started/" data-i18n-original-text="Guides">使用指南</a><a class="nav-link" data-i18n-key="support.html" data-i18n-base-href="support.html" href="/support?lang=zh-CN" data-i18n-original-text="Support">支持</a></div><div class="language-control"><button type="button" class="language-toggle" aria-haspopup="menu" aria-expanded="false" aria-label="Language"><span class="language-icon" aria-hidden="true">🌐</span><span class="language-label">中文</span><span class="language-caret" aria-hidden="true">▾</span></button><ul class="language-menu" role="menu" hidden=""><li role="none"><button type="button" class="language-option" role="menuitemradio" data-language="en" aria-checked="false">English</button></li><li role="none"><button type="button" class="language-option is-active" role="menuitemradio" data-language="zh-Hans" aria-checked="true">简体中文</button></li></ul></div></nav></div><noscript>&lt;nav aria-label="语言与页面"&gt;&lt;a href="https://wisteriasoftware.uk/"&gt;English&lt;/a&gt; · &lt;a href="https://wisteriasoftware.uk/zh-Hans/"&gt;简体中文&lt;/a&gt; · &lt;a href="https://wisteriasoftware.uk/outlinesave"&gt;OutlineSave&lt;/a&gt; · &lt;a href="https://wisteriasoftware.uk/outline-pro#pricing"&gt;方案与价格&lt;/a&gt;&lt;/nav&gt;</noscript></header>
+    <main id="top">
+      <section class="home-hero" aria-labelledby="home-title" id="outlinesave">
+        <div class="wrap">
+          <div class="lead">
+            <h1 id="home-title">
+              <span class="proname" id="home-os-title">OutlineSave</span><span data-i18n="content.index.firstLine" data-i18n-original-html="Long chat?">对话再长，</span><br><span data-i18n="content.index.nextLine" data-i18n-original-html="Find ">也能一键</span><em><span data-i18n="content.index.focus" data-i18n-original-html="your place">跳回重点</span><svg aria-hidden="true" viewBox="0 0 200 12" preserveAspectRatio="none">
+                  <path fill="currentColor" opacity=".68" d="M0 8Q80-4 200 6Q199 10 194 10Q94 5 4 12Z"></path></svg></em><span data-i18n="content.index.period" data-i18n-original-html=".">。</span>
+            </h1>
+            <p class="desc" data-i18n="content.index.intro" data-i18n-original-html="
+              Get a full outline of your ChatGPT conversations. Jump to any answer, highlight key passages and
+              save a copy to read offline.
+            ">给 ChatGPT 长对话加上完整目录。点击问题跳回回答，标注重要段落，保存到本地随时回看。</p>
+            <div class="stores">
+              <a class="store" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj" target="_blank" rel="noopener noreferrer" data-browser-store="chrome"><img src="asset/browser-chrome.svg" alt="" width="23" height="23"><span data-i18n="content.index.chrome" data-i18n-original-html="Add to Chrome">添加到 Chrome</span></a><a class="store" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe" target="_blank" rel="noopener noreferrer" data-browser-store="edge"><img src="asset/browser-edge.svg" alt="" width="23" height="23"><span data-i18n="content.index.edge" data-i18n-original-html="Add to Edge">添加到 Edge</span></a>
             </div>
-            <a class="home-detail" href="/zh-Hans/outlinesave.html">了解功能 <span aria-hidden="true">&nbsp;→</span></a>
+            <a class="more" href="/zh-Hans/outlinesave" data-i18n-attrs="href" data-i18n-href="content.index.productHref" data-i18n-original-attrhref="/outlinesave"><span data-i18n="content.index.m004" data-i18n-original-html="Explore OutlineSave">了解 OutlineSave</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg></a>
           </div>
-          <a class="home-shot" href="/democn">
-            <img src="asset/outline-pro/html-export.png" width="1235" height="830" loading="lazy" decoding="async" alt="导出的 AI 对话，保留可点击的目录和高亮标注。">
-            <span>体验 HTML 导出示例 <span aria-hidden="true" style="display:inline">→</span></span>
-          </a>
+          <figure class="preview" aria-label="可交互的目录示例" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.example" data-i18n-original-attrarialabel="Interactive outline example">
+            <div class="window" data-nosnippet="">
+              <div class="address">
+                <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                  <rect x="5" y="10" width="14" height="11" rx="2"></rect>
+                  <path d="M8 10V7a4 4 0 1 1 8 0v3"></path>
+                </svg>
+                chatgpt.com
+              </div>
+              <div class="workspace">
+                <article class="response" id="sample-answer">
+                  <div class="topic">
+                    <span data-i18n="content.index.trip" data-i18n-original-html="Kyoto travel plans">京都旅行计划</span><button class="iconbtn" id="save" aria-pressed="true" aria-label="为这条回答添加书签" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.save" data-i18n-original-attrarialabel="Bookmark this answer">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <div id="sample" aria-live="polite" aria-atomic="true">
+                    <div class="sample-page" hidden="">
+                      <p class="question">
+                        <span data-i18n="content.index.example1question" data-i18n-original-html="How should I split five days?">去京都玩五天，怎么分配？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example1heading" data-i18n-original-html="Five slow days in Kyoto">五天，慢慢逛京都</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example1answer" data-i18n-original-html="Group nearby sights together. Spend two days downtown,
+                          <mark>save day three for Arashiyama</mark>, then leave room to explore.">把相近的景点放在同一天。前两天住在市区，<mark>第三天留给岚山</mark>，最后两天随兴走走。</span>
+                      </p>
+                    </div>
+                    <div class="sample-page" hidden="">
+                      <p class="question">
+                        <span data-i18n="content.index.example2question" data-i18n-original-html="Can I stay in one hotel?">想少换酒店，住哪里好？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example2heading" data-i18n-original-html="Pick a single base">给自己选个落脚点</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example2answer" data-i18n-original-html="Mark your stops on a map. Pick a hotel
+                          <mark>within walking distance of a station</mark> for the whole trip.">先在地图上标出想去的地方，再选一家<mark>步行能到车站</mark>的酒店，连住几晚。</span>
+                      </p>
+                    </div>
+                    <div class="sample-page">
+                      <p class="question">
+                        <span data-i18n="content.index.example3question" data-i18n-original-html="Can we take day three slowly?">第三天想走慢一点，去哪儿？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example3heading" data-i18n-original-html="A walk along the Katsura">第三天，沿着桂川散步</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example3answer" data-i18n-original-html="Visit the bamboo grove early, then
+                          <mark>follow the river to Togetsukyo Bridge</mark>. Take a break at a teahouse.">早上去竹林，接着<mark>沿桂川走到渡月桥</mark>。下午留给河边的茶屋。</span>
+                      </p>
+                    </div>
+                    <div class="sample-page" hidden="">
+                      <p class="question">
+                        <span data-i18n="content.index.example4question" data-i18n-original-html="What if it rains?">如果下雨呢？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example4heading" data-i18n-original-html="An afternoon indoors">把午后留给小店</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example4answer" data-i18n-original-html="Swap a long walk for a bookshop and a teahouse.
+                          <mark>Stay in one neighborhood</mark> to avoid long trips in the rain.">把户外行程换成逛书店、喝茶。<mark>只选一个街区</mark>，不用冒雨来回赶路。</span>
+                      </p>
+                    </div>
+                    <div class="sample-page" hidden="">
+                      <p class="question">
+                        <span data-i18n="content.index.example5question" data-i18n-original-html="Where can I take photos?">喜欢拍自然风光，去哪儿？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example5heading" data-i18n-original-html="Evening by the river">桥边的傍晚</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example5answer" data-i18n-original-html="Get to the river before sunset. <mark>Frame the bridge against the hills</mark> and
+                          look for reflections in the water.">在日落前到河边，<mark>把桥和远山一起放进画面</mark>。风小的时候，也可以拍下水面的倒影。</span>
+                      </p>
+                    </div>
+                    <div class="sample-page" hidden="">
+                      <p class="question">
+                        <span data-i18n="content.index.example6question" data-i18n-original-html="What should I pack each day?">每天出门需要带什么？</span>
+                      </p>
+                      <img class="scenery" alt="" width="600" height="191" src="asset/home-kyoto.svg">
+                      <div class="answer-heading">
+                        <span data-i18n="content.index.example6heading" data-i18n-original-html="Travel light">轻装出门</span>
+                      </div>
+                      <p class="answer-text">
+                        <span data-i18n="content.index.example6answer" data-i18n-original-html="Take water, a battery pack and a folding umbrella. For longer walks,
+                          <mark>wear shoes you already know are comfortable</mark>.">带好水、充电宝和一把折伞。走路的时间长，<mark>穿一双已经走惯的鞋</mark>。</span>
+                      </p>
+                    </div>
+                  </div>
+                </article>
+                <aside class="outline">
+                  <div class="outline-top">
+                    <span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M9 5h12M9 12h9M9 19h12M3 5h1M3 12h1M3 19h1"></path>
+                      </svg>
+                      OutlineSave</span><button class="iconbtn" id="filter" aria-pressed="false" aria-label="只看书签" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.filter" data-i18n-original-attrarialabel="Show only bookmarks">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="tree" role="group" aria-label="选择目录项" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.choose" data-i18n-original-attrarialabel="Choose a question">
+                    <button class="entry" type="button" aria-current="false" aria-controls="sample-answer" data-saved="false">
+                      <span class="n">1.</span><span data-i18n="content.index.example1label" data-i18n-original-html="Itinerary">行程规划</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg></button><button class="entry" type="button" aria-current="false" aria-controls="sample-answer" data-saved="false">
+                      <span class="n">2.</span><span data-i18n="content.index.example2label" data-i18n-original-html="Where to stay">住在哪里</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg></button><button class="entry" type="button" aria-current="true" aria-controls="sample-answer" data-saved="true">
+                      <span class="n">3.</span><span data-i18n="content.index.example3label" data-i18n-original-html="Arashiyama">岚山散步</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg></button><button class="entry" type="button" aria-current="false" aria-controls="sample-answer" data-saved="false">
+                      <span class="n">4.</span><span data-i18n="content.index.example4label" data-i18n-original-html="Rainy days">雨天备选</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg></button><button class="entry" type="button" aria-current="false" aria-controls="sample-answer" data-saved="true">
+                      <span class="n">5.</span><span data-i18n="content.index.example5label" data-i18n-original-html="Photo spots">拍照地点</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg></button><button class="entry" type="button" aria-current="false" aria-controls="sample-answer" data-saved="false">
+                      <span class="n">6.</span><span data-i18n="content.index.example6label" data-i18n-original-html="Packing list">行李清单</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                        <path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"></path>
+                      </svg>
+                    </button>
+                    <p class="empty" hidden="" data-i18n="content.index.empty" data-i18n-original-html="No bookmarks yet.">暂时没有书签。</p>
+                  </div>
+                </aside>
+              </div>
+            </div>
+            <figcaption class="demo-hint">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+                <path d="M10 11 21 15l-5 1-2 5zM10 3v3M3 10h3M5 5l2 2m-2 8 2-2m8-8-2 2"></path></svg><span data-i18n="content.index.hint" data-i18n-original-html="Try it. Pick a question to jump to its answer.">点一下目录，试试跳回原文</span>
+            </figcaption>
+          </figure>
         </div>
-        <ul class="home-features">
-          <li><strong>ChatGPT 对话目录</strong><p>400+ 个提问的长对话也能逐步生成完整两级目录。</p></li>
-          <li><strong>AI 笔记与高亮</strong><p>加高亮、写备注，用彩色书签标记重点。</p></li>
-          <li><strong>ChatGPT 对话导出</strong><p>可搜索的离线 HTML，以及 PDF、Markdown、JSON。</p></li>
-        </ul>
-        <dl class="home-plans">
-          <div><dt>免费版</dt><dd>查看并搜索完整目录，使用高亮、备注和彩色书签，导出 Markdown／JSON。前 100 个一级条目及已加载内容可跳转；HTML／PDF 每周共 3 次。</dd></div>
-          <div><dt>Pro</dt><dd>完整目录跳转，HTML／PDF 导出不限次数。</dd></div>
-        </dl>
-        <div class="home-notes">
-          <p class="home-scope">可选：将 ChatGPT 标注备份到自己的 Google Drive。自动备份默认关闭。</p>
-          <p class="home-scope">以上功能以 ChatGPT 为例，其他平台有所差异。</p>
+      </section>
+      <section id="home-workflow-title" class="wrap links" aria-label="了解产品" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.explore" data-i18n-original-attrarialabel="Explore the product">
+        <a class="go" id="play" href="asset/outlinesave-next/jump.mp4" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+            <path d="m10 9 5 3-5 3z"></path></svg><span><strong><bdi data-i18n="content.index.watch" data-i18n-original-html="See it in action">观看操作演示</bdi><svg viewBox="0 0 24 24" aria-hidden="true" class="i arrow">
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg></strong><span data-i18n="content.index.watchCopy" data-i18n-original-html="Watch OutlineSave navigate a long ChatGPT conversation.">在几百条消息里，点目录回到原文。</span></span></a>
+        <a class="go" href="/democn" data-i18n-attrs="href" data-i18n-href="content.index.demoHref" data-i18n-original-attrhref="/demo"><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+            <path d="M12 6C9 4 6 4 2 4v15q6-1 10 1 5-2 10-1V4q-6 0-10 2v14"></path></svg><span><strong><bdi data-i18n="content.index.offline" data-i18n-original-html="Try the offline demo">体验离线网页</bdi><svg viewBox="0 0 24 24" aria-hidden="true" class="i arrow">
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg></strong><span data-i18n="content.index.offlineCopy" data-i18n-original-html="Explore the outline, search and bookmarks in an HTML export.">打开导出的 HTML，试试目录、搜索和书签。</span></span></a>
+        <a class="go" href="/zh-Hans/outline-pro#pricing" data-i18n-attrs="href" data-i18n-href="content.index.priceHref" data-i18n-original-attrhref="/outline-pro#pricing"><svg viewBox="0 0 24 24" aria-hidden="true" class="i">
+            <path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"></path></svg><span><strong><bdi data-i18n="content.index.compare" data-i18n-original-html="Compare plans">比较免费版与 Pro</bdi><svg viewBox="0 0 24 24" aria-hidden="true" class="i arrow">
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg></strong><span data-i18n="content.index.compareCopy" data-i18n-original-html="Unlock every jump and unlimited HTML and PDF exports with Pro.">Pro 解锁全部目录跳转，不限次导出 HTML 和 PDF。</span></span></a>
+      </section>
+      <section class="wrap products" id="suite">
+        <h2 id="suite-title">
+          <span>Wisteria Software</span><bdi data-i18n="content.index.other" data-i18n-original-html="More products">其他产品</bdi>
+        </h2>
+        <div>
+          <a class="linkline" href="/englishflow/?lang=zh-CN" data-i18n-attrs="href" data-i18n-href="content.index.englishHref" data-i18n-original-attrhref="englishflow/"><b>EnglishFlow</b><span data-i18n="content.index.englishFlow" data-i18n-original-html="Read bilingual threads on Reddit and X and draft replies in context.">在 Reddit 和 X 上双语阅读，结合上下文起草回复。</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+          <a class="linkline" href="/inbox?lang=zh-CN" data-i18n-attrs="href" data-i18n-href="content.index.inboxHref" data-i18n-original-attrhref="/inbox"><b>Inbox</b><span data-i18n="content.index.inbox" data-i18n-original-html="Organize AI conversations, clippings and notes locally on your Mac.">在 Mac 上整理 AI 对话、网页摘录和工作笔记。</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+          <a class="linkline" href="/inbox?lang=zh-CN#inbox-capture" data-i18n-attrs="href" data-i18n-href="content.index.captureHref" data-i18n-original-attrhref="/inbox#inbox-capture"><b>Inbox Capture</b><span data-i18n="content.index.capture" data-i18n-original-html="Save web text, images and screenshots straight to Inbox.">把网页中的文字、图片和截图直接收进 Inbox。</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+          <a class="linkline" href="/product?lang=zh-CN#baby-player" data-i18n-attrs="href" data-i18n-href="content.index.babyHref" data-i18n-original-attrhref="/product#baby-player"><b>Baby Player</b><span data-i18n="content.index.baby" data-i18n-original-html="An open-source Apple TV player for families using Jellyfin or Samba.">为家庭设计的开源 Apple TV 播放器，支持 Jellyfin 和 Samba。</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
         </div>
-      </article>
-
-      <h3 class="home-more">更多 Wisteria 工具</h3>
-      <div class="product-grid">
-
-        <article class="product-card">
-          <span class="status-pill available">现已可用</span>
-          <h3>Inbox Capture</h3>
-          <p class="subtitle">
-            浏览器伴侣工具，用于把有价值的网页文本、截图、图片和笔记保存到你的知识工作流。
-          </p>
-          <div class="hero-actions">
-            <a class="btn-link primary" href="inbox.html">查看 Inbox</a>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <span class="status-pill download">可下载</span>
-          <h3>Inbox Local</h3>
-          <p class="subtitle">
-            本地优先的 macOS 应用，用于整理和回顾 AI 对话、捕捉材料与工作笔记。
-          </p>
-          <div class="hero-actions">
-            <a class="btn-link primary" href="inbox.html">查看 Inbox</a>
-          </div>
-        </article>
+      </section>
+    </main>
+    <dialog aria-labelledby="movietitle">
+      <div class="drawer">
+        <h2 id="movietitle" data-i18n="content.index.videoTitle" data-i18n-original-html="Jump back with the outline">用目录跳回原文</h2>
+        <button class="iconbtn" id="close" aria-label="关闭" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.close" data-i18n-original-attrarialabel="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="i"><path d="m6 6 12 12M6 18 18 6"></path></svg>
+        </button>
       </div>
-    </section>
-  </main>
+      <video controls="" muted="" playsinline="" preload="none" poster="asset/outlinesave-next/jump.jpg" src="asset/outlinesave-next/jump.mp4" aria-label="OutlineSave 实际操作录屏" data-i18n-attrs="aria-label" data-i18n-aria-label="content.index.video" data-i18n-original-attrarialabel="OutlineSave screen recording"></video>
+    </dialog>
 
-  <!-- Footer -->
-  <!-- 【MODIFIED】Shared footer mount: i18n.js renders the homepage-standard footer here. -->
-  <footer data-shared-footer></footer>
+    <footer data-shared-footer=""><div class="footer-links"><div class="footer-group"><h2 data-footer-group="products" data-i18n-original-text="Products">产品</h2><ul role="list"><li><a data-i18n-base-href="outlinesave.html" href="/outlinesave?lang=zh-CN" data-i18n-original-text="OutlineSave">OutlineSave</a></li><li><a data-i18n-base-href="englishflow/" href="/englishflow/?lang=zh-CN" data-i18n-original-text="EnglishFlow">EnglishFlow</a></li><li><a data-i18n-base-href="inbox.html" href="/inbox?lang=zh-CN" data-i18n-original-text="Inbox">Inbox</a></li></ul></div><div class="footer-group"><h2 data-footer-group="support" data-i18n-original-text="Help &amp; Support">帮助与支持</h2><ul role="list"><li><a data-i18n-key="support-help-guides" data-i18n-base-href="support.html#help-guides" href="/support?lang=zh-CN#help-guides" data-i18n-original-text="Help &amp; Guides">帮助与指南</a></li><li><a data-i18n-key="support-contact" data-i18n-base-href="support.html#contact" href="/support?lang=zh-CN#contact" data-i18n-original-text="Contact Support">联系支持</a></li></ul></div><div class="footer-group"><h2 data-footer-group="legal" data-i18n-original-text="Legal &amp; Policies">法律与政策</h2><ul role="list"><li><a data-i18n-base-href="privacy.html" href="/privacy?lang=zh-CN" data-i18n-original-text="Privacy Policy">隐私政策</a></li><li><a data-i18n-base-href="englishflow-privacy.html" href="/englishflow-privacy?lang=zh-CN" data-i18n-original-text="EnglishFlow Privacy">EnglishFlow 隐私政策</a></li><li><a data-i18n-base-href="terms.html" href="/terms?lang=zh-CN" data-i18n-original-text="Terms of Service">服务条款</a></li><li><a data-i18n-base-href="refund.html" href="/refund?lang=zh-CN" data-i18n-original-text="Refund Policy">退款政策</a></li></ul></div></div><p data-i18n-original-html="© 2026 Wisteria Software Ltd.<br>Registered in England and Wales.<br>Company No. 16965144<br>Email: <a href=&quot;mailto:support@wisteriasoftware.uk&quot;>support@wisteriasoftware.uk</a>">© 2026 Wisteria Software Ltd.<br>在英格兰和威尔士注册。<br>公司编号：16965144<br>邮箱：<a href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a></p></footer>
+    <script defer="" src="i18n/config.js?v=20261212-outlinesave"></script>
+    <script defer="" src="i18n/locales/zh-Hans.js?v=20261212-home"></script>
+    <script defer="" src="i18n.js?v=20261212-outlinesave"></script>
+    <script defer="" src="home.js?v=20261212"></script>
+    <script defer="" src="analytics.js"></script>
+  
 
-  <script src="i18n/config.js?v=20261016-navigation" defer></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261129-homepage" defer></script>
-  <script src="i18n.js?v=20261210-company-wordmark" defer></script>
-  <script src="analytics.js" defer></script>
-</body>
-
-</html>
+</body></html>
