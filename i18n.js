@@ -242,6 +242,8 @@
    * Side effects: none.
    */
   function localizedHref(href, language) {
+    // In-page links retain the current path, language and source parameters.
+    if (href.startsWith("#")) return href;
     const publicHref = sharedPublicHref(href);
     if (language === defaultLocale) return publicHref;
     try {
@@ -266,7 +268,7 @@
       const current = pageKey();
       const itemPage = (href) => href.split("#")[0].split("?")[0].replace(/^\//, "");
       const isCurrent = (item) => itemPage(item.href) === current;
-      const navLinks = layout.nav.map((item) => {
+      const navLinks = (layout.pageNav?.[current] || layout.nav).map((item) => {
         const key = item.i18nKey || itemPage(item.href);
         const currentPage = isCurrent(item) ? ' class="nav-link active" aria-current="page"' : ' class="nav-link"';
         const alternate = item.zhHref ? ` data-zh-href="${item.zhHref}"` : "";

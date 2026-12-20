@@ -71,6 +71,15 @@
         { href: "https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/", label: "Guides", i18nKey: "guide", zhHref: "https://blog.wisteriasoftware.uk/Outline/outline/getting-started/" },
         { href: "support.html", label: "Support" },
       ],
+      pageNav: {
+        "inbox.html": [
+          { href: "#search-demo", label: "Search demo", i18nKey: "inbox-search" },
+          { href: "#outlinesave", label: "Import chats", i18nKey: "inbox-import" },
+          { href: "#install", label: "Installation", i18nKey: "inbox-install" },
+          { href: "#faq", label: "FAQ", i18nKey: "inbox-faq" },
+          { href: "support.html#contact", label: "Contact support", i18nKey: "inbox-contact" },
+        ],
+      },
       footerGroups: [
         { id: "products", label: "Products" },
         { id: "support", label: "Help & Support" },
