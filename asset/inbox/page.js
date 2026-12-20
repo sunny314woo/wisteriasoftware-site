@@ -85,6 +85,14 @@
       dialog.showModal();
     });
   }
+  // Once focus enters the embedded guide, Escape stays in the child document.
+  guide.addEventListener('load', () => {
+    guide.contentDocument?.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !dialog.open) return;
+      event.preventDefault();
+      dialog.close();
+    });
+  });
   dialog.querySelector('button').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', e => {if (e.target === dialog) dialog.close()});
   dialog.addEventListener('close', () => {
