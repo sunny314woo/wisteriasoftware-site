@@ -109,7 +109,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "product.html": {
       "title": "产品 – Wisteria Software",
-      "description": "了解 Wisteria Suite 产品：OutlineSave、EnglishFlow、Inbox、Inbox Capture，以及面向 Apple TV 的开源 Baby Player。"
+      "description": "了解 Wisteria Suite 产品：OutlineSave、EnglishFlow、Inbox、Inbox Capture，以及面向 Apple TV 的蓝兔播放器。"
     },
     "englishflow-privacy.html": {
       "title": "EnglishFlow 隐私政策 - Wisteria Software",
@@ -195,7 +195,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "englishFlow": "在 Reddit 和 X 上双语阅读，结合上下文起草回复。",
       "inbox": "在 Mac 上整理 AI 对话、网页摘录和工作笔记。",
       "capture": "把网页中的文字、图片和截图直接收进 Inbox。",
-      "baby": "为家庭设计的开源 Apple TV 播放器，支持 Jellyfin 和 Samba。",
+      "baby": "在 Apple TV 上播放家庭视频、音乐和照片，支持 Samba 和 Jellyfin。",
       "videoTitle": "用目录跳回原文",
       "close": "关闭",
       "video": "OutlineSave 实际操作录屏",
@@ -205,7 +205,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "englishHref": "/englishflow/?lang=zh-CN",
       "inboxHref": "/inbox?lang=zh-CN",
       "captureHref": "/inbox?lang=zh-CN#inbox-capture",
-      "babyHref": "/product?lang=zh-CN#baby-player",
+      "babyHref": "/blue-bunny-player/zh-Hans/",
       "example1question": "去京都玩五天，怎么分配？",
       "example1heading": "五天，慢慢逛京都",
       "example1answer": "把相近的景点放在同一天。前两天住在市区，<mark>第三天留给岚山</mark>，最后两天随兴走走。",
@@ -290,7 +290,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "product": {
       "m001": "产品",
-      "m002": "<strong>Wisteria Suite</strong> 包含面向 AI 工作、跨语言交流、本地知识与家庭媒体的工具：<strong>OutlineSave</strong>、<strong>EnglishFlow</strong>、<strong>Inbox</strong>、<strong>Inbox Capture</strong> 与 <strong>Baby Player</strong>。",
+      "m002": "<strong>Wisteria Suite</strong> 包含面向 AI 工作、跨语言交流、本地知识与家庭媒体的工具：<strong>OutlineSave</strong>、<strong>EnglishFlow</strong>、<strong>Inbox</strong>、<strong>Inbox Capture</strong> 与 <strong>蓝兔播放器</strong>。",
       "m003": "当前付费产品",
       "m004": "OutlineSave",
       "m005": "为 ChatGPT、Gemini、Claude 和 DeepSeek 整理长对话，定位问答、标记重点，并导出或备份内容。提供 Free 与 Pro。",
@@ -332,11 +332,12 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m041": "OutlineSave 在本站提供付费 Pro 方案。结账前请查看价格、激活与退款说明。",
       "m042": "查看 OutlineSave 价格",
       "m043": "开源",
-      "m044": "Baby Player",
-      "m045": "面向儿童与家庭本地媒体的开源 Apple TV 播放器，强调家庭可控的本地播放体验。",
-      "m046": "在局域网内浏览并播放 Jellyfin 或 Samba 媒体源中的音乐视频",
-      "m047": "支持同步歌词、ASR 歌词与简体中文双语字幕工作流",
-      "m048": "识别到可信人声边界后，可为歌曲保存智能跳过片头与片尾的设置",
+      "m044": "蓝兔播放器",
+      "bunnyLink": "了解蓝兔播放器",
+      "m045": "为 Apple TV 设计的免费家庭媒体播放器，即将推出，适用于 tvOS 18 或更高版本。",
+      "m046": "连接 Samba 共享文件夹或 Jellyfin 音乐视频库",
+      "m047": "听音乐时可以继续浏览照片",
+      "m048": "自定义重复播放次数，或从上次停下的位置继续看视频",
       "m049": "GitHub（复制地址）："
     },
     "englishflow_privacy": {
