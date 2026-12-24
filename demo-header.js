@@ -1,20 +1,14 @@
 (() => {
-  const header = document.querySelector('.demo-header');
-  const toggle = header.querySelector('button');
-  const open = () => toggle.getAttribute('aria-expanded') === 'true';
-  const setOpen = value => toggle.setAttribute('aria-expanded', String(value));
-  toggle.addEventListener('click', () => setOpen(!open()));
-  document.addEventListener('click', event => {
-    if (!toggle.contains(event.target)) setOpen(false);
+  const toggle = document.querySelector('.demo-header button.language-control');
+  toggle.addEventListener('click', () => {
+    const chinese = toggle.dataset.language === 'en';
+    try { sessionStorage.setItem('wisteria-navigation', chinese ? 'zh-Hans' : 'en'); } catch {}
+    location.assign((chinese ? '/democn' : '/demo') + location.search + location.hash);
   });
-  document.addEventListener('focusin', event => {
-    if (!header.contains(event.target)) setOpen(false);
-  });
-  header.addEventListener('keydown', event => {
-    if (open() && event.key === 'Escape') {
-      setOpen(false);
-      toggle.focus();
+  document.querySelectorAll('.demo-header [data-nav-scroller]').forEach(scroller => {
+    const active = scroller.querySelector('[aria-current="page"], [aria-current="true"], .active');
+    if (active && scroller.scrollWidth > scroller.clientWidth) {
+      scroller.scrollLeft = Math.max(0, active.offsetLeft - (scroller.clientWidth - active.offsetWidth) / 2);
     }
   });
-  matchMedia('(max-width:960px)').addEventListener('change', () => setOpen(false));
 })();

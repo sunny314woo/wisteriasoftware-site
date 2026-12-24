@@ -1,0 +1,119 @@
+/* Shared site footer */
+footer[data-shared-footer] {
+  box-sizing: border-box;
+  align-items: start;
+  display: grid;
+  grid-template-columns: 1.6fr 2.6fr;
+  gap: 30px;
+  width: 100%;
+  padding: 42px max(44px, (100% - 1120px)/2) 48px;
+  border-top: 1px solid #ebe7f0;
+  background: #f9f8fb;
+  color: #615b6a;
+  font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.footer-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 13px;
+  color: #26202f;
+  font-size: 19px;
+  font-weight: 730;
+  letter-spacing: -0.035em;
+}
+.footer-company p { margin: 0; font: inherit; color: inherit; }
+.footer-social { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.footer-social :is(.footer-social-x, .footer-xhs) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 38px;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  border: 1px solid #e3dceb;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #352c40;
+  font-size: 14px;
+  font-weight: 560;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+.footer-social :is(.footer-social-x, .footer-xhs):hover {
+  border-color: #704098;
+  background: #faf6fe;
+  color: #704098;
+  text-decoration: none;
+}
+.footer-social :is(.footer-social-x, .footer-xhs):focus-visible { outline: 2px solid #704098; outline-offset: 2px; }
+.footer-social > a[hreflang] { margin-inline-start: 5px; font-size: 15px; }
+.footer-xhs svg { color: #c62948; }
+#footer-qr {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(300px, 92vw, 86vh);
+  box-sizing: border-box;
+  padding: 16px 8px 0;
+  text-align: center;
+  border: 0;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 18px 65px #24133233;
+}
+#footer-qr::backdrop { background: #21152f66; }
+/* The QR occupies the right-hand square of the supplied card. */
+#footer-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: right center;
+}
+#footer-qr:not([popover]) { display: none; }
+#footer-qr button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: #514161;
+  font: 24px/1 sans-serif;
+  cursor: pointer;
+}
+.footer-links { display: grid; grid-template-columns: .9fr .9fr 1fr; gap: 30px; }
+.footer-group h2 { margin: 0 0 10px; color: #393043; font-size: 16px; line-height: 1.6; font-weight: 630; }
+.footer-group ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.footer-group li { margin: 0; font: inherit; color: inherit; }
+.footer-group a { display: inline-block; padding-block: 2px; word-break: keep-all; font: inherit; color: inherit; text-decoration: none; }
+.footer-group a:hover, .footer-company a { color: #704098; text-decoration: none; }
+@media (max-width: 1160px) {
+  footer[data-shared-footer] { padding-inline: 32px; }
+}
+@media (max-width: 990px) {
+  footer[data-shared-footer] { padding-inline: 22px; }
+}
+@media (max-width: 850px) {
+  footer[data-shared-footer] {
+    padding-inline: max(20px, (100% - 640px)/2);
+    grid-template-columns: 1fr;
+  }
+  .footer-links { gap: 20px; }
+}
+@media (max-width: 540px) {
+  footer[data-shared-footer] { padding-inline: 17px; }
+  .footer-links, .footer-group:last-child ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-group:last-child { grid-column: 1/-1; }
+}
+
+html:has(header[data-shared-header]) footer[data-shared-footer] {
+  padding-inline: calc((100% - var(--site-width)) / 2);
+}

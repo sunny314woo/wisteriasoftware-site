@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <title>连接百度网盘 · BabyPlayer</title>
+  <title>连接百度网盘 · 蓝兔播放器</title>
   <style>
     :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #10141d; color: #f7f8fc; }
     * { box-sizing: border-box; }
@@ -29,7 +29,7 @@
 </head>
 <body>
   <main>
-    <div class="brand">BabyPlayer</div>
+    <div class="brand">蓝兔播放器</div>
     <h1>连接百度网盘</h1>
     <p>此链接只用于当前电视，15 分钟后失效。授权后请选择儿童可以浏览的根目录。</p>
     <p id="message" role="status">正在检查连接…</p>
@@ -145,7 +145,7 @@
       try {
         await api("/v1/pairings/root", { method: "POST", body: JSON.stringify({ path: currentPath, fs_id: currentID }) });
         chooser.hidden = true;
-        message.textContent = "连接完成。可以返回电视，BabyPlayer 会自动更新。";
+        message.textContent = "连接完成。可以返回电视，蓝兔播放器会自动更新。";
       } catch (error) {
         chooseButton.disabled = false;
         showError(error);

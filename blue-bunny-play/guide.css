@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fdfcfa;
+  color: #30283b;
+  font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+}
+main { width: var(--site-width); margin: 0 auto; padding: clamp(36px, 5vw, 70px) 0 86px; }
+main a { color: #674492; text-underline-offset: 4px; overflow-wrap: anywhere; }
+main a:focus-visible { outline: 2px solid #77559d; outline-offset: 4px; }
+.guide-title a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #584267;
+  font-weight: 640;
+  text-decoration: none;
+}
+.guide-title img { object-fit: contain; border-radius: 9px; }
+h1 {
+  margin: 18px 0 0;
+  padding-bottom: clamp(24px, 4vw, 44px);
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  border-bottom: 1px solid #e7e2eb;
+}
+.guide-layout { display: grid; grid-template-columns: 26% 1fr; gap: 7%; margin-top: 40px; }
+.guide-layout nav {
+  position: sticky;
+  top: 132px;
+  display: grid;
+  align-self: start;
+  border-inline-start: 2px solid #e8dff0;
+}
+.guide-layout nav a {
+  padding: 7px 0 7px 18px;
+  font-size: 16px;
+  font-weight: 520;
+  line-height: 1.5;
+  color: #64596c;
+  text-decoration: none;
+}
+.guide-layout nav a:hover, .guide-layout nav a:focus-visible { color: #603593; text-decoration: underline; }
+article { min-width: 0; }
+article section + section { margin-top: 32px; padding-top: 30px; border-top: 1px solid #e7e2eb; }
+article section:target h2 { color: #6d4199; }
+h2 { font-size: clamp(22px, 2.3vw, 27px); line-height: 1.3; letter-spacing: -.02em; margin: 0; }
+p { margin: 12px 0 0; color: #524a5d; }
+.source-screen { display: block; width: 100%; height: auto; margin-top: 22px; border-radius: 14px; }
+@media (max-width: 760px) {
+  main { padding-bottom: 54px; }
+  .guide-layout { display: block; margin-top: 28px; }
+  .guide-layout nav { display: none; }
+  article section + section { margin-top: 24px; padding-top: 24px; }
+}

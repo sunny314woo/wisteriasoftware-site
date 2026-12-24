@@ -1,36 +1,450 @@
-/* Shared, direct links. Language buttons remain visible on small screens. */
-header[data-shared-header] {z-index:40;background:#fff;box-shadow:0 2px 14px #31294506}
-header[data-shared-header] .nav-wrap {max-width:1120px;min-height:78px;padding:11px 28px;flex-wrap:nowrap;gap:10px;align-items:center}
-header[data-shared-header] .nav-wrap .brand {display:flex;align-items:center;gap:8px;color:#30253c;font-size:20px;letter-spacing:-.025em;font-weight:710;white-space:nowrap;line-height:1.3}
-header[data-shared-header] .brand img {width:32px;height:35px}
-header[data-shared-header] nav,header[data-shared-header] .nav-items {gap:6px;flex-wrap:nowrap}
-header[data-shared-header] .nav-link {padding:9px 16px;min-height:42px;line-height:1.35;font-size:17px;color:#353040;letter-spacing:-.015em;white-space:nowrap;font-weight:580;text-decoration:none;background:none}
-header[data-shared-header] .nav-link:hover,header[data-shared-header] .nav-link.active {color:#6d40a1}
-header[data-shared-header] .nav-link.active {font-weight:700}
-header[data-shared-header] .language-control {display:inline-flex;align-items:center;gap:2px}
-header[data-shared-header] .language-control::before {content:"";height:20px;margin-right:8px;border-left:1px solid #ded9e5}
-header[data-shared-header] .language-option {display:inline-grid;place-items:center;width:38px;height:38px;padding:0;border:0;border-radius:8px;background:transparent;color:#554763;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
-header[data-shared-header] .language-option:hover {background:#f7f5fa}
-header[data-shared-header] .language-option[aria-pressed="true"] {color:#68358f;background:#f1eaf8}
-header[data-shared-header] .language-option:focus-visible {outline:2px solid #704098;outline-offset:2px}
-@media(max-width:1000px){
- header[data-shared-header] .nav-link {padding-inline:9px;font-size:16px}
+/* Shared two-row horizontal tab navigation: Row 1 product tabs + utilities, Row 2 always-visible secondary page tabs. */
+@property --nav-fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
 }
-@media(max-width:850px){
- header[data-shared-header] .nav-wrap {position:relative;min-height:64px;padding:8px 16px;gap:4px}
- header[data-shared-header] .nav-wrap .brand {font-size:clamp(14px,3.9vw,16px);gap:5px}
- header[data-shared-header] .brand img {width:24px;height:26px}
- header[data-shared-header] .nav-mobile-toggle {display:inline-flex;align-items:center;order:3;justify-content:center;padding-inline:4px}
- header[data-shared-header] nav {gap:4px}
- header[data-shared-header] .language-option {width:34px;height:36px;font-size:14px}
- header[data-shared-header] .language-control::before {display:none}
- header[data-shared-header] .nav-items {display:flex;align-items:center;position:static;box-shadow:none;padding:0;border:0}
- header[data-shared-header] nav:not(.is-mobile-open) .nav-items a:not([data-i18n-key="pricing.html"]){display:none}
- header[data-shared-header] .nav-link {padding-inline:5px;font-size:15px}
- header[data-shared-header] nav.is-mobile-open .nav-items {position:absolute;inset:calc(100% - 4px) 12px auto auto;flex-direction:column;gap:2px;align-items:stretch;padding:8px;min-width:188px;background:white;border:1px solid #e7e2ed;border-radius:13px;box-shadow:0 10px 32px #34214317}
- header[data-shared-header] nav.is-mobile-open .nav-items a {padding-inline:14px}
+
+@property --nav-fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
 }
-@media(max-width:375px){
- header[data-shared-header] .nav-wrap {padding-inline:11px}
- header[data-shared-header] nav:not(.is-mobile-open) .nav-items {display:none}
+
+html:has(header[data-shared-header]) {
+  --site-width: min(1120px, 100% - 48px);
+  --tab-surface: #f5effb;
+  scroll-padding-top: 112px;
+}
+
+header[data-shared-header] {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 0;
+  box-shadow: 0 2px 14px rgba(49, 41, 69, 0.06);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+  line-height: 1.4;
+}
+
+header[data-shared-header] *,
+header[data-shared-header] *::before,
+header[data-shared-header] *::after {
+  box-sizing: border-box;
+}
+
+header[data-shared-header] .nav-row-primary {
+  background: #ffffff;
+}
+
+header[data-shared-header] .nav-wrap {
+  width: var(--site-width);
+  min-height: 54px;
+  margin-inline: auto;
+  padding: 7px 0 0;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+header[data-shared-header] .nav-wrap .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0 0 7px;
+  color: #30253c;
+  font-size: 18px;
+  letter-spacing: -0.025em;
+  font-weight: 710;
+  white-space: nowrap;
+  line-height: 1.25;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+header[data-shared-header] .nav-wrap .brand:hover {
+  color: #5b328f;
+  text-decoration: none;
+}
+
+header[data-shared-header] .brand img {
+  display: block;
+  width: 28px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+header[data-shared-header] nav.nav-primary {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+  align-self: stretch;
+  flex-wrap: nowrap;
+}
+
+header[data-shared-header] .nav-product-tabs {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 4px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+  scroll-padding-inline: 24px;
+  padding-block: 0;
+  align-self: stretch;
+  align-items: stretch;
+}
+
+header[data-shared-header] .nav-product-tabs::-webkit-scrollbar,
+header[data-shared-header] .nav-subtabs::-webkit-scrollbar {
+  display: none;
+}
+
+header[data-shared-header] [data-nav-scroller] {
+  --nav-fade-size: 26px;
+  mask:
+    linear-gradient(#000, #000) no-clip subtract,
+    linear-gradient(to right, #000, transparent) 0 0 / var(--nav-fade-start) 100% no-repeat no-clip,
+    linear-gradient(to right, transparent, #000) 100% 0 / var(--nav-fade-end) 100% no-repeat no-clip;
+  animation: nav-reveal-fade-start linear both, nav-hide-fade-end linear both;
+  animation-timeline: scroll(self inline);
+  animation-range: 0 var(--nav-fade-size), calc(100% - var(--nav-fade-size)) 100%;
+}
+
+@keyframes nav-reveal-fade-start {
+  to {
+    --nav-fade-start: var(--nav-fade-size);
+  }
+}
+
+@keyframes nav-hide-fade-end {
+  from {
+    --nav-fade-end: var(--nav-fade-size);
+  }
+}
+
+@supports not (animation-timeline: scroll()) {
+  header[data-shared-header] [data-nav-scroller] {
+    transition: --nav-fade-start 0.2s, --nav-fade-end 0.2s;
+  }
+  header[data-shared-header] [data-nav-scroller].more-start {
+    --nav-fade-start: var(--nav-fade-size);
+  }
+  header[data-shared-header] [data-nav-scroller].more-end {
+    --nav-fade-end: var(--nav-fade-size);
+  }
+}
+
+header[data-shared-header] .nav-tab {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 12px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #3f364d;
+  font-size: 14.5px;
+  font-weight: 560;
+  letter-spacing: -0.012em;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+header[data-shared-header] .nav-tab:hover {
+  background: #f5effb;
+  color: #5b328f;
+  text-decoration: none;
+}
+
+header[data-shared-header] .nav-tab:is(.active, [aria-current="true"], [aria-current="page"]) {
+  background: var(--tab-surface);
+  border-radius: 10px 10px 0 0;
+  color: #5b328f;
+  font-weight: 620;
+  text-decoration: none;
+}
+
+header[data-shared-header] .nav-utility-link {
+  margin-inline-start: auto;
+  color: #5b5268;
+}
+
+/* One tap switches languages. The darker label marks the current language. */
+header[data-shared-header] button.language-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 4px;
+  min-width: 52px;
+  min-height: 40px;
+  padding: 0 4px;
+  margin: 0 0 6px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #71677c;
+  font: 500 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+header[data-shared-header] .language-control span:nth-child(2) { opacity: .55; }
+header[data-shared-header] .language-control[data-language="en"] span:first-child,
+header[data-shared-header] .language-control[data-language^="zh"] span:last-child {
+  color: #572a88;
+  font-weight: 750;
+}
+header[data-shared-header] .language-control:hover { background: var(--tab-surface); }
+header[data-shared-header] .language-control:focus-visible { outline: 2px solid #77559d; }
+@media (max-width: 359px) {
+  header[data-shared-header] button.language-control { gap: 2px; min-width: 42px; padding: 0; font-size: 13px; }
+}
+
+/* Row 2: always-visible secondary horizontal navigation strip */
+header[data-shared-header] .nav-row-secondary {
+  background: var(--tab-surface);
+  border-bottom: 1px solid #e2daee;
+}
+
+header[data-shared-header] .nav-subwrap {
+  width: var(--site-width);
+  margin-inline: auto;
+  padding: 0;
+}
+
+header[data-shared-header] nav.nav-subtabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  min-height: 42px;
+  margin: 0;
+  padding: 4px 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+  scroll-padding-inline: 24px;
+}
+
+header[data-shared-header] .nav-subcontext {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  padding-inline-end: 10px;
+  margin-inline-end: 2px;
+  border-inline-end: 1px solid #dcd3ea;
+  color: #715694;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+header[data-shared-header] .nav-subtab {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 5px 12px 6px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #534a62;
+  font-size: 13.5px;
+  font-weight: 540;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+header[data-shared-header] .nav-subtab:hover {
+  background: #eee6f9;
+  color: #4f2585;
+  text-decoration: none;
+}
+
+header[data-shared-header] .nav-subtab:is(.active, [aria-current="page"]) {
+  color: #5b328f;
+  font-weight: 630;
+  text-decoration: none;
+}
+
+header[data-shared-header] .nav-subtab:is(.active, [aria-current="page"])::after {
+  content: "";
+  position: absolute;
+  inset-inline: 12px;
+  inset-block-end: -5px;
+  border-block-end: 2px solid #9773be;
+  border-radius: 2px 2px 0 0;
+  pointer-events: none;
+}
+
+header[data-shared-header] :is(.brand, .nav-tab, .nav-subtab):focus-visible {
+  outline: 2px solid #6d40a1;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1080px) {
+  header[data-shared-header] .nav-wrap {
+    gap: 10px;
+  }
+  header[data-shared-header] .nav-wrap .brand {
+    font-size: 16.5px;
+    gap: 6px;
+  }
+  header[data-shared-header] .brand img {
+    width: 26px;
+    height: 28px;
+  }
+  header[data-shared-header] .nav-tab {
+    padding: 6px 10px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  html:has(header[data-shared-header]) {
+    --site-width: calc(100% - 36px);
+    scroll-padding-top: 100px;
+  }
+  header[data-shared-header] .nav-wrap {
+    min-height: 48px;
+    padding: 6px 0 0;
+    gap: 8px;
+  }
+  header[data-shared-header] .nav-subwrap {
+    padding-inline: 0;
+  }
+  header[data-shared-header] nav.nav-primary {
+    gap: 6px;
+  }
+  header[data-shared-header] .nav-utility-link {
+    margin-inline-start: 0;
+  }
+  header[data-shared-header] .nav-tab {
+    min-height: 34px;
+    padding: 5px 10px 11px;
+    font-size: 13.5px;
+  }
+  header[data-shared-header] nav.nav-subtabs {
+    min-height: 40px;
+    padding-block: 4px;
+    gap: 4px;
+  }
+  header[data-shared-header] .nav-subtab {
+    min-height: 30px;
+    padding: 4px 10px 6px;
+    font-size: 13px;
+  }
+
+}
+
+@media (max-width: 640px) {
+  header[data-shared-header] .nav-wrap .brand span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  header[data-shared-header] .brand img {
+    width: 26px;
+    height: 28px;
+  }
+}
+
+@media (forced-colors: active) {
+  header[data-shared-header] .nav-tab:is(.active, [aria-current="true"], [aria-current="page"]) {
+    border: 2px solid Highlight;
+    forced-color-adjust: auto;
+  }
+  header[data-shared-header] .nav-subtab:is(.active, [aria-current="page"]) {
+    border: 1px solid Highlight;
+  }
+  header[data-shared-header] .nav-subtab:is(.active, [aria-current="page"])::after {
+    border-block-end-color: Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header[data-shared-header] * {
+    transition: none !important;
+  }
+}
+
+/* Reserve the language trigger and snap to complete product names. */
+@media (max-width: 960px) {
+  header[data-shared-header] nav.nav-primary {
+    container: primary / inline-size;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  header[data-shared-header] .nav-product-tabs {
+    position: relative;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 8px) / 3);
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0;
+    mask: none;
+    animation: none;
+  }
+  header[data-shared-header] .nav-tab {
+    justify-content: center;
+    margin: 0;
+    padding-inline: 3px;
+    scroll-snap-align: start;
+  }
+  @container primary (max-width: 440px) {
+    header[data-shared-header] .nav-product-tabs { grid-auto-columns: calc((100% - 4px) / 2); }
+  }
+  @container primary (max-width: 305px) {
+    header[data-shared-header] .nav-tab { font-size: 13px; }
+  }
+  @container primary (max-width: 286px) {
+    header[data-shared-header] .nav-tab { font-size: 12px; padding-inline: 0; }
+  }
+}
+
+/* Separate the three related tools from the other product tabs. */
+@media (min-width: 961px) {
+  header[data-shared-header] .nav-tab[href="/englishflow/"] { margin-inline-start: 16px; }
+  header[data-shared-header] .nav-tab[href="/englishflow/"]::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: -11px;
+    height: 18px;
+    width: 1px;
+    background: #e6dfed;
+  }
+}
+header[data-shared-header] .nav-tab:focus-visible { outline-offset: -3px; }
+
+@media (max-width: 359px) {
+  html:has(header[data-shared-header]) { --site-width: calc(100% - 24px); }
+  header[data-shared-header] .nav-wrap { gap: 4px; }
+  header[data-shared-header] nav.nav-primary { gap: 4px; }
 }

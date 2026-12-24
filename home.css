@@ -34,9 +34,6 @@ main {
   max-width: none;
   padding: 0;
 }
-header[data-shared-header] .nav-wrap {
-  max-width: 1176px;
-}
 a:hover {
   text-decoration: none;
 }
@@ -81,7 +78,7 @@ svg.i {
   stroke-width: 1.75;
 }
 .wrap {
-  width: min(1120px, calc(100% - 88px));
+  width: var(--site-width);
   margin: auto;
 }
 .home-hero {
@@ -561,9 +558,6 @@ html[lang='en'] .go strong {
   font-size: 19px;
 }
 @media (max-width: 1160px) {
-  .wrap {
-    width: calc(100% - 64px);
-  }
   .home-hero .wrap {
     grid-template-columns: 42fr 54fr;
     gap: 3.5%;
@@ -604,9 +598,6 @@ html[lang='en'] .go strong {
   }
 }
 @media (max-width: 990px) {
-  .wrap {
-    width: calc(100% - 44px);
-  }
   .home-hero .wrap {
     grid-template-columns: 40fr 55fr;
     gap: 3%;
@@ -670,9 +661,6 @@ html[lang='en'] .go strong {
   }
 }
 @media (max-width: 850px) {
-  .wrap {
-    width: min(640px, calc(100% - 40px));
-  }
   .home-hero .wrap {
     grid-template-columns: 1fr;
     padding: 38px 0 60px;
@@ -768,9 +756,6 @@ html[lang='en'] .go strong {
   }
 }
 @media (max-width: 540px) {
-  .wrap {
-    width: calc(100% - 34px);
-  }
   .home-hero .wrap {
     padding-top: 30px;
     gap: 22px;

@@ -10,10 +10,16 @@
   <meta property="og:description" content="Context-aware bilingual reading and reply assistance for Reddit and X." />
   <meta property="og:url" content="https://wisteriasoftware.uk/englishflow/" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://wisteriasoftware.uk/android-chrome-512x512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="EnglishFlow — Read in your language. Reply naturally in theirs." />
+  <meta name="twitter:description" content="Context-aware bilingual reading and reply assistance for Reddit and X." />
+  <meta name="twitter:image" content="https://wisteriasoftware.uk/android-chrome-512x512.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;750&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="englishflow.css?v=20260720-direct-checkout" />
+  <link rel="stylesheet" href="../site-header.css?v=20261224-r2" />
   <link rel="icon" href="../favicon.ico" sizes="any" />
   <script type="application/ld+json">
   {
@@ -31,21 +37,35 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/site-footer.css">
+  <style>main .page-shell { width: var(--site-width); }</style>
 </head>
 <body class="product-page">
-  <header class="site-header">
-    <div class="brand-lockup">
-      <a class="company-wordmark" href="../" aria-label="Wisteria Software home">Wisteria Software</a>
-      <span class="brand-separator" aria-hidden="true"></span>
-      <a class="product-wordmark" href="./" aria-label="EnglishFlow home">EnglishFlow</a>
+  <header data-shared-header>
+    <div class="nav-row-primary">
+      <div class="nav-wrap">
+        <a class="brand" href="/" aria-label="Wisteria Software home"><img src="../asset/wisteria-header-mark.svg" width="29" height="31" alt="" /><span>Wisteria Software</span></a>
+        <nav class="nav-primary" aria-label="Primary">
+          <div class="nav-product-tabs" data-nav-scroller>
+          <a class="nav-link nav-tab" href="/outlinesave">OutlineSave</a>
+          <a class="nav-link nav-tab" href="/inbox">Inbox AI Library</a>
+          <a class="nav-link nav-tab" href="/inbox-capture">Inbox Capture</a>
+          <a class="nav-link nav-tab active" aria-current="true" href="/englishflow/">EnglishFlow</a>
+          <a class="nav-link nav-tab" href="/blue-bunny-play/">Blue Bunny Play</a>
+          <a class="nav-link nav-tab nav-utility-link" href="/support">Support</a>
+        </div>
+        </nav>
+      </div>
     </div>
-    <nav aria-label="Main navigation">
-      <a class="nav-products" href="../product.html">All products</a>
-      <a href="#how-it-works">How it works</a>
-      <a href="#features">Features</a>
-      <a href="#plans">Pricing</a>
-      <a class="nav-cta" href="https://chromewebstore.google.com/detail/nobiefbaobhcpdbidggmfikalohfejpc" target="_blank" rel="noopener">Add to Chrome</a>
-    </nav>
+    <div class="nav-row-secondary">
+      <div class="nav-subwrap">
+        <nav class="nav-subtabs" data-nav-scroller aria-label="EnglishFlow navigation">
+          <a class="nav-link nav-subtab active" aria-current="page" href="/englishflow/">Overview</a>
+          <a class="nav-link nav-subtab" href="/englishflow/tutorial/">API Tutorials</a>
+          <a class="nav-link nav-subtab" href="/englishflow-privacy">Privacy</a>
+        </nav>
+      </div>
+    </div>
   </header>
 
   <main>
@@ -208,7 +228,7 @@
         <details><summary>What is included in the 7-day trial?</summary><p>You can try the EnglishFlow features with hosted AI after verifying your email. No credit card is required.</p></details>
         <details><summary>What is the difference between hosted AI and Lifetime BYOK?</summary><p>Monthly and Annual include the EnglishFlow hosted service and require no API setup. Lifetime BYOK is a one-time software purchase that uses your own DeepSeek API key and does not include hosted AI usage.</p></details>
         <details><summary>Does EnglishFlow post automatically?</summary><p>No. EnglishFlow only creates editable suggestions. You always review the final content and choose whether to send it.</p></details>
-        <details><summary>Where is my DeepSeek API key stored?</summary><p>Your key is stored in browser-managed local storage and used only for requests you initiate through EnglishFlow.</p></details>
+        <details><summary>Where is my DeepSeek API key stored?</summary><p>Your key is stored in browser-managed local storage and used only for requests you initiate through EnglishFlow. Need help getting an API key? Read our <a href="tutorial/">API setup tutorials</a> (DeepSeek, OpenAI-compatible, DeepL, Microsoft Translator, Tencent Cloud).</p></details>
         <details><summary>Can I cancel a subscription?</summary><p>Yes. Monthly and Annual plans can be cancelled from EnglishFlow settings. Your access remains available until the end of the current billing period.</p></details>
       </div>
     </section>
@@ -221,13 +241,12 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="page-shell footer-grid">
-      <div><a class="product-wordmark" href="./">EnglishFlow</a><p>A Reddit and X language assistant by <a href="../">Wisteria Software Ltd.</a></p></div>
-      <div><a href="../">Wisteria home</a><a href="../product.html">All products</a><a href="/outlinesave">OutlineSave</a><a href="/inbox">Inbox</a><a href="../englishflow-privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../refund.html">Refunds</a><a href="mailto:support@wisteriasoftware.uk">Support</a></div>
-      <p>© 2026 Wisteria Software Ltd.</p>
-    </div>
+  <footer data-shared-footer data-standalone>
+    <a data-group="support" href="/englishflow/tutorial/">API Tutorials</a>
   </footer>
+  <script defer src="/i18n/config.js"></script>
+  <script defer src="/i18n/locales/zh-Hans.js"></script>
+  <script defer src="/i18n.js"></script>
 
   <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
   <script src="product.js?v=20260720-direct-checkout"></script>

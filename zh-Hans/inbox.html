@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-static-language="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="../" />
+  <title>Inbox AI Library — 在 Mac 上搜索 AI 对话、网页摘录和笔记 | Wisteria Software</title>
+  <meta name="description" content="把 OutlineSave 保存的 AI 对话、Inbox Capture 摘录的网页和自己的笔记放在一起，在 Mac 上全文搜索。">
+  <link rel="canonical" href="https://wisteriasoftware.uk/zh-Hans/inbox">
+  <link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox">
+  <link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox">
+  <link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox">
+  <meta property="og:title" content="Inbox AI Library — 在 Mac 上搜索 AI 对话、网页摘录和笔记 | Wisteria Software">
+  <meta property="og:description" content="把 OutlineSave 保存的 AI 对话、Inbox Capture 摘录的网页和自己的笔记放在一起，在 Mac 上全文搜索。">
+  <meta property="og:url" content="https://wisteriasoftware.uk/zh-Hans/inbox">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://wisteriasoftware.uk/asset/inbox/library-zh.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Inbox AI Library",
+    "operatingSystem": "macOS",
+    "url": "https://wisteriasoftware.uk/inbox",
+    "description": "把 OutlineSave 保存的 AI 对话、Inbox Capture 摘录的网页和自己的笔记放在一起，在 Mac 上全文搜索。"
+  }
+  </script>
+  <link rel="stylesheet" href="style.css?v=20261224-r2">
+  <link rel="icon" href="favicon.ico?v=20261212" sizes="any">
+  <link rel="icon" href="favicon.svg?v=20261212" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=20261212">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=20261212">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261212">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#6d3fcb">
+  <link rel="stylesheet" href="site-header.css?v=20261224-r2">
+  <link rel="stylesheet" href="asset/inbox/page.css?v=20261220-inbox2">
+  <meta property="og:image" content="https://wisteriasoftware.uk/asset/inbox/library-zh.webp">
+</head>
+
+<body class="inbox-page">
+  <!-- Header -->
+  <!-- 【MODIFIED】Shared navigation mount: i18n.js renders the homepage-standard navbar here. -->
+  <header data-shared-header=""></header>
+
+  <main class="ib">
+    <section class="ib-wide ib-intro">
+      <div class="ib-copy">
+        <div class="ib-brand"><img src="asset/inbox/app.png" alt="" width="68" height="68">Inbox AI Library</div>
+        <h1 data-i18n="content.inbox.headline">One search for <em>all your AI chats.</em></h1>
+        <p data-i18n="content.inbox.lead">Save conversations with OutlineSave and clip articles with Inbox Capture. Search both alongside your notes on your Mac, then open the original chat or article.</p>
+        <div class="ib-actions"><a class="ib-download" href="https://download.wisteriasoftware.uk/Inbox-1.0.0-mac.dmg"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span data-i18n="content.inbox.downloadMac">Download for Mac</span></a><a class="ib-guide" id="install" data-guide href="asset/inbox/start.html"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.6 17 12l-7 4.4z" fill="currentColor"/></svg><span data-i18n="content.inbox.install">Installation guide</span></a></div>
+        <p data-i18n="content.inbox.platform">For Macs with Apple silicon</p>
+      </div>
+      <div class="ib-demo" id="search-demo" tabindex="-1">
+        <div class="ib-label"><strong data-i18n="content.inbox.try">Try a search</strong><span data-i18n="content.inbox.sample">4 sample chats</span></div>
+        <label class="ib-query">
+          <svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" autocomplete="off" spellcheck="false" value="OutlineSave" aria-label="Search four sample chats" data-i18n-attrs="aria-label,value" data-i18n-aria-label="content.inbox.searchLabel" data-i18n-value="content.inbox.sampleQuery">
+        </label>
+        <div class="ib-examples">
+          <span data-i18n="content.inbox.suggest">Try</span>
+          <button><span data-i18n="content.inbox.plugin">OutlineSave</span></button><button><span data-i18n="content.inbox.format">HTML</span></button><button><span data-i18n="content.inbox.knowledge">knowledge base</span></button>
+        </div>
+        <div class="ib-results" aria-live="polite">
+          <details class="ib-hit"><summary><b>ChatGPT</b><strong data-i18n="content.inbox.subjectA">Save AI chats with OutlineSave</strong></summary><p data-i18n="content.inbox.resultA">Export HTML with OutlineSave and import it into Inbox. Search for a few words from an answer to find the full chat.</p></details>
+          <details class="ib-hit"><summary><b>Claude</b><strong data-i18n="content.inbox.subjectB">Bookmarks in OutlineSave</strong></summary><p data-i18n="content.inbox.resultB">Bookmark a key question. Use the outline in the exported HTML to jump back to the answer.</p></details>
+          <details class="ib-hit"><summary><b>Gemini</b><strong data-i18n="content.inbox.subjectC">A knowledge base with OutlineSave</strong></summary><p data-i18n="content.inbox.resultC">Group chats by research topic in Inbox. Search the whole knowledge base without remembering which app you used.</p></details>
+          <details class="ib-hit"><summary><b>DeepSeek</b><strong data-i18n="content.inbox.subjectD">Read OutlineSave HTML offline</strong></summary><p data-i18n="content.inbox.resultD">Yes. Open the saved HTML file in your browser without returning to the original chat site.</p></details>
+          <p hidden class="ib-empty"><span data-i18n="content.inbox.noResults">No matches. Try a word above.</span></p>
+        </div>
+      </div>
+    </section>
+    <section class="ib-wide ib-extension" id="outlinesave" tabindex="-1">
+      <div>
+        <h2><span data-i18n="content.inbox.connect">Bring chats in with <em>OutlineSave</em></span></h2>
+        <p data-i18n="content.inbox.what">OutlineSave is a browser extension for ChatGPT, Claude, Gemini and DeepSeek.</p>
+        <div class="ib-stores">
+          <a class="ib-store" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj" target="_blank" rel="noopener noreferrer"><img src="asset/browser-chrome.svg" alt="" width="22" height="22"><span data-i18n="content.inbox.chrome">Add to Chrome</span></a>
+          <a class="ib-store" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe" target="_blank" rel="noopener noreferrer"><img src="asset/browser-edge.svg" alt="" width="22" height="22"><span data-i18n="content.inbox.edge">Add to Edge</span></a>
+        </div>
+      </div>
+      <div class="ib-transfer">
+        <h3 data-i18n="content.inbox.chat">Export as HTML</h3>
+        <p data-i18n="content.inbox.chatCopy">Keep the conversation close to its original layout, along with the outline, bookmarks, highlights, underlines and notes. Available tools vary by platform.</p>
+        <a class="ib-next" data-example href="https://wisteriasoftware.uk/demo"><span data-i18n="content.inbox.demo">Open a sample HTML export</span></a>
+        <h3 data-i18n="content.inbox.send">Send it to Inbox</h3>
+        <p data-i18n="content.inbox.sendCopy">With Inbox running, send a conversation from OutlineSave. Already exported it? Import the HTML or ZIP file into Inbox and search it alongside your other chats.</p>
+        <a href="https://wisteriasoftware.uk/outlinesave" class="ib-next"><span data-i18n="content.inbox.explore">Explore OutlineSave</span></a>
+      </div>
+    </section>
+    <section class="ib-work">
+      <h2 data-i18n="content.inbox.workspace">From a search result to the original answer</h2>
+      <div class="ib-stage" id="workflow">
+        <div class="ib-scenes">
+          <button type="button" data-scene="library" aria-pressed="true"><span data-i18n="content.inbox.browse">Browse folders</span></button>
+          <button type="button" data-scene="search" aria-pressed="false"><span data-i18n="content.inbox.lookup">Search all notes</span></button>
+        </div>
+        <button type="button" class="ib-frame" data-i18n-attrs="aria-label" data-i18n-aria-label="content.inbox.zoom" aria-label="Enlarge the workspace">
+          <img data-screen="library" width="1904" height="1192" fetchpriority="high" src="asset/inbox/library-en.webp" data-i18n-attrs="alt" data-i18n-alt="content.inbox.libraryAlt" alt="An imported ChatGPT conversation with a table, outline and bookmarks">
+          <img data-screen="search" hidden width="1904" height="1192" loading="lazy" src="asset/inbox/search-en.webp" data-i18n-attrs="alt" data-i18n-alt="content.inbox.searchAlt" alt="Search results for OutlineSave across four platforms in Inbox">
+        </button>
+        <p data-i18n="content.inbox.preview">Preview of the next Mac release. The download above is the current public version.</p>
+      </div>
+    </section>
+    <section class="ib-wide ib-sources" id="inbox-capture">
+      <div>
+        <h2 data-i18n="content.inbox.sourcesTitle">Save a source or <em>a thought.</em></h2>
+      </div>
+      <div class="ib-list">
+        <article>
+          <h3 data-i18n="content.inbox.web">Clip a page with Inbox Capture</h3>
+          <p data-i18n="content.inbox.webCopy">Send a passage, article or image from Chrome to Inbox AI Library. Inbox Capture is currently free.</p>
+          <a href="https://chromewebstore.google.com/detail/inbox-capture/ifdkdkiflmmeoecimhibjmndpehbdbnn" class="ib-download ib-capture-download" target="_blank" rel="noopener noreferrer"><img src="/asset/browser-chrome.svg" width="21" height="21" alt=""><span data-i18n="content.inbox.capture">Add to Chrome</span></a>
+        </article>
+        <article>
+          <h3 data-i18n="content.inbox.note">Jot down a thought</h3>
+          <p data-i18n="content.inbox.noteCopy">Choose Quick Note from the Mac menu bar and write down a thought while it’s fresh.</p>
+        </article>
+      </div>
+    </section>
+    <section class="ib-help" id="google-drive-backup">
+      <div class="ib-wide">
+        <h2 id="faq" tabindex="-1" data-i18n="content.inbox.questions">Frequently asked questions</h2>
+        <div class="ib-list">
+          <details open><summary><span data-i18n="content.inbox.where">Where do my notes live?</span></summary>
+            <p data-i18n="content.inbox.whereCopy">Your library stays on your Mac. In versions that support Google Drive, you can connect your account and choose when to back up or restore a copy.</p>
+            <div class="ib-legal"><a href="/privacy"><span data-i18n="content.inbox.privacyLink">Privacy Policy</span></a><a href="/inbox-terms"><span data-i18n="content.inbox.termsLink">Inbox Terms of Service</span></a></div>
+          </details>
+          <details><summary><span data-i18n="content.inbox.extensions">Do I need a browser extension?</span></summary>
+            <p data-i18n="content.inbox.extensionsCopy">No. You can write a note or import an existing file without installing an extension.</p>
+          </details>
+          <details><summary><span data-i18n="content.inbox.mac">Which Macs are supported?</span></summary>
+            <p data-i18n="content.inbox.macCopy">Open the Apple menu and choose About This Mac. Look for an Apple M-series chip. The download on this page is for Apple silicon.</p>
+          </details>
+          <details><summary><span data-i18n="content.inbox.installHelp">How do I install Inbox?</span></summary>
+            <p data-i18n="content.inbox.installCopy">Open the downloaded disk image and drag Inbox into Applications. Launch it from there.</p>
+            <a class="ib-guide" data-guide href="asset/inbox/start.html"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.6 17 12l-7 4.4z" fill="currentColor"/></svg><span data-i18n="content.inbox.install">Installation guide</span></a>
+          </details>
+          <div class="ib-legal"><a href="/support#contact"><span data-i18n="content.inbox.help">Contact support</span></a><a href="product.html"><span data-i18n="content.inbox.products">All products</span></a><a href="/englishflow/">EnglishFlow</a></div>
+        </div>
+      </div>
+    </section>
+    <dialog class="ib-dialog">
+      <button type="button" class="ib-close" aria-label="Close" data-i18n-attrs="aria-label" data-i18n-aria-label="content.inbox.close">×</button>
+      <div class="ib-large" hidden></div>
+      <iframe hidden title="Inbox installation guide" data-i18n-attrs="title" data-i18n-title="content.inbox.guideTitle"></iframe>
+    </dialog>
+  </main>
+  <footer data-shared-footer=""><div class="footer-company"><div class="footer-wordmark"><img src="/asset/wisteria-header-mark.svg" width="26" height="28" alt="">Wisteria Software</div><p>© 2026 Wisteria Software Ltd.<br><span data-i18n="shared.company.registration" data-i18n-original-html="Registered in England and Wales.">在英格兰和威尔士注册。</span><br><span data-i18n="shared.company.number" data-i18n-original-html="Company No. ">公司编号：</span>16965144<br><span data-i18n="shared.company.email" data-i18n-original-html="Email: ">邮箱：</span><a href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a></p><div class="footer-social"><a class="footer-social-x" href="https://x.com/jerry654cat" target="_blank" rel="noopener noreferrer" aria-label="Anna · X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>Anna</span></a><button type="button" class="footer-xhs" popovertarget="footer-qr"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 9v3h3v3m-4 0h1m5-6v2"></path></svg><span data-i18n="shared.footer.social-xhs" data-i18n-original-html="Xiaohongshu">小红书</span></button></div></div><div class="footer-links"><div class="footer-group"><h2 data-footer-group="products" data-i18n-original-text="Products">产品</h2><ul role="list"><li><a data-i18n-base-href="outlinesave.html" href="/zh-Hans/outlinesave" data-i18n-original-text="OutlineSave">OutlineSave</a></li><li><a data-i18n-base-href="inbox.html" href="/zh-Hans/inbox" data-i18n-original-text="Inbox AI Library">Inbox AI Library</a></li><li><a data-i18n-base-href="inbox-capture.html" href="/zh-Hans/inbox-capture" data-i18n-original-text="Inbox Capture">Inbox Capture</a></li><li><a data-i18n-base-href="englishflow/" data-i18n-localize="false" href="/englishflow/" data-i18n-original-text="EnglishFlow">EnglishFlow</a></li><li><a data-i18n-base-href="blue-bunny-play/" data-zh-href="/blue-bunny-play/zh-Hans/" href="/blue-bunny-play/zh-Hans/" data-i18n-original-text="Blue Bunny Play">Blue Bunny Play</a></li></ul></div><div class="footer-group"><h2 data-footer-group="support" data-i18n-original-text="Help &amp; Support">帮助与支持</h2><ul role="list"><li><a data-i18n-key="support-help-guides" data-i18n-base-href="support.html#help-guides" href="/zh-Hans/support#help-guides" data-i18n-original-text="Help &amp; Guides">帮助与指南</a></li><li><a data-i18n-key="blog" data-i18n-base-href="https://blog.wisteriasoftware.uk/" data-i18n-localize="false" target="_blank" rel="noopener noreferrer" href="https://blog.wisteriasoftware.uk/" data-i18n-original-text="Blog &amp; Tutorials">博客与教程</a></li><li><a data-i18n-key="support-contact" data-i18n-base-href="support.html#contact" href="/zh-Hans/support#contact" data-i18n-original-text="Contact Support">联系支持</a></li></ul></div><div class="footer-group"><h2 data-footer-group="legal" data-i18n-original-text="Legal &amp; Policies">法律与政策</h2><ul role="list"><li><a data-i18n-base-href="privacy.html" href="/zh-Hans/privacy" data-i18n-original-text="Privacy Policy">隐私政策</a></li><li><a data-i18n-base-href="englishflow-privacy.html" href="/zh-Hans/englishflow-privacy" data-i18n-original-text="EnglishFlow Privacy">EnglishFlow 隐私政策</a></li><li><a data-i18n-base-href="terms.html" href="/zh-Hans/terms" data-i18n-original-text="Terms of Service">服务条款</a></li><li><a data-i18n-base-href="refund.html" href="/zh-Hans/refund" data-i18n-original-text="Refund Policy">退款政策</a></li></ul></div></div></footer>
+  <script src="i18n/config.js?v=20261224-r2" defer=""></script>
+  <script src="i18n/locales/zh-Hans.js?v=20261224-r1" defer=""></script>
+  <script src="i18n.js?v=20261224-r2" defer=""></script>
+  <script src="asset/inbox/page.js?v=20261224-r1" defer=""></script>
+  <script src="analytics.js" defer=""></script>
+</body>
+</html>

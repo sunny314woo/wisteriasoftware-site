@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  color: #30263d;
+  background: #fdfcfa;
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+}
+main {
+  width: var(--site-width);
+  margin: 0 auto;
+  padding: clamp(64px, 9vw, 144px) 0;
+  display: grid;
+  grid-template-columns: 42fr 58fr;
+  align-items: center;
+  gap: 5%;
+}
+main h1 { margin: 0; font-size: 24px; color: #674492; letter-spacing: -.035em; }
+main h2 { margin: 14px 0 20px; font-size: clamp(40px, 4.4vw, 62px); line-height: 1.1; letter-spacing: -.045em; text-wrap: balance; }
+main:lang(zh) h2 { line-height: 1.25; font-size: clamp(32px, 3.3vw, 48px); letter-spacing: -.02em; }
+main p { color: #5f5667; margin: 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
+.actions a { color: #613991; font-size: 16px; font-weight: 600; text-decoration: none; }
+.actions a:hover { text-decoration: underline; }
+.actions .install { display: inline-flex; gap: 10px; align-items: center; background: #eee4fa; padding: 12px 18px; border: 1px solid #decbf6; border-radius: 12px; }
+.actions .install:hover { background: #e6d5fc; text-decoration: none; }
+.library { width: 100%; min-width: 0; border-radius: 13px; box-shadow: 0 20px 55px #35204820, 0 0 0 1px #35204818; }
+@media (max-width: 850px) {
+  main { grid-template-columns: 1fr; gap: 42px; padding: 44px 0 60px; }
+  .actions { gap: 14px; }
+}
+.outbox { margin-top: 24px; font-size: 16px; }
+.capture-title { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.capture-title span { color: #486456; font-size: 15px; line-height: 1.4; font-weight: 550; }

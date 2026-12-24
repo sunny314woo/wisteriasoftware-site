@@ -1,0 +1,71 @@
+# Wisteria Software
+
+> Personal workflow and knowledge tools for the AI era, plus family media software. Built by Wisteria Software Ltd. (registered in England and Wales, Company No. 16965144; developer: Anna). Local-first, open formats, low distraction.
+
+- Website (English): https://wisteriasoftware.uk/
+- Website (Simplified Chinese): https://wisteriasoftware.uk/zh-Hans/
+- All Products: https://wisteriasoftware.uk/product
+- Blog & Technical Tutorials: https://blog.wisteriasoftware.uk/
+- Support: https://wisteriasoftware.uk/support
+- Contact: support@wisteriasoftware.uk
+- X: https://x.com/jerry654cat
+
+## Products
+
+### 1. OutlineSave
+Browser extension for Chrome and Microsoft Edge that builds a complete two-level table of contents (outline) for long AI conversations on ChatGPT, Gemini, Claude, and DeepSeek. Supports keyword search, colored bookmarks, highlights, notes, Google Drive annotation backup, and offline HTML, PDF, Markdown, and JSON export.
+
+- Product Overview (EN): https://wisteriasoftware.uk/outlinesave
+- Product Overview (ZH): https://wisteriasoftware.uk/zh-Hans/outlinesave
+- Plans & Pricing (EN): https://wisteriasoftware.uk/outline-pro
+- Plans & Pricing (ZH): https://wisteriasoftware.uk/zh-Hans/outline-pro
+- Interactive HTML Export Demo (EN): https://wisteriasoftware.uk/demo
+- Interactive HTML Export Demo (ZH): https://wisteriasoftware.uk/democn
+- User Guide (EN): https://blog.wisteriasoftware.uk/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/
+- User Guide (ZH): https://blog.wisteriasoftware.uk/Outline/outline/getting-started/
+
+### 2. EnglishFlow
+Context-aware multilingual reading and reply assistant Chrome extension for Reddit and X. Displays translations beside original posts and comments, drafts natural editable replies using thread context, and converts first-language input in place.
+
+- Product Page: https://wisteriasoftware.uk/englishflow/
+- API Key Setup Tutorials (ZH): https://wisteriasoftware.uk/englishflow/tutorial/
+  - DeepSeek API Guide: https://wisteriasoftware.uk/englishflow/tutorial/deepseek-api-guide
+  - OpenAI-compatible API Guide: https://wisteriasoftware.uk/englishflow/tutorial/openai-compatible-api-guide
+  - DeepL API Guide: https://wisteriasoftware.uk/englishflow/tutorial/deepl-api-guide
+  - Microsoft Translator API Guide: https://wisteriasoftware.uk/englishflow/tutorial/microsoft-translator-api-guide
+  - Tencent Cloud Translator API Guide: https://wisteriasoftware.uk/englishflow/tutorial/tencent-cloud-api-guide
+- EnglishFlow Privacy Policy: https://wisteriasoftware.uk/englishflow-privacy
+
+### 3. Blue Bunny Play
+Blue Bunny Player — Your private media library.
+Free local family media player for Apple TV (tvOS 18+). Plays home videos, music, and photos directly from Samba (SMB) shared folders or Jellyfin libraries, with built-in sample media and no media collection.
+
+- Product Page (EN): https://wisteriasoftware.uk/blue-bunny-play/
+- Product Page (Simplified Chinese): https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/
+- Product Page (Traditional Chinese): https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/
+- Support: https://wisteriasoftware.uk/blue-bunny-play/support/
+- Privacy Policy: https://wisteriasoftware.uk/blue-bunny-play/privacy/
+
+### 4. Inbox AI Library
+Local-first macOS desktop knowledge library (Apple silicon) paired with the Inbox Capture Chrome extension. Imports exported AI conversations from ChatGPT, Claude, Gemini, and DeepSeek alongside web clippings and personal notes for fast local full-text search, with optional Google Drive backup.
+
+- Product Page (EN): https://wisteriasoftware.uk/inbox
+- Product Page (ZH): https://wisteriasoftware.uk/zh-Hans/inbox
+- Inbox Terms of Service: https://wisteriasoftware.uk/inbox-terms
+
+### 5. Inbox Capture
+Currently free Chrome extension for clipping text, images and articles to Inbox AI Library on Mac.
+- Chrome extension: https://chromewebstore.google.com/detail/inbox-capture/ifdkdkiflmmeoecimhibjmndpehbdbnn
+- Product Page: https://wisteriasoftware.uk/inbox-capture
+- Product Page (ZH): https://wisteriasoftware.uk/zh-Hans/inbox-capture
+
+## Support & Policies
+
+- Help & Support (EN): https://wisteriasoftware.uk/support
+- Help & Support (ZH): https://wisteriasoftware.uk/zh-Hans/support
+- Privacy Policy (EN): https://wisteriasoftware.uk/privacy
+- Privacy Policy (ZH): https://wisteriasoftware.uk/zh-Hans/privacy
+- Terms of Service (EN): https://wisteriasoftware.uk/terms
+- Terms of Service (ZH): https://wisteriasoftware.uk/zh-Hans/terms
+- Refund Policy (EN): https://wisteriasoftware.uk/refund
+- Refund Policy (ZH): https://wisteriasoftware.uk/zh-Hans/refund

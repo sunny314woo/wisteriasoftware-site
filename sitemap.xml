@@ -6,145 +6,277 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/" />
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/zh-Hans/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/" />
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/product</loc>
-    <lastmod>2026-04-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/product" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/product" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/product" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/product</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/product" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/product" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/product" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/outlinesave</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outlinesave" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outlinesave" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outlinesave" />
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/zh-Hans/outlinesave</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outlinesave" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outlinesave" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outlinesave" />
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/outline-pro</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/zh-Hans/outline-pro</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/outline-pro" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/outline-pro" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/outline-pro" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/demo</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/demo" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/democn" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/demo" />
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/democn</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/demo" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/democn" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/demo" />
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/inbox</loc>
-    <lastmod>2026-04-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/inbox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/inbox-terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox-terms" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox-terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox-terms" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/inbox-terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox-terms" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox-terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox-terms" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/support</loc>
-    <lastmod>2026-04-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/support" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/support" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/support" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/support" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy" />
-    <lastmod>2026-04-30</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow-privacy</loc>
-    <lastmod>2026-07-06</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/</loc>
-    <lastmod>2026-07-13</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/</loc>
-    <lastmod>2026-07-20</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepseek-api-guide</loc>
-    <lastmod>2026-07-20</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/openai-compatible-api-guide</loc>
-    <lastmod>2026-07-20</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepl-api-guide</loc>
-    <lastmod>2026-07-20</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/microsoft-translator-api-guide</loc>
-    <lastmod>2026-07-20</lastmod>
-  </url>
-  <url>
-    <loc>https://wisteriasoftware.uk/englishflow/tutorial/tencent-cloud-api-guide</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/zh-Hans/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/privacy" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/privacy" />
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow-privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/englishflow-privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/englishflow-privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/englishflow-privacy" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/englishflow-privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/englishflow-privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/englishflow-privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/englishflow-privacy" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepseek-api-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/openai-compatible-api-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/deepl-api-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/microsoft-translator-api-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/englishflow/tutorial/tencent-cloud-api-guide</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/terms</loc>
-    <lastmod>2026-04-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/terms" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/terms" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://wisteriasoftware.uk/refund</loc>
-    <lastmod>2026-04-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/refund" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/refund" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/refund" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/blue-bunny-player/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hans/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://wisteriasoftware.uk/zh-Hans/refund</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/refund" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/refund" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/refund" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/blue-bunny-player/zh-Hans/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hans/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://wisteriasoftware.uk/blue-bunny-player/zh-Hant/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hans/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-player/zh-Hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-player/" />
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/" />
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/sticker/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/support/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/support/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/inbox-capture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox-capture" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox-capture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox-capture" />
+  </url>
+  <url>
+    <loc>https://wisteriasoftware.uk/zh-Hans/inbox-capture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/inbox-capture" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/zh-Hans/inbox-capture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/inbox-capture" />
   </url>
 </urlset>

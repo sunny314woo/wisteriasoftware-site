@@ -1,0 +1,7 @@
+# Legacy Blue Bunny Player routes -> Blue Bunny Play (301 permanent redirects)
+/blue-bunny-player /blue-bunny-play/ 301
+/blue-bunny-player/* /blue-bunny-play/:splat 301
+
+# Lowercase Chinese subpath -> canonical /zh-Hans/
+/zh-hans /zh-Hans/ 301
+/zh-hans/* /zh-Hans/:splat 301

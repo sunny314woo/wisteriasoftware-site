@@ -10,7 +10,7 @@
   const query = root.querySelector('.ib-query input');
   const hits = [...root.querySelectorAll('.ib-hit')];
   const install = root.querySelector('#install');
-  document.querySelector('header a[href="#install"]')?.addEventListener('click', event => {
+  document.querySelector('header a[href$="#install"]')?.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     install.click();
@@ -51,11 +51,15 @@
     filterChats();
     root.querySelector('[data-example]').href = 'https://wisteriasoftware.uk/' + (language() === 'zh' ? 'democn' : 'demo');
     for (const img of screens) img.src = 'asset/inbox/' + img.dataset.screen + '-' + language() + '.webp';
+    const staticZhRoutes = new Set(['/privacy', '/inbox-terms', '/support', '/product', '/outlinesave', '/outline-pro', '/inbox', '/terms', '/refund']);
     for (const link of root.querySelectorAll('.ib-legal a, .ib-extension a.ib-next:not([data-example])')) {
       const url = new URL(link.href);
-      if (language() === 'zh') url.searchParams.set('lang', 'zh-CN');
-      else url.searchParams.delete('lang');
-      link.href = url.href;
+      const cleanPath = url.pathname.replace(/^\/zh-Hans/, '').replace(/\.html$/, '') || '/';
+      url.searchParams.delete('lang');
+      if (staticZhRoutes.has(cleanPath)) {
+        url.pathname = language() === 'zh' ? '/zh-Hans' + cleanPath : cleanPath;
+      }
+      link.href = url.pathname + url.search + url.hash;
     }
     for (const link of root.querySelectorAll('[data-guide]')) link.href = 'asset/inbox/start.html?lang=' + language();
   }
