@@ -6,6 +6,8 @@
   const rotation = figure.querySelector('.rotation');
   const viewer = document.querySelector('dialog');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const film = figure.querySelector('.ride');
+  const largeFilm = viewer.querySelector('video');
   let index = 0;
   let rotating = !motion.matches;
   let visible = false;
@@ -14,17 +16,32 @@
 
   function schedule() {
     clearTimeout(timer);
-    if (rotating && visible && !hovered && !document.hidden && !viewer.open) {
-      timer = setTimeout(() => show(index + 1), 6200);
+    const active = rotating && visible && !document.hidden && !viewer.open;
+    const onFilm = controls[index].hasAttribute('data-film');
+    if (!active || !onFilm) film.pause();
+    if (!active) return;
+    if (onFilm && !film.ended) {
+      film.muted = true;
+      film.play().catch(() => {
+        if (!film.hidden && rotating && !viewer.open && !document.hidden && visible && film.paused) {
+          rotate(false);
+        }
+      });
+      return;
     }
+    if (!hovered) timer = setTimeout(() => show(index + 1), onFilm ? 800 : 6200);
   }
+  film.addEventListener('ended', schedule);
   function show(next) {
     index = (next + controls.length) % controls.length;
     const current = controls[index];
     controls.forEach(button => button.setAttribute('aria-pressed', String(button === current)));
     screen.src = current.dataset.image;
     screen.alt = current.dataset.description;
-    caption.textContent = 'Apple TV · ' + screen.alt;
+    const onFilm = current.hasAttribute('data-film');
+    film.hidden = !onFilm;
+    if (onFilm && film.readyState > 0) film.currentTime = 0;
+    caption.textContent = onFilm ? screen.alt : 'Apple TV · ' + screen.alt;
     schedule();
   }
   function rotate(enabled) {
@@ -40,8 +57,8 @@
   rotation.hidden = false;
   rotation.addEventListener('click', () => rotate(!rotating));
   controls.forEach((button, i) => button.addEventListener('click', () => {
-    rotate(false);
     show(i);
+    rotate(button.hasAttribute("data-film"));
   }));
   figure.addEventListener('keydown', event => {
     if (!['ArrowRight', 'ArrowLeft'].includes(event.key)) return;
@@ -98,10 +115,25 @@
     image.src = source.src;
     image.alt = source.alt;
     viewer.classList.toggle('portrait', button !== tv);
+    const playFilm = button === tv && !film.hidden;
+    image.hidden = playFilm;
+    largeFilm.hidden = !playFilm;
     viewer.showModal();
+    if (playFilm) {
+      if (!largeFilm.hasAttribute('src')) largeFilm.src = film.src;
+      largeFilm.muted = true;
+      largeFilm.currentTime = film.ended ? 0 : film.currentTime;
+      largeFilm.play().catch(() => {});
+    }
     schedule();
   }));
-  viewer.addEventListener('close', schedule);
+  viewer.addEventListener('close', () => {
+    if (!largeFilm.hidden) {
+      largeFilm.pause();
+      if (film.readyState && largeFilm.readyState) film.currentTime = largeFilm.ended ? 0 : largeFilm.currentTime;
+    }
+    schedule();
+  });
   viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
   document.querySelectorAll('header [data-nav-scroller]').forEach(scroller => {
     const active = scroller.querySelector('[aria-current="page"], [aria-current="true"], .active');
