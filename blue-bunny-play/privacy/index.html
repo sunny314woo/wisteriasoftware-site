@@ -58,6 +58,7 @@
   <div class="guide-layout">
     <nav aria-label="On this page">
       <a href="#iphone">Your iPhone library</a>
+      <a href="#google-drive">Google Drive on iPhone</a>
       <a href="#purchases">Purchases and support</a>
       <a href="#family">Shared TVs</a>
       <a href="#device">On your TV</a>
@@ -69,7 +70,14 @@
     <article>
     <section id="iphone">
       <h2>Your iPhone library</h2>
-      <p>Your selected folder bookmark, imported copies, artwork, subtitles, favorites, history and settings are stored locally. We do not receive your media, paths or listening history. If you choose files from a provider in Files, that provider may download them under its own privacy policy. The app does not query online lyrics or sync your library to our servers.</p>
+      <p>Your selected folder bookmark, imported copies, artwork, subtitles, favorites, history and settings are stored locally. We do not receive your media, paths or listening history. If you choose files from a provider in Files, that provider may download them under its own privacy policy. The App Store build does not look up lyrics online or sync your library to our servers.</p>
+    </section>
+    <section id="google-drive">
+      <h2>Google Drive on iPhone</h2>
+      <p>Direct Google Drive access is available only in the iPhone test build. If you choose to connect, Google asks for read-only access to view and download all your Drive files. Choosing a folder limits what the player displays, but the Google permission covers the whole Drive. The player cannot use this permission to edit, share or delete files.</p>
+      <p>The app reads your account email or display name to identify the connection. It lists folders so you can choose a library, reads file names and metadata, and downloads image data and portions of media for previews and playback. The iPhone connects directly to Google over HTTPS. Wisteria Software does not receive your Google credentials or media on its servers or use Google data for advertising.</p>
+      <p>In the test build, automatic lyrics lookup is on by default. If no local lyrics are found, LRCLIB may receive a track title derived from song metadata or a filename, along with the network address of the request. Audio is not sent. To prevent automatic queries, turn off automatic lyrics lookup in Settings → Playback before listening. Manual searches send the search text.</p>
+      <p>The app keeps the refresh token, account label and selected folder in the device’s Keychain until you disconnect or replace the connection. Choose Disconnect Google Drive to remove this binding. To revoke Google’s permission, remove Blue Bunny Player from your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Disconnecting does not erase local history or cached artwork. Deleting the app and its data clears those local records. Original Drive files are unchanged.</p>
     </section>
     <section id="purchases">
       <h2>Purchases and support</h2>
