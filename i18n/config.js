@@ -141,7 +141,7 @@
         {
           id: "blue-bunny-play",
           href: "blue-bunny-play/",
-          label: "Blue Bunny Play",
+          label: "Blue Bunny Player",
           i18nKey: "blue-bunny-play/",
           zhHref: "/blue-bunny-play/zh-Hans/",
           pages: ["blue-bunny-play/", "blue-bunny-play/index.html", "blue-bunny-play/zh-Hans/", "blue-bunny-play/zh-Hant/", "babyplayer/support.html", "babyplayer/privacy.html"],
@@ -163,7 +163,7 @@
         { group: "products", href: "inbox.html", label: "Inbox AI Library" },
         { group: "products", href: "inbox-capture.html", label: "Inbox Capture" },
         { group: "products", href: "englishflow/", label: "EnglishFlow", localize: false },
-        { group: "products", href: "blue-bunny-play/", label: "Blue Bunny Play", zhHref: "/blue-bunny-play/zh-Hans/" },
+        { group: "products", href: "blue-bunny-play/", label: "Blue Bunny Player", zhHref: "/blue-bunny-play/zh-Hans/" },
         { group: "support", href: "support.html#help-guides", label: "Help & Guides", i18nKey: "support-help-guides" },
         { group: "support", href: "https://blog.wisteriasoftware.uk/", label: "Blog & Tutorials", i18nKey: "blog", localize: false },
         { group: "support", href: "support.html#contact", label: "Contact Support", i18nKey: "support-contact" },

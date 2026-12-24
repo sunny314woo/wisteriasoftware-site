@@ -12,7 +12,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hant"] = {
       "social-xhs": "小紅書",
       "outlinesave.html": "OutlineSave",
       "englishflow/": "EnglishFlow",
-      "blue-bunny-play/": "Blue Bunny Play",
+      "blue-bunny-play/": "藍兔播放器",
       "inbox.html": "Inbox AI Library",
       "inbox-capture.html": "Inbox Capture",
       "privacy.html": "隱私權政策",

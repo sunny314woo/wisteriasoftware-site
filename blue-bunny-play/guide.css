@@ -54,3 +54,7 @@ p { margin: 12px 0 0; color: #524a5d; }
   .guide-layout nav { display: none; }
   article section + section { margin-top: 24px; padding-top: 24px; }
 }
+
+.tutorial { margin-block: 16px; }
+.tutorial summary { cursor: pointer; color: #603593; font-weight: 600; }
+.tutorial video { display: block; width: auto; max-width: 100%; max-height: 66vh; margin: 16px auto; border-radius: 12px; background: #111; }

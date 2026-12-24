@@ -32,3 +32,11 @@ html:lang(zh) .intro .tagline { font-size: clamp(19px, 1.7vw, 25px); margin-bott
   .moments p { grid-column: 2; }
   html:lang(zh) .intro h1 { font-size: clamp(30px, 9vw, 40px); }
 }
+
+.phone-gallery { text-align: center; padding-bottom: clamp(36px, 6vw, 80px); }
+.phone-gallery div { display: flex; justify-content: center; gap: clamp(12px, 4vw, 60px); margin: 28px auto; }
+.phone-gallery img { width: min(27%, 232px); height: auto; border-radius: 9% / 4.15%; box-shadow: 0 10px 32px #28133118; }
+@media (max-width: 620px) {
+  .phone-gallery div { justify-content: start; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px; }
+  .phone-gallery img { width: min(64%, 210px); flex: none; scroll-snap-align: center; }
+}

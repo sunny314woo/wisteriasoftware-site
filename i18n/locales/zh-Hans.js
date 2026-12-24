@@ -9,7 +9,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "outlinesave-usage": "用法",
       "englishflow-overview": "产品介绍",
       "englishflow-tutorials": "API 教程",
-      "blue-bunny-play/": "Blue Bunny Play",
+      "blue-bunny-play/": "蓝兔播放器",
       "bunny-overview": "产品介绍",
       "bunny-support": "使用帮助",
       "bunny-privacy": "隐私政策",
@@ -53,7 +53,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "outlinesave.html": "OutlineSave",
       "outline-pro.html": "OutlineSave Pro",
       "englishflow/": "EnglishFlow",
-      "blue-bunny-play/": "Blue Bunny Play",
+      "blue-bunny-play/": "蓝兔播放器",
       "inbox.html": "Inbox AI Library",
       "inbox-capture.html": "Inbox Capture",
       "support-help-guides": "帮助与指南",
@@ -125,7 +125,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "product.html": {
       "title": "产品 – Wisteria Software",
-      "description": "了解 Wisteria Suite 产品：OutlineSave、EnglishFlow、Inbox AI Library、Inbox Capture，以及面向 Apple TV 的 Blue Bunny Play。"
+      "description": "了解 Wisteria Suite 产品：OutlineSave、EnglishFlow、Inbox AI Library、Inbox Capture，以及面向 Apple TV 的 蓝兔播放器。"
     },
     "englishflow-privacy.html": {
       "title": "EnglishFlow 隐私政策 - Wisteria Software",
@@ -215,7 +215,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "englishFlow": "在 Reddit 和 X 上双语阅读，结合上下文起草回复。",
       "inbox": "在 Mac 上一次搜遍保存的 AI 对话、网页摘录和笔记。",
       "capture": "从 Chrome 摘录文章和图片，直接发到 Inbox AI Library。目前免费。",
-      "baby": "你的私人影音库，陪伴全家的每一个日常时刻。",
+      "baby": "全家的私人影音库，随时播放视频、音乐和照片。",
       "videoTitle": "用目录跳回原文",
       "close": "关闭",
       "video": "OutlineSave 实际操作录屏",
@@ -310,7 +310,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "product": {
       "m001": "产品",
-      "m002": "<strong>Wisteria Suite</strong> 包含面向 AI 工作、跨语言交流、本地知识与家庭媒体的工具：<strong>OutlineSave</strong>、<strong>EnglishFlow</strong>、<strong>Inbox AI Library</strong>、<strong>Inbox Capture</strong> 与 <strong>Blue Bunny Play</strong>。",
+      "m002": "<strong>Wisteria Suite</strong> 包含面向 AI 工作、跨语言交流、本地知识与家庭媒体的工具：<strong>OutlineSave</strong>、<strong>EnglishFlow</strong>、<strong>Inbox AI Library</strong>、<strong>Inbox Capture</strong> 与 <strong>蓝兔播放器</strong>。",
       "m003": "当前付费产品",
       "m004": "OutlineSave",
       "m005": "为 ChatGPT、Gemini、Claude 和 DeepSeek 整理长对话，定位问答、标记重点，并导出或备份内容。提供 Free 与 Pro。",
@@ -352,10 +352,10 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "m041": "OutlineSave 在本站提供付费 Pro 方案。结账前请查看价格、激活与退款说明。",
       "m042": "查看 OutlineSave 价格",
       "m043": "开源",
-      "m044": "Blue Bunny Play",
-      "bunnyLink": "了解 Blue Bunny Play",
-      "m045": "你的私人影音库，陪伴全家的每一个日常时刻。",
-      "m046": "连接 Samba 共享文件夹或 Jellyfin 音乐视频库",
+      "m044": "蓝兔播放器",
+      "bunnyLink": "了解 蓝兔播放器",
+      "m045": "全家的私人影音库，随时播放视频、音乐和照片。",
+      "m046": "iPhone 可选本机文件夹，Apple TV 可连接 SMB 或 Jellyfin",
       "m047": "听音乐时可以继续浏览照片",
       "m048": "自定义重复播放次数，或从上次停下的位置继续看视频",
       "m049": "GitHub（复制地址）："
@@ -994,7 +994,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
       "productsTitle": "探索 Wisteria Software 产品",
       "outlinesaveDesc": "ChatGPT / Gemini / Claude / DeepSeek 长对话目录、标注与离线导出。",
       "englishflowDesc": "Reddit 与 X 跨语言阅读与上下文回复助手。",
-      "bunnyDesc": "Apple TV 免费家庭媒体播放器，支持 Samba 与 Jellyfin。",
+      "bunnyDesc": "全家的私人影音库，适用于 iPhone 和 Apple TV。",
       "inboxDesc": "在 Mac 本地搜索与整理已保存的 AI 对话与笔记。"
     }
   }
