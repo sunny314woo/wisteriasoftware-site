@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="sky" x2=".24" y2="1">
+      <stop stop-color="#abedff"/><stop offset="1" stop-color="#60ccff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".25" x2=".6" y2="1">
+      <stop stop-color="#aaffff"/><stop offset=".2" stop-color="#45dcff"/><stop offset=".53" stop-color="#24a9ff"/><stop offset=".85" stop-color="#2187f5"/><stop offset="1" stop-color="#51dfff"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".56" stop-color="#9ffaff"/><stop offset="1" stop-color="#48e7ff"/></linearGradient>
+    <radialGradient id="glow" cx=".7" cy=".82" r=".63"><stop stop-color="#c4caff" stop-opacity=".65"/><stop offset=".86" stop-color="#087eff" stop-opacity="0"/></radialGradient>
+    <path id="bunny" d="M88 82C77 61 64 27 84 25Q107 21 118 78Q128 77 138 78C146 44 158 21 176 26C195 32 178 67 168 82C204 94 217 132 217 174C217 219 186 231 128 231S39 219 39 174C39 132 52 94 88 82Z"/>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#sky)"/>
+  <use href="#bunny" y="6" fill="#2298da" opacity=".33"/>
+  <use href="#bunny" fill="url(#glass)" stroke="url(#rim)" stroke-width="4"/>
+  <use href="#bunny" fill="url(#glow)"/>
+  <path d="M55 156Q62 104 99 92M82 49Q78 29 92 34M149 69Q158 35 171 35" stroke="#fff" opacity=".44" stroke-linecap="round" stroke-width="6"/>
+  <path d="M109 122Q109 109 121 115L170 144Q184 153 170 162L121 191Q109 197 109 184Z" fill="#fff4d6" stroke="#fffbe7" stroke-width="2"/>
+</svg>
