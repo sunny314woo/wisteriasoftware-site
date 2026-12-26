@@ -274,14 +274,6 @@ h1 em svg {
   border-radius: 18px 18px 4px 18px;
   font-size: 14px;
 }
-.scenery {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 9px;
-  margin: 0 0 12px;
-  overflow: hidden;
-}
 .answer-heading {
   font-weight: 680;
   font-size: 17px;
@@ -390,9 +382,33 @@ h1 em svg {
   margin: 12px 8px;
   color: var(--muted);
 }
+.home-shot, .home-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.home-shot img {
+  aspect-ratio: 1.9;
+  object-fit: cover;
+  object-position: top;
+}
+html[lang='zh-Hans'] .home-shot img {
+  object-position: bottom;
+  transform: scale(1.004);
+}
+.sample-switch[open] + .home-shot,
+.sample-switch[open] .demo-hint span:first-of-type,
+.sample-switch:not([open]) .demo-hint span:last-of-type {
+  display: none;
+}
+.demo-hint::-webkit-details-marker { display: none; }
+.demo-hint:hover { color: var(--purple); }
 .demo-hint {
   position: absolute;
-  top: calc(100% + 16px);
+  cursor: pointer;
+  list-style: none;
+  min-height: 44px;
+  top: calc(100% + 4px);
   width: 100%;
   justify-content: center;
   font-size: 15px;
@@ -821,16 +837,12 @@ html[lang='en'] .go strong {
   .answer-heading {
     font-size: 16px;
   }
-  .scenery {
-    max-height: 92px;
-    object-fit: cover;
-  }
   .address {
     height: 32px;
   }
   .demo-hint {
     font-size: 14px;
-    top: calc(100% + 11px);
+    top: 100%;
   }
   .window {
     border-radius: 13px;
@@ -911,11 +923,6 @@ html[lang='zh-Hans'] .answer-text mark {
   .address .dots i {
     width: 7px;
     height: 7px;
-  }
-  .scenery {
-    display: block;
-    width: 100%;
-    height: clamp(76px, 23vw, 100px);
   }
 }
 @media (max-width: 370px) {
