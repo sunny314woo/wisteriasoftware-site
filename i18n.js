@@ -319,7 +319,11 @@
     const currentAttr = opts.ariaCurrent ? ` aria-current="${opts.ariaCurrent}"` : "";
     const alternate = item.zhHref ? ` data-zh-href="${item.zhHref}"` : "";
     const localizeAttr = item.localize === false ? ' data-i18n-localize="false"' : "";
-    const productLink = ["outline-pro.html", "outlinesave.html"].includes(page)
+    // On the product page, ordinary self-links already have a localized path.
+    // Keep the existing link handler for extension referrals and all pricing URLs.
+    const localSection = page === "outlinesave.html" && pageKey() === page
+      && !new URLSearchParams(location.search).has("source");
+    const productLink = !localSection && ["outline-pro.html", "outlinesave.html"].includes(page)
       ? ` data-outlinesave-link="${sharedPublicHref(item.href)}"` : "";
     const externalAttrs = shouldOpenNewTab(item.href) ? ' target="_blank" rel="noopener noreferrer"' : "";
     const indexAttr = opts.subtabIndex !== undefined ? ` data-subtab-index="${opts.subtabIndex}"` : "";
