@@ -32,7 +32,7 @@
         "url": "https://wisteriasoftware.uk/",
         "email": "support@wisteriasoftware.uk"
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-26"
     }
   </script>
   <link rel="stylesheet" href="style.css?v=20261224-r2" />
@@ -58,7 +58,7 @@
       <p class="subtitle">
         适用于 <strong>Wisteria Software</strong> 产品，包括 <strong>ChatGPT 对话目录、搜索与导出｜OutlineSave</strong>、
         <strong>Inbox Capture</strong> 和 <strong>Inbox Local / Wisteria Inbox</strong><br />
-        <strong>最后更新：</strong>2026 年 12 月 12 日
+        <strong>最后更新：</strong>2026 年 12 月 26 日
       </p>
     </div>
 
@@ -120,19 +120,17 @@
       <p data-i18n="content.privacy.analyticsV1"><strong>使用统计</strong>：记录主要功能使用次数、目录条目数量、付费提示展示和选择、试用结果、价格页访问及结账步骤，并使用随机安装标识和购买流程标识。通过升级链接购买时，购买流程标识可将这些操作与订单或订阅及其购买邮箱关联，用于衡量转化、改进产品。采集范围不包含对话正文、标题、搜索词、标注和文件名。使用事件明细最多保留90天，账务记录按适用要求保留。</p>
     </section>
 
-    <section>
-      <h2>3. Inbox Capture</h2>
-      <p>
-        <strong>Inbox Capture</strong> 用于捕捉用户选定的浏览器内容，并发送到本地 Inbox 工作流。你捕捉的内容主要在你的设备上处理。
-      </p>
-      <p>
-        如果启用了本地集成，Inbox Capture 可能会从浏览器连接到同一设备上运行的服务，例如 <code>127.0.0.1</code> 或
-        <code>localhost</code> 这样的本地端点，以便将捕捉内容传入你的本地 Inbox 环境。
-      </p>
-      <p>
-        仅因为你使用本地捕捉流程，我们不会把捕捉的页面内容经由我们的服务器转发。如果未来某项功能引入对捕捉内容的云端处理，
-        该功能应在使用点明确说明。
-      </p>
+    <section id="inbox-capture" style="scroll-margin-top: 1.25rem">
+      <h2 data-i18n="content.privacy.m024">3. Inbox Capture</h2>
+      <p data-i18n="content.privacy.m025"><strong>本机保存</strong>　Inbox Capture 处理你选择的文字、图片和网页。浏览器可保存标题、原文链接、标签、笔记和附件，以及草稿、待发送内容和偏好设置。清除扩展数据或卸载扩展可能删除这些记录和浏览器内的备份。</p>
+      <p data-i18n="content.privacy.m026"><strong>本机移交与导出</strong>　发送到 Inbox Local 或使用直送功能时，扩展通过同一台电脑上的 <code>127.0.0.1</code> 传送剪藏并核对回执。旧版设置中的本地用户标识可能随剪藏发送。要将 Markdown 笔记和已保存的图片写入本地文件夹或 Obsidian 笔记库，需由你选择并授权文件夹。扩展会在本机记住该选择。</p>
+      <p data-i18n="content.privacy.m027"><strong>Google Drive 授权</strong>　在支持 Google Drive 的版本中，云端备份默认关闭。首次连接需要你授权，仅连接不会上传剪藏。<code>drive.file</code> 权限仅涵盖扩展创建或你明确授权给它的文件，扩展无法访问整个云盘。</p>
+      <p data-i18n="content.privacy.captureAccount">扩展使用 Google 返回的账号标识和邮箱核对目标账号，并检查云盘剩余空间。本机会保存账号标识的摘要、遮挡后的邮箱提示、文件和文件夹编号、版本及校验信息。访问令牌由 Chrome 管理。</p>
+      <p data-i18n="content.privacy.captureContents"><strong>上传内容</strong>　单条导出只发送这条剪藏的 Markdown、可用的原文链接和已保存的图片。备份包含已保存的剪藏、标题、链接、附件和基础偏好，不包含未完成草稿、发件箱或 Inbox Local 知识库。文件直接写入你的 Google Drive。剪藏、备份和 Google 令牌在此过程中不经过 Wisteria Software 的服务器。</p>
+      <p data-i18n="content.privacy.captureSchedule"><strong>备份时间</strong>　你可以手动备份一次，也可以单独开启自动备份。开启后先检查一次，有变化时通常约 1 分钟后合并检查，每 10 分钟再检查一次，只上传变化的内容。关闭侧栏后仍可检查。退出浏览器、设备休眠或离线时可能延迟。</p>
+      <p data-i18n="content.privacy.captureRestore"><strong>恢复与删除</strong>　备份含明文，请将文件夹设为私密。预览和恢复时，扩展读取并校验你选择的备份，只补回缺失的剪藏，保留本机修改，不会自动发送到 Inbox Local。删除本机剪藏不会清除历史备份。</p>
+      <p data-i18n="content.privacy.captureDisconnect">断开连接会停止自动备份并清除本机连接信息，保留本机剪藏和云盘文件。你可以在 Google Drive 删除云端文件，并在 <a href="https://myaccount.google.com/connections">Google 账号</a>中撤销授权。</p>
+      <p data-i18n="content.privacy.captureLimitedUse">Google 根据其<a href="https://policies.google.com/privacy">隐私政策</a>处理云盘文件。Inbox Capture 仅为你选择的云盘功能使用 Google 用户数据，使用和传输从 Google API 获取的数据时遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括受限使用要求。</p>
     </section>
 
     <section>
@@ -211,7 +209,7 @@
   <footer data-shared-footer=""><div class="footer-company"><div class="footer-wordmark"><img src="/asset/wisteria-header-mark.svg" width="26" height="28" alt="">Wisteria Software</div><p>© 2026 Wisteria Software Ltd.<br><span data-i18n="shared.company.registration" data-i18n-original-html="Registered in England and Wales.">在英格兰和威尔士注册。</span><br><span data-i18n="shared.company.number" data-i18n-original-html="Company No. ">公司编号：</span>16965144<br><span data-i18n="shared.company.email" data-i18n-original-html="Email: ">邮箱：</span><a href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a></p><div class="footer-social"><a class="footer-social-x" href="https://x.com/jerry654cat" target="_blank" rel="noopener noreferrer" aria-label="Anna · X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>Anna</span></a></div></div><div class="footer-links"><div class="footer-group"><h2 data-footer-group="products" data-i18n-original-text="Products">产品</h2><ul role="list"><li><a data-i18n-base-href="outlinesave.html" href="/zh-Hans/outlinesave" data-i18n-original-text="OutlineSave">OutlineSave</a></li><li><a data-i18n-base-href="inbox.html" href="/zh-Hans/inbox" data-i18n-original-text="Inbox AI Library">Inbox AI Library</a></li><li><a data-i18n-base-href="inbox-capture.html" href="/zh-Hans/inbox-capture" data-i18n-original-text="Inbox Capture">Inbox Capture</a></li><li><a data-i18n-base-href="englishflow/" data-i18n-localize="false" href="/englishflow/" data-i18n-original-text="EnglishFlow">EnglishFlow</a></li><li><a data-i18n-base-href="blue-bunny-play/" data-zh-href="/blue-bunny-play/zh-Hans/" href="/blue-bunny-play/zh-Hans/" data-i18n-original-text="Blue Bunny Player">蓝兔播放器</a></li></ul></div><div class="footer-group"><h2 data-footer-group="support" data-i18n-original-text="Help &amp; Support">帮助与支持</h2><ul role="list"><li><a data-i18n-key="support-help-guides" data-i18n-base-href="support.html#help-guides" href="/zh-Hans/support#help-guides" data-i18n-original-text="Help &amp; Guides">帮助与指南</a></li><li><a data-i18n-key="blog" data-i18n-base-href="https://blog.wisteriasoftware.uk/" data-i18n-localize="false" href="https://blog.wisteriasoftware.uk/" data-i18n-original-text="Blog &amp; Tutorials">博客与教程</a></li><li><a data-i18n-key="support-contact" data-i18n-base-href="support.html#contact" href="/zh-Hans/support#contact" data-i18n-original-text="Contact Support">联系支持</a></li></ul></div><div class="footer-group"><h2 data-footer-group="legal" data-i18n-original-text="Legal &amp; Policies">法律与政策</h2><ul role="list"><li><a data-i18n-base-href="privacy.html" href="/zh-Hans/privacy" data-i18n-original-text="Privacy Policy">隐私政策</a></li><li><a data-i18n-base-href="englishflow-privacy.html" href="/zh-Hans/englishflow-privacy" data-i18n-original-text="EnglishFlow Privacy">EnglishFlow 隐私政策</a></li><li><a data-i18n-base-href="terms.html" href="/zh-Hans/terms" data-i18n-original-text="Terms of Service">服务条款</a></li><li><a data-i18n-base-href="refund.html" href="/zh-Hans/refund" data-i18n-original-text="Refund Policy">退款政策</a></li></ul></div></div></footer>
 
   <script src="i18n/config.js?v=20261224-r2" defer></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261224-r1" defer></script>
+  <script src="i18n/locales/zh-Hans.js?v=20261226-capture" defer></script>
   <script src="i18n.js?v=20261224-r2" defer></script>
   <script src="analytics.js" defer></script>
 </body>

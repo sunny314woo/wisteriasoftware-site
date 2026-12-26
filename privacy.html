@@ -35,7 +35,7 @@
         "url": "https://wisteriasoftware.uk/",
         "email": "support@wisteriasoftware.uk"
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-26"
     }
   </script>
   <link rel="stylesheet" href="site-header.css?v=20261224-r2">
@@ -53,7 +53,7 @@
       <p class="subtitle" data-i18n="content.privacy.m002">
         For <strong>Wisteria Software</strong> products, including <strong>OutlineSave</strong>,
         <strong>Inbox Capture</strong>, and <strong>Inbox Local / Wisteria Inbox</strong><br>
-        <strong>Last updated:</strong> December 12, 2026
+        <strong>Last updated:</strong> December 26, 2026
       </p>
     </div>
 
@@ -127,22 +127,17 @@
       <p data-i18n="content.privacy.analyticsV1"><strong>Usage statistics</strong>: We record feature-use counts, outline entry counts, paywall displays and choices, trial results, pricing-page visits and checkout steps with random installation and purchase-flow identifiers. When you follow an upgrade link, the purchase-flow identifier can connect those actions to your order or subscription, including its purchase email, to measure conversion and improve the product. Conversation content, titles, search terms, annotations and filenames are excluded. Usage event records are kept for up to 90 days; billing records follow their applicable retention requirements.</p>
     </section>
 
-    <section>
+    <section id="inbox-capture" style="scroll-margin-top: 1.25rem">
       <h2 data-i18n="content.privacy.m024">3. Inbox Capture</h2>
-      <p data-i18n="content.privacy.m025">
-        <strong>Inbox Capture</strong> is designed to capture user-selected browser content and send it into a local
-        Inbox workflow. The content you capture is processed primarily on your device.
-      </p>
-      <p data-i18n="content.privacy.m026">
-        If local integration is enabled, Inbox Capture may connect from the browser to a service running on the same
-        device, such as a local endpoint like <code>127.0.0.1</code> or <code>localhost</code>, in order to pass
-        captured content into your local Inbox environment.
-      </p>
-      <p data-i18n="content.privacy.m027">
-        We do not route captured page content through our servers merely because you use the capture flow locally.
-        If a future feature introduces cloud handling for captured content, that feature should state so clearly at
-        the point of use.
-      </p>
+      <p data-i18n="content.privacy.m025"><strong>On your device.</strong> Inbox Capture processes the text, images and pages you choose. It can save the title, source URL, tags, notes and attachments in your browser, along with drafts, pending transfers and preferences. Clearing extension data or uninstalling can remove these records and browser backups.</p>
+      <p data-i18n="content.privacy.m026"><strong>Local transfers and exports.</strong> When you send a clip to Inbox Local or use direct delivery, the extension contacts <code>127.0.0.1</code> on the same computer to send the clip and verify receipt. Older settings may include a local user ID. To write Markdown and saved images to a local folder or Obsidian vault, you choose the folder and grant access. The extension remembers that choice on this device.</p>
+      <p data-i18n="content.privacy.m027"><strong>Optional Google Drive access.</strong> In versions with Drive support, cloud backup is off by default. Connecting requires your consent and does not upload clips. The <code>drive.file</code> permission covers files the extension creates or you explicitly share with it, not your entire Drive.</p>
+      <p data-i18n="content.privacy.captureAccount">The extension uses your Google account identifier and email to verify the destination and checks available storage. It keeps a hashed account identifier, a masked email hint, file and folder IDs, version details and checksums locally. Chrome manages access tokens.</p>
+      <p data-i18n="content.privacy.captureContents"><strong>What goes to Drive.</strong> Exporting a single clip sends its Markdown, source link if available and saved images. A backup includes saved clips, titles, links, attachments and basic preferences. It excludes unfinished drafts, the Outbox and the Inbox Local library. Files go directly to your Drive. Wisteria Software servers do not receive your clips, backups or Google tokens through this process.</p>
+      <p data-i18n="content.privacy.captureSchedule"><strong>When backups run.</strong> You can back up once or turn on automatic backup separately. When enabled, Chrome checks immediately, about a minute after changes and every 10 minutes, even with the side panel closed. Only changes are uploaded. Checks may be delayed while Chrome is closed, your device is asleep or you are offline.</p>
+      <p data-i18n="content.privacy.captureRestore"><strong>Restore and deletion.</strong> Backup files contain readable text. Keep the folder private. When you preview and restore a backup, the extension reads and verifies the files you select. It adds missing clips without overwriting edits or sending them to Inbox Local. Deleting a local clip does not erase earlier backups.</p>
+      <p data-i18n="content.privacy.captureDisconnect">Disconnecting stops automatic backup and clears the connection on this device. Local clips and files in Drive remain. You can delete cloud files in Google Drive and revoke access in your <a href="https://myaccount.google.com/connections">Google Account</a>.</p>
+      <p data-i18n="content.privacy.captureLimitedUse">Google handles files under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. Inbox Capture uses Google user data only for the Drive features you choose. Its use and transfer of data from Google APIs follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
     </section>
 
     <section>
@@ -237,7 +232,7 @@
   <footer data-shared-footer=""><div class="footer-company"><div class="footer-wordmark"><img src="/asset/wisteria-header-mark.svg" width="26" height="28" alt="">Wisteria Software</div><p>© 2026 Wisteria Software Ltd.<br><span data-i18n="shared.company.registration" data-i18n-original-html="Registered in England and Wales.">Registered in England and Wales.</span><br><span data-i18n="shared.company.number" data-i18n-original-html="Company No. ">Company No. </span>16965144<br><span data-i18n="shared.company.email" data-i18n-original-html="Email: ">Email: </span><a href="mailto:support@wisteriasoftware.uk">support@wisteriasoftware.uk</a></p><div class="footer-social"><a class="footer-social-x" href="https://x.com/jerry654cat" target="_blank" rel="noopener noreferrer" aria-label="Anna · X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>Anna</span></a></div></div><div class="footer-links"><div class="footer-group"><h2 data-footer-group="products" data-i18n-original-text="Products">Products</h2><ul role="list"><li><a data-i18n-base-href="outlinesave.html" href="/outlinesave" data-i18n-original-text="OutlineSave">OutlineSave</a></li><li><a data-i18n-base-href="inbox.html" href="/inbox" data-i18n-original-text="Inbox AI Library">Inbox AI Library</a></li><li><a data-i18n-base-href="inbox-capture.html" href="/inbox-capture" data-i18n-original-text="Inbox Capture">Inbox Capture</a></li><li><a data-i18n-base-href="englishflow/" data-i18n-localize="false" href="/englishflow/" data-i18n-original-text="EnglishFlow">EnglishFlow</a></li><li><a data-i18n-base-href="blue-bunny-play/" data-zh-href="/blue-bunny-play/zh-Hans/" href="/blue-bunny-play/" data-i18n-original-text="Blue Bunny Player">Blue Bunny Player</a></li></ul></div><div class="footer-group"><h2 data-footer-group="support" data-i18n-original-text="Help &amp; Support">Help &amp; Support</h2><ul role="list"><li><a data-i18n-key="support-help-guides" data-i18n-base-href="support.html#help-guides" href="/support#help-guides" data-i18n-original-text="Help &amp; Guides">Help &amp; Guides</a></li><li><a data-i18n-key="blog" data-i18n-base-href="https://blog.wisteriasoftware.uk/" data-i18n-localize="false" href="https://blog.wisteriasoftware.uk/" data-i18n-original-text="Blog &amp; Tutorials">Blog &amp; Tutorials</a></li><li><a data-i18n-key="support-contact" data-i18n-base-href="support.html#contact" href="/support#contact" data-i18n-original-text="Contact Support">Contact Support</a></li></ul></div><div class="footer-group"><h2 data-footer-group="legal" data-i18n-original-text="Legal &amp; Policies">Legal &amp; Policies</h2><ul role="list"><li><a data-i18n-base-href="privacy.html" href="/privacy" data-i18n-original-text="Privacy Policy">Privacy Policy</a></li><li><a data-i18n-base-href="englishflow-privacy.html" href="/englishflow-privacy" data-i18n-original-text="EnglishFlow Privacy">EnglishFlow Privacy</a></li><li><a data-i18n-base-href="terms.html" href="/terms" data-i18n-original-text="Terms of Service">Terms of Service</a></li><li><a data-i18n-base-href="refund.html" href="/refund" data-i18n-original-text="Refund Policy">Refund Policy</a></li></ul></div></div></footer>
 
   <script src="i18n/config.js?v=20261224-r2" defer=""></script>
-  <script src="i18n/locales/zh-Hans.js?v=20261224-r1" defer=""></script>
+  <script src="i18n/locales/zh-Hans.js?v=20261226-capture" defer=""></script>
   <script src="i18n.js?v=20261224-r2" defer=""></script>
   <script src="analytics.js" defer=""></script>
 
