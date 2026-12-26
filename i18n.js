@@ -180,6 +180,16 @@
     return /^(?:https?:|mailto:|tel:)/i.test(href);
   }
 
+  function shouldOpenNewTab(href) {
+    if (!isExternalHref(href)) return false;
+    try {
+      const host = new URL(href).hostname.toLowerCase();
+      return host !== "wisteriasoftware.uk" && host !== "blog.wisteriasoftware.uk";
+    } catch (_) {
+      return true;
+    }
+  }
+
   function sharedPublicHref(href) {
     if (!href || href.startsWith("#") || isExternalHref(href)) return href;
     const pathname = href.split(/[?#]/, 1)[0];
@@ -311,7 +321,7 @@
     const localizeAttr = item.localize === false ? ' data-i18n-localize="false"' : "";
     const productLink = ["outline-pro.html", "outlinesave.html"].includes(page)
       ? ` data-outlinesave-link="${sharedPublicHref(item.href)}"` : "";
-    const externalAttrs = isExternalHref(item.href) ? ' target="_blank" rel="noopener noreferrer"' : "";
+    const externalAttrs = shouldOpenNewTab(item.href) ? ' target="_blank" rel="noopener noreferrer"' : "";
     const indexAttr = opts.subtabIndex !== undefined ? ` data-subtab-index="${opts.subtabIndex}"` : "";
     return `<a class="${classes}"${currentAttr}${indexAttr} data-i18n-key="${key}" data-i18n-base-href="${item.href}"${alternate}${localizeAttr}${productLink}${externalAttrs} href="${sharedPublicHref(item.href)}">${item.label}</a>`;
   }
@@ -399,7 +409,7 @@
           const keyAttr = item.i18nKey ? ` data-i18n-key="${item.i18nKey}"` : "";
           const alternate = item.zhHref ? ` data-zh-href="${item.zhHref}"` : "";
           const localizeAttr = item.localize === false ? ' data-i18n-localize="false"' : "";
-          const externalAttrs = isExternalHref(item.href) ? ' target="_blank" rel="noopener noreferrer"' : "";
+          const externalAttrs = shouldOpenNewTab(item.href) ? ' target="_blank" rel="noopener noreferrer"' : "";
           return `<li><a${keyAttr} data-i18n-base-href="${item.href}"${alternate}${localizeAttr}${externalAttrs} href="${sharedPublicHref(item.href)}">${item.label}</a></li>`;
         }).join("");
         return `<div class="footer-group"><h2 data-footer-group="${group.id}">${group.label}</h2><ul role="list">${items}</ul></div>`;

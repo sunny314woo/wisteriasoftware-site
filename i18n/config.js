@@ -177,10 +177,6 @@
           href: "https://x.com/jerry654cat",
           label: "Anna",
         },
-        xiaohongshu: {
-          image: "assets/xiaohongshu-card-bottom.png",
-          label: "Xiaohongshu",
-        },
       },
       company: {
         year: 2026,
