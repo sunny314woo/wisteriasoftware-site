@@ -129,7 +129,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "englishflow-privacy.html": {
       "title": "EnglishFlow 隐私政策 - Wisteria Software",
-      "description": "EnglishFlow Chrome 扩展的隐私政策，说明翻译、改写、上下文回复辅助、API Key、本地存储和 Wisteria Software API 的数据处理方式。"
+      "description": "EnglishFlow 在 Chrome 和 Microsoft Edge 上的隐私政策，说明翻译、改写、上下文回复辅助、API Key、本地存储和 Wisteria Software API 的数据处理方式。"
     },
     "pricing.html": {
       "title": "OutlineSave PRO — 订阅与终身授权",
@@ -370,7 +370,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hans"]={
     },
     "englishflow_privacy": {
       "m001": "EnglishFlow 隐私政策",
-      "m002": "适用于 <strong>EnglishFlow: Read in your language. Reply naturally in theirs.</strong>，由 <strong>Wisteria Software Ltd.</strong> 提供的 Chrome 扩展。<br /><strong>最后更新：</strong>2026 年 7 月 18 日",
+      "m002": "适用于 <strong>EnglishFlow: Read in your language. Reply naturally in theirs.</strong>，由 <strong>Wisteria Software Ltd.</strong> 提供的 Chrome 和 Microsoft Edge 扩展。<br /><strong>最后更新：</strong>2026 年 12 月 27 日",
       "m003": "<strong>隐私摘要：</strong>",
       "m004": "<strong>单一用途：</strong>EnglishFlow 帮助用户在支持的网站上进行多语言阅读、翻译、改写和回复。",
       "m005": "<strong>用户触发处理：</strong>只有当你请求翻译、改写或回复辅助时，相关文本才会发送给 AI 服务处理。",
