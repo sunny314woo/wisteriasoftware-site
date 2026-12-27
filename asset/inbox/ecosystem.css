@@ -8,7 +8,7 @@ main .wf-ecosystem div p.wf-eco-lead { color: #62546f; line-height: 1.6; font-si
 .wf-ecosystem figure { margin: 0; }
 .wf-ecosystem picture, .wf-ecosystem img { display: block; width: 100%; height: auto; max-width: 100%; }
 .wf-ecosystem figcaption { color: #655c6e; font-size: 13px; line-height: 1.65; margin-top: 13px; max-width: 100%; }
-@media (max-width: 600px) { .wf-ecosystem { margin-top: 12px; padding-bottom: 10px; } main .wf-ecosystem div p.wf-eco-lead { font-size: 16px; } .wf-ecosystem img { aspect-ratio: 370 / 600; } }
+@media (max-width: 600px) { .wf-ecosystem { margin-top: 12px; padding-bottom: 10px; } main .wf-ecosystem div p.wf-eco-lead { font-size: 16px; } .wf-ecosystem img { aspect-ratio: 370 / 620; } }
 
 main.ib > .wf-ecosystem { width: min(1080px, 90%); margin-inline: auto; }
 @media (max-width: 600px) { #top > .wf-ecosystem { width: 90%; margin-inline: auto; } }
