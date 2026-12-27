@@ -1,0 +1,14 @@
+/* Scoped, responsive product relationship diagram. */
+.wf-ecosystem { box-sizing: border-box; grid-column: 1 / -1; width: 100%; max-width: 1120px; min-width: 0; align-self: start; margin: 28px auto 0; padding: 0 0 24px; color: #30263d; }
+.wf-ecosystem .wf-eco-zh { display: none; }
+html:lang(zh) .wf-ecosystem .wf-eco-zh { display: block; }
+html:lang(zh) .wf-ecosystem .wf-eco-en { display: none; }
+main .wf-ecosystem div h2 { font-size: clamp(25px, 3vw, 37px); line-height: 1.2; letter-spacing: -.025em; margin: 0 0 10px; font-weight: 680; text-wrap: balance; }
+main .wf-ecosystem div p.wf-eco-lead { color: #62546f; line-height: 1.6; font-size: 17px; margin: 0 0 20px; max-width: 65ch; }
+.wf-ecosystem figure { margin: 0; }
+.wf-ecosystem picture, .wf-ecosystem img { display: block; width: 100%; height: auto; max-width: 100%; }
+.wf-ecosystem figcaption { color: #655c6e; font-size: 13px; line-height: 1.65; margin-top: 13px; max-width: 100%; }
+@media (max-width: 600px) { .wf-ecosystem { margin-top: 12px; padding-bottom: 10px; } main .wf-ecosystem div p.wf-eco-lead { font-size: 16px; } .wf-ecosystem img { aspect-ratio: 370 / 600; } }
+
+main.ib > .wf-ecosystem { width: min(1080px, 90%); margin-inline: auto; }
+@media (max-width: 600px) { #top > .wf-ecosystem { width: 90%; margin-inline: auto; } }
