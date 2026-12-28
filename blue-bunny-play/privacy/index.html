@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · Blue Bunny Player | Wisteria Software</title>
-  <meta name="description" content="Blue Bunny Player on iPhone and Apple TV · Your iPhone library / Purchases and support">
+  <meta name="description" content="How Blue Bunny Player uses Google Drive data, protects your media and lets you disconnect or delete local records.">
   <link rel="canonical" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/">
   <link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/">
   <link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/privacy/">
@@ -12,13 +12,13 @@
   <link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/privacy/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Blue Bunny Player · Privacy policy">
-  <meta property="og:description" content="Blue Bunny Player on iPhone and Apple TV · Your iPhone library / Purchases and support">
+  <meta property="og:description" content="How Blue Bunny Player uses Google Drive data, protects your media and lets you disconnect or delete local records.">
   <meta property="og:url" content="https://wisteriasoftware.uk/blue-bunny-play/privacy/">
-  <meta property="og:image" content="https://wisteriasoftware.uk/blue-bunny-play/media/en-US/02-video-screen.jpg">
+  <meta property="og:image" content="https://wisteriasoftware.uk/blue-bunny-play/media/tv79/en/library.jpg">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/blue-bunny-play/media/blue-bunny.svg">
+  <link rel="icon" type="image/png" href="/blue-bunny-play/media/iphone-icon.png">
   <link rel="stylesheet" href="/site-header.css">
-  <link rel="stylesheet" href="/blue-bunny-play/guide.css">
+  <link rel="stylesheet" href="/blue-bunny-play/guide.css?v=20261229tv79">
   <link rel="stylesheet" href="/site-footer.css">
 </head>
 <body>
@@ -52,7 +52,7 @@
 </header>
 <main>
   <div class="guide-title">
-    <a href="/blue-bunny-play/"><img src="/blue-bunny-play/media/blue-bunny.svg" width="48" height="48" alt="">Blue Bunny Player</a>
+    <a href="/blue-bunny-play/"><img src="/blue-bunny-play/media/iphone-icon.png" width="48" height="48" alt="">Blue Bunny Player</a>
     <h1>Privacy policy</h1>
   </div>
   <div class="guide-layout">
@@ -62,22 +62,43 @@
       <a href="#purchases">Purchases and support</a>
       <a href="#family">Shared TVs</a>
       <a href="#device">On your TV</a>
-      <a href="#servers">Home servers</a>
+      <a href="#servers">Other sources</a>
       <a href="#data">Apple TV · What we receive</a>
       <a href="#access">Apple TV · Your choices</a>
       <a href="#contact">Privacy questions</a>
     </nav>
     <article>
+      <p class="privacy-intro">You can play local media and samples without a Google account. On a shared device, an adult should choose a folder suitable for everyone who can use the device.</p>
+      <p class="privacy-actions"><a href="#google-drive">Google Drive</a><a href="#remove-drive">Disconnect and delete data</a><a href="#contact">Contact us</a></p>
     <section id="iphone">
       <h2>Your iPhone library</h2>
-      <p>Your selected folder bookmark, imported copies, artwork, subtitles, favorites, history and settings are stored locally. We do not receive your media, paths or listening history. If you choose files from a provider in Files, that provider may download them under its own privacy policy. The App Store build does not look up lyrics online or sync your library to our servers.</p>
+      <p>Your selected folder bookmark, imported copies, artwork, subtitles, favorites, history and settings are stored locally. When you play local files, the app does not send us your media, paths or listening history. If you choose files from a provider in Files, that provider may download them under its own privacy policy. The App Store build does not look up lyrics online or sync your library to our servers.</p>
     </section>
     <section id="google-drive">
       <h2>Google Drive on iPhone</h2>
-      <p>Direct Google Drive access is available only in the iPhone test build. If you choose to connect, Google asks for read-only access to view and download all your Drive files. Choosing a folder limits what the player displays, but the Google permission covers the whole Drive. The player cannot use this permission to edit, share or delete files.</p>
-      <p>The app reads your account email or display name to identify the connection. It lists folders so you can choose a library, reads file names and metadata, and downloads image data and portions of media for previews and playback. The iPhone connects directly to Google over HTTPS. Wisteria Software does not receive your Google credentials or media on its servers or use Google data for advertising.</p>
-      <p>In the test build, automatic lyrics lookup is on by default. If no local lyrics are found, LRCLIB may receive a track title derived from song metadata or a filename, along with the network address of the request. Audio is not sent. To prevent automatic queries, turn off automatic lyrics lookup in Settings → Playback before listening. Manual searches send the search text.</p>
-      <p>The app keeps the refresh token, account label and selected folder in the device’s Keychain until you disconnect or replace the connection. Choose Disconnect Google Drive to remove this binding. To revoke Google’s permission, remove Blue Bunny Player from your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Disconnecting does not erase local history or cached artwork. Deleting the app and its data clears those local records. Original Drive files are unchanged.</p>
+      <p>These details apply to the iPhone preview with direct Drive access. The App Store edition can play downloaded files without connecting your Google account.</p>
+      <h3>What the permission covers</h3>
+      <p>The iPhone preview lets an adult connect a Google account. Google’s <code>drive.readonly</code> permission allows the app to view and download <strong>all files in that Drive</strong>. The folder you select limits the library shown in the app. It does not narrow the Google permission. The app cannot use this permission to change, share or delete your files.</p>
+      <h3>What we read and why</h3>
+      <p>The app requests your display name and email address from Google Drive and uses an available value to identify the account. As you browse, it lists folders so you can choose one below the top level. When you open or refresh the library, the app reads the directory entries in the selected folder and its subfolders. This includes metadata for files that the app then filters out on your phone. Names, file and folder IDs, file types, sizes, modification dates and download permissions help build your video list, playlists and photo albums.</p>
+      <p>For previews and playback, the app loads images and reads audio and video in segments directly from Google. It creates thumbnails and remembers playback progress on your device. The app does not back up your Drive or sync it in the background.</p>
+      <h3>Where the data goes</h3>
+      <p>In this preview, your phone connects to Google over HTTPS. Wisteria Software does not receive your Drive files, metadata or tokens on its servers. The preview does not send raw, derived or aggregated Drive data to external cloud storage, analytics, advertising, lyrics or AI services. Online lyrics lookup is disabled. The app provides iOS with the title, playlist name, artwork and playback progress for Now Playing. They may appear on the Lock Screen or a playback device you select.</p>
+      <h3>Storage and protection</h3>
+      <p>Sign-in opens a Google page in the system authentication window. The app never receives your password. It protects sign-in with PKCE and holds short-lived access tokens in memory. The refresh token, account label and folder details stay in the encrypted Keychain on this device until you disconnect or replace the connection. App data is kept in storage protected by the operating system.</p>
+      <h3 id="limited-use">Limited Use</h3>
+      <p>In this iPhone preview, Blue Bunny Player’s use and transfer of Google user data, including raw data and any derived or aggregated data, comply with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API policy</a>.</p>
+      <p>We use Drive data only to provide the library and playback features you choose. We do not sell it or use it for advertising, credit decisions or general AI model training. Our staff cannot view your Drive files through our servers. If you request support, we review only the details you choose to send.</p>
+      <h3 id="remove-drive">Disconnect, revoke access and delete data</h3>
+      <ol>
+        <li><strong>On the device</strong> open Settings → Google Drive → Disconnect Google Drive. This removes the saved connection on that device. It does not revoke the grant at Google or clear playback records. Repeat on each connected device.</li>
+        <li><strong>At Google</strong> open <a href="https://myaccount.google.com/connections">Google Account connections</a>, choose Blue Bunny Player and remove its access. Revoking permission does not erase local records.</li>
+        <li><strong>On your phone</strong> artwork, favorites, blocked titles, playback history and progress may remain until cleared or replaced. To remove remaining app data, disconnect first, then use Delete App in iPhone Storage. Offloading keeps data. Deleting the app also removes other local settings and in-app copies. Save anything you need first. Your originals in Drive are untouched.</li>
+      </ol>
+      <p><a href="#contact">Request deletion of information you sent to support</a></p>
+      <h3 id="family-tests">Separate family test builds</h3>
+      <p>The separate iPhone family test uses <code>drive.readonly</code> for its Drive library. Automatic lyrics lookup is on by default in some test builds, including for music from Drive. If local lyrics are missing, LRCLIB can receive the song title from metadata or a filename and see your IP address. No audio or credentials are sent to this service. Turn off automatic lyrics in Settings → Playback before listening to prevent those requests. Manual searches send your query.</p>
+      <p>The experimental Apple TV connection and its iPhone file selector use a separate Google permission, <code>drive.file</code>. Google allows the app to manage specific files authorized for it. The player only reads those files. Connecting the iPhone library does not grant the TV access.</p>
     </section>
     <section id="purchases">
       <h2>Purchases and support</h2>
@@ -93,12 +114,18 @@
       <p>The app stores playback and display preferences, progress, ratings and some media cache data locally. Connection settings and authorization credentials let the app reconnect to sources you choose.</p>
     </section>
     <section id="servers">
-      <h2>Home servers</h2>
+      <h2>Other sources</h2>
+      <h3>SMB and Jellyfin</h3>
       <p>When you use SMB or Jellyfin, your TV connects to the server you specify. It sends authentication information and requests folders, media and playback data. The server operator controls its own logs. Connect only to servers you trust.</p>
+      <h3 id="onedrive">Microsoft OneDrive in family test builds</h3>
+      <p>If you connect a personal Microsoft account, <code>Files.Read</code> lets the player read your OneDrive files. The folder you choose limits the library view. The player checks the account and drive, lists folders and reads files for playback.</p>
+      <p>The player requests <code>offline_access</code> to renew the connection. It stores authorization tokens in the device Keychain. Disconnect OneDrive on each device to remove its saved connection. To revoke access, remove Blue Bunny Player from the apps with access to your Microsoft account.</p>
+      <h3 id="baidu">Baidu Netdisk in test builds</h3>
+      <p>If you connect Baidu Netdisk, our pairing service requests folder listings and playback links. It stores the device binding, encrypted authorization credentials and the selected folder’s path and ID. To end access, revoke permission at Baidu. Contact us to request deletion of the binding. Do not send any credentials. This service does not handle Google Drive data.</p>
     </section>
     <section id="data">
       <h2>Apple TV · What we receive</h2>
-      <p>Wisteria Software does not receive your credentials, folder names, media or viewing history from this version. The app has no advertising or analytics services and does not track you.</p>
+      <p>When you use SMB or Jellyfin, the TV does not send credentials, folder names, media or viewing history to Wisteria Software. The app has no advertising or analytics services and does not track you.</p>
     </section>
     <section id="access">
       <h2>Apple TV · Your choices</h2>
@@ -106,7 +133,7 @@
     </section>
     <section id="contact">
       <h2>Privacy questions</h2>
-      <p>For privacy questions, contact Wisteria Software at <a href="mailto:apple@wisteriasoftware.uk">apple@wisteriasoftware.uk</a>. Include only the details needed to help you. Never send passwords, pairing codes or private media.</p>
+      <p>For a privacy question or to request deletion of information sent to support, email <a href="mailto:apple@wisteriasoftware.uk">apple@wisteriasoftware.uk</a>. Mention Blue Bunny Player and the date or subject of the message. Include only what is needed to find it. Never send passwords, codes, tokens or private media. We cannot erase files on your device or in your Drive remotely.</p>
     </section>
     </article>
   </div>

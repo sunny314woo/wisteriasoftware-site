@@ -1,4 +1,4 @@
-// Traditional Chinese for the standalone Blue Bunny Play footer.
+// Traditional Chinese for the standalone Blue Bunny Player footer.
 window.WISTERIA_I18N_DICTIONARIES ||= {};
 window.WISTERIA_I18N_DICTIONARIES["zh-Hant"] = {
   shared: {
@@ -12,7 +12,7 @@ window.WISTERIA_I18N_DICTIONARIES["zh-Hant"] = {
       "social-xhs": "小紅書",
       "outlinesave.html": "OutlineSave",
       "englishflow/": "EnglishFlow",
-      "blue-bunny-play/": "藍兔播放器",
+      "blue-bunny-play/": "Blue Bunny Player",
       "inbox.html": "Inbox AI Library",
       "inbox-capture.html": "Inbox Capture",
       "privacy.html": "隱私權政策",

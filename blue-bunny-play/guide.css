@@ -58,3 +58,17 @@ p { margin: 12px 0 0; color: #524a5d; }
 .tutorial { margin-block: 16px; }
 .tutorial summary { cursor: pointer; color: #603593; font-weight: 600; }
 .tutorial video { display: block; width: auto; max-width: 100%; max-height: 66vh; margin: 16px auto; border-radius: 12px; background: #111; }
+
+.guide-layout article [id] { scroll-margin-top: 18px; }
+.guide-layout h3 { margin: 28px 0 0; font-size: 20px; line-height: 1.35; }
+.guide-layout code { font-size: 0.97em; color: #543670; overflow-wrap: anywhere; }
+.guide-layout ol { padding-inline-start: 1.45em; margin: 14px 0; color: #524a5d; }
+.guide-layout li + li { margin-top: 12px; }
+.guide-layout li::marker { color: #68478d; font-weight: 600; }
+.privacy-intro { margin: 0; }
+.privacy-actions { display: flex; gap: 8px 22px; flex-wrap: wrap; margin: 14px 0 30px; }
+.guide-layout nav { max-height: calc(100vh - 152px); overflow-y: auto; }
+@media (max-width: 760px) {
+  .guide-title a { max-width: 100%; }
+  .guide-layout h3 { font-size: 19px; }
+}
