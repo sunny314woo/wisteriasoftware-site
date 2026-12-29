@@ -59,7 +59,7 @@
     <nav aria-label="本页目录">
       <a href="#iphone">iPhone 媒体库</a>
       <a href="#google-drive">iPhone 上的 Google Drive</a>
-      <a href="#purchases">购买与支持</a>
+      <a href="#purchases">iPhone 反馈</a>
       <a href="#family">共用电视</a>
       <a href="#device">电视上的数据</a>
       <a href="#servers">其他来源</a>
@@ -73,25 +73,28 @@
     <section id="iphone">
       <h2>iPhone 媒体库</h2>
       <p>目录访问书签、导入副本、封面、字幕、收藏、历史和设置保存在本机。播放本地文件时，应用不会向我们发送媒体、路径或收听记录。如果通过系统「文件」选择第三方存储中的文件，该服务可能按其政策下载文件。App Store 版本不会联网搜索歌词或向我们的服务器同步媒体库。</p>
+      <p>使用 iCloud Drive 时，通过系统「文件」选择文件夹。播放器将访问书签保存在这台 iPhone 上，仅读取所选文件夹中的内容。打开文件时，iOS 可能会下载文件。在「设置 → iCloud Drive → 更换文件夹」中重新选择，可替换已保存的书签。</p>
     </section>
     <section id="google-drive">
       <h2>iPhone 上的 Google Drive</h2>
-      <p>以下说明适用于提供 Google Drive 直连的 iPhone 预览版。App Store 版可播放已下载的文件，无需连接 Google 账号。</p>
-      <h3>授权范围</h3>
+      <p>在 iPhone 1.0.0 中，你可以通过 Google 选择器一次挑选多个文件。Google 的 <code>drive.file</code> 权限允许编辑获授权的文件。播放器只读取你选中的文件，不会扫描整个文件夹或自动加入新文件。</p>
+      <p>iPhone 通过 HTTPS 直接连接 Google。播放器请求显示名称、邮箱和账号标识，用于标明当前账号并区分不同账号。应用读取文件名、类型、大小、修改时间和下载权限，以展示和播放支持的媒体。Wisteria Software 的服务器不会收到这些文件、元数据或授权令牌。</p>
+      <p>登录 Google 时会打开系统认证窗口。访问令牌仅保留在内存中。刷新令牌、账号标签、账号标识和选中文件的标识保存在这台 iPhone 的钥匙串中，直到更换或断开账号。封面、文件信息缓存和播放记录可能仍留在本机。iOS 可在锁屏上显示标题、封面和进度。</p>
+      <h3>独立的 iPhone 全盘只读预览版</h3>
       <p>在 iPhone 预览版中，成年人可选择连接 Google 账号。Google 的 <code>drive.readonly</code> 权限允许应用查看和下载<strong>该云端硬盘中的所有文件</strong>。你选定的文件夹决定媒体库显示哪些内容，授权范围仍覆盖整个云端硬盘。应用无法通过这项权限修改、分享或删除文件。</p>
-      <h3>读取哪些数据，用来做什么</h3>
+      <h3>预览版的读取内容和用途</h3>
       <p>应用会向 Google Drive 请求显示名称和邮箱地址，并用其中一项标明当前账号。浏览时，应用列出文件夹，供你选择根目录下的某个文件夹。打开或刷新影音库时，应用会读取所选文件夹和子文件夹中的目录信息，再在手机上筛选可播放的内容。列表中不显示的文件也可能被读取名称、类型等信息。文件和文件夹的名称与标识、文件类型、大小、修改时间和下载权限用于整理视频列表、播放列表和相册。</p>
       <p>预览和播放时，应用直接从 Google 加载图片，分段读取音频和视频，并在设备上生成缩略图、记录播放进度。应用不会备份你的云端硬盘，也不会在后台同步整个媒体库。</p>
       <h3>数据传给谁</h3>
       <p>此预览版通过 HTTPS 直接连接 Google。Wisteria Software 的服务器不接收你的云盘文件、文件信息或授权令牌。此预览版关闭了在线歌词查询，不会把原始、衍生或汇总的云盘数据发送给外部云存储、分析、广告、歌词或人工智能服务。为了显示「正在播放」，应用会把曲名、播放列表名称、封面和进度交给 iOS。这些信息可能出现在锁屏或你选择的播放设备上。</p>
-      <h3>存储与保护</h3>
+      <h3>预览版的数据存储与保护</h3>
       <p>登录时，应用通过系统认证窗口打开 Google 页面，使用 PKCE 保护授权过程。应用不会取得你的密码。短期访问令牌只保存在内存中。刷新令牌、账号标签和文件夹信息保存在仅限本设备使用的加密钥匙串中，直到你断开或更换连接。其他本地记录由操作系统的应用存储保护机制保护。</p>
       <h3 id="limited-use">有限使用</h3>
-      <p>在这个 iPhone 预览版中，Blue Bunny Player 对 Google 用户数据（包括原始、衍生和汇总数据）的使用和传输遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的有限使用（Limited Use）要求，并遵守 <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API 政策</a>。</p>
+      <p>在 iPhone 1.0.0 和独立预览版中，Blue Bunny Player 对 Google 用户数据（包括原始、衍生和汇总数据）的使用和传输遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的有限使用（Limited Use）要求，并遵守 <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API 政策</a>。</p>
       <p>我们只使用云盘数据提供你选择的媒体库和播放功能。我们不出售这些数据，不将它们用于广告、信用评估或通用人工智能模型训练。工作人员无法通过我们的服务器查看你的云盘文件。处理支持请求时，我们只查看你主动提供的资料。</p>
       <h3 id="remove-drive">断开连接、撤销授权与删除数据</h3>
       <ol>
-        <li><strong>在设备上断开。</strong>打开「设置 → Google Drive → 断开 Google Drive」，移除本机保存的连接。断开后，Google 端的授权和本机播放记录仍会保留。多台设备请分别操作。</li>
+        <li><strong>在每台 iPhone 上</strong>打开「设置 → Google Drive」，断开账号。1.0.0 版请点「在此 iPhone 上断开」。这会移除本机保存的连接，Google 端的授权和本机播放记录仍会保留。</li>
         <li><strong>在 Google 撤销。</strong>前往 <a href="https://myaccount.google.com/connections">Google 账号关联管理</a>，选择 Blue Bunny Player 并移除访问权限。撤销权限不会清除本机记录。</li>
         <li><strong>删除本机记录。</strong>封面、收藏、已屏蔽的标题、历史和播放进度可能一直保留到被清除或替换。如需清除剩余应用数据，先断开连接，再在「iPhone 储存空间」选择「删除 App」。「卸载 App」会保留数据。删除会一并移除应用内副本和其他本机设置，请先另存需要保留的内容。云盘原件不受影响。</li>
       </ol>
@@ -101,8 +104,8 @@
       <p>Apple TV 的实验性连接和手机上的电视选片入口另用 <code>drive.file</code> 权限。Google 允许应用管理获准使用的特定文件，播放器只读取这些文件。连接手机媒体库不会自动向电视授权。</p>
     </section>
     <section id="purchases">
-      <h2>购买与支持</h2>
-      <p>购买由 Apple 处理。应用在设备上核验 StoreKit 签名交易、撤销状态和首次试用日期。Wisteria Software 不接收银行卡资料。应用没有广告或分析 SDK。反馈邮件含应用和系统版本，只有你发送时我们才会收到，用于处理问题。外部链接会打开独立服务。</p>
+      <h2>iPhone 反馈</h2>
+      <p>iPhone 1.0.0 无内购或订阅，未集成广告或分析 SDK。点「报告错误」会打开一封发往 apple@wisteriasoftware.uk 的邮件草稿，含应用和 iOS 版本。你可以编辑或取消，确认发送后我们才会收到，用于回复和排查问题。若无法打开邮件，可将报告分享给其他应用，由该应用按自己的隐私政策处理。外部链接会打开相应的第三方服务。</p>
     </section>
 
     <section id="family">
@@ -116,11 +119,13 @@
     <section id="servers">
       <h2>其他来源</h2>
       <h3>SMB 与 Jellyfin</h3>
-      <p>使用 Samba（SMB）或 Jellyfin 时，电视会向你指定的服务器发送连接和认证信息，请求文件夹、媒体和播放数据。服务器的访问记录由其管理者控制。请仅连接可信的服务器。</p>
-      <h3 id="onedrive">家庭测试版中的 Microsoft OneDrive</h3>
+      <p>使用 Samba（SMB）或 Jellyfin 时，iPhone 或 Apple TV 直接连接你指定的服务器，发送认证信息并请求文件夹、媒体和播放数据。在 iPhone 上断开连接会移除本机保存的连接。服务器的访问记录由其管理者控制。请仅连接可信的服务器。</p>
+      <h3 id="onedrive">iPhone 版和家庭测试版的 Microsoft OneDrive</h3>
       <p>连接个人微软账号后，<code>Files.Read</code> 允许播放器读取你在 OneDrive 中的文件。所选文件夹限定影音库的显示范围。播放器会核对账号与网盘，列出文件夹，并在播放时读取文件。</p>
       <p>播放器通过 <code>offline_access</code> 续期连接，授权令牌保存在设备钥匙串中。请在每台设备上断开 OneDrive 以移除本机连接。要撤销授权，请在微软账号的应用权限中移除 Blue Bunny Player。</p>
-      <h3 id="baidu">测试版中的百度网盘</h3>
+      <h3 id="baidu">百度网盘</h3>
+      <p>iPhone 1.0.0 直接连接百度。播放器申请 <code>basic</code> 和 <code>netdisk</code>，用于浏览目录、核对文件和获取临时播放链接。百度授权可覆盖多个文件夹。播放器只读取数据，媒体库限定在你确认的文件夹内。授权令牌和所选目录保存在这台 iPhone 的钥匙串中，Wisteria Software 不会收到这些信息。授权到期后需重新登录。在设置中断开可移除本机连接，撤销授权请前往百度。</p>
+      <h3>使用百度配对服务的家庭测试版</h3>
       <p>如果连接百度网盘，我们的绑定服务会请求目录列表和播放链接，保存设备绑定、加密的授权凭据、所选文件夹的路径和标识。可在百度撤销授权，并联系我们申请删除绑定记录。请勿发送凭据。该服务不处理 Google Drive 数据。</p>
     </section>
     <section id="data">

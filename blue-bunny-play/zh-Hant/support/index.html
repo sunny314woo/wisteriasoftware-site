@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>使用說明 · Blue Bunny Player | Wisteria Software</title>
-  <meta name="description" content="藍兔播放器 iPhone 與 Apple TV 版 · 在 iPhone 上開始使用 / 看影片、聽音樂、翻相簿 / 來源與格式 / 試用與回復購買">
+  <meta name="description" content="藍兔播放器 iPhone 與 Apple TV 版 · 在 iPhone 上開始使用 / 看影片、聽音樂、翻相簿 / 來源與格式 / iPhone 版費用">
   <link rel="canonical" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/">
   <link rel="alternate" hreflang="en" href="https://wisteriasoftware.uk/blue-bunny-play/support/">
   <link rel="alternate" hreflang="zh-Hans" href="https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/support/">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://wisteriasoftware.uk/blue-bunny-play/support/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Blue Bunny Player · 使用說明">
-  <meta property="og:description" content="藍兔播放器 iPhone 與 Apple TV 版 · 在 iPhone 上開始使用 / 看影片、聽音樂、翻相簿 / 來源與格式 / 試用與回復購買">
+  <meta property="og:description" content="藍兔播放器 iPhone 與 Apple TV 版 · 在 iPhone 上開始使用 / 看影片、聽音樂、翻相簿 / 來源與格式 / iPhone 版費用">
   <meta property="og:url" content="https://wisteriasoftware.uk/blue-bunny-play/zh-Hant/support/">
   <meta property="og:image" content="https://wisteriasoftware.uk/blue-bunny-play/media/tv79/zh-Hant/library.jpg">
   <meta name="twitter:card" content="summary">
@@ -62,8 +62,8 @@
       <a href="#playback">看影片、聽音樂、翻相簿</a>
       <a href="#tutorials">iPhone 操作短片</a>
       <a href="#formats">來源與格式</a>
-      <a href="#purchases">試用與回復購買</a>
-      <a href="#cloud-files">雲端檔案</a>
+      <a href="#purchases">iPhone 版費用</a>
+      <a href="#cloud-files">雲端硬碟和家庭伺服器</a>
       <a href="#samples">Apple TV · 無須帳號即可試用</a>
       <a href="#library">Apple TV · 連接媒體庫</a>
       <a href="#music">Apple TV · 聽音樂看相片</a>
@@ -73,11 +73,14 @@
     <article>
     <section id="iphone">
       <h2>在 iPhone 上開始使用</h2>
-      <p>無需登入即可播放內建範例。在 App Store 版中，使用自己的媒體時，到「設定 → 試用與購買」向 Apple 確認免費試用。再到「本機檔案 → 選擇本機資料夾」，在「我的 iPhone」選好目錄。App 會儲存存取書籤，直接讀取。資料夾移動或授權失效時請重新選擇。「匯入到本機」會另外複製影片。</p>
+      <p>無須登入即可播放內建範例。要播放自己的媒體，請開啟「設定 → 本機檔案」，選擇「我的 iPhone」中的資料夾。找不到設定時，請點「更多」。播放器會直接讀取檔案。資料夾移動或授權失效後，請重新選擇。「匯入到本機」會另存影片副本。</p>
     </section>
     <section id="google-drive">
       <h2>iPhone 上的 Google Drive</h2>
-      <p>App Store 版不提供 Google Drive 直接連線。無須 Google 帳戶就能使用本機檔案與內建範例。</p>
+      <p>在 iPhone 1.0.0 中，開啟「設定 → Google Drive → 選擇 Google Drive 檔案」。登入 Google 後可一次選取多個檔案，回到播放器確認。日後要新增檔案，請用同一帳戶再次選取，加入原本的媒體庫。資料夾中的新檔案不會自動加入。</p>
+      <p>要移除本機連線，請到「設定 → Google Drive」在此 iPhone 上中斷連線。也可以在 Google 帳戶中撤銷授權。</p>
+      <h3>按資料夾瀏覽的 iPhone 預覽版</h3>
+      <p>以下步驟僅適用於要求 drive.readonly 權限的預覽版。</p>
       <ol>
         <li>在提供 Google Drive 的 iPhone 預覽版中，開啟「設定 → Google Drive → 登入 Google 帳戶」。請由家長選擇自己的帳戶，並查看允許查看及下載整個雲端硬碟檔案的授權說明。</li>
         <li>如同意，請在 Google 頁面確認。進入雲端硬碟中的一個資料夾，點選「使用此資料夾」。請確認其中的內容適合這部裝置的所有使用者。</li>
@@ -101,20 +104,21 @@
     </section>
     <section id="formats">
       <h2>來源與格式</h2>
-      <p>建議使用 MP4 或 MOV（H.264 影片和 AAC 音訊）、MP3、M4A、JPEG 和 PNG。實際播放取決於編碼。iPhone 17 Pro 也能解碼本次測試的 MOV（HEVC + AAC）、AAC、WAV、FLAC 和 HEIC 樣本。測試中的 MKV、AVI、TS、WebM 和 WMA 未能播放。將同名 LRC 放在歌曲旁，或從字幕選單匯入 LRC、SRT、VTT。iPhone 的 App Store 版透過系統「檔案」取用媒體，不提供雲端硬碟直連、SMB、Jellyfin、線上歌詞或跨裝置同步。</p>
+      <p>建議使用 MP4 或 MOV（H.264 影片和 AAC 音訊）、MP3、M4A、JPEG 和 PNG。實際播放取決於編碼。iPhone 17 Pro 也能解碼本次測試的 MOV（HEVC + AAC）、AAC、WAV、FLAC 和 HEIC 樣本。測試中的 MKV、AVI、TS、WebM 和 WMA 未能播放。將同名 LRC 放在歌曲旁，或從字幕選單匯入 LRC、SRT、VTT。iPhone 商店版使用本機歌詞，媒體庫設定只儲存在這台裝置。</p>
     </section>
     <section id="purchases">
-      <h2>App Store · 試用與回復購買</h2>
-      <p>免費下載，完整功能免費試用 7 天。預計買斷價 US$9.99，永久解鎖，無訂閱，不自動扣款。各地價格以 App Store 顯示為準。</p><p>Apple TV、iPhone、iPad 和 Mac 版計劃在 173 個國家和地區陸續上架。</p>
-      <p>每個 Apple 帳號限領一次。試用結束後仍可播放範例，繼續使用自己的媒體需主動永久解鎖。重新安裝或換機後，用購買時的 Apple 帳號登入，連網開啟「設定 → 試用與購買 → 恢復購買」。回復購買不會找回檔案或資料夾授權。</p>
+      <h2>iPhone 版費用</h2>
+      <p>iPhone 1.0.0 · iOS 18 或以上版本 · 免費使用，無 App 內購買或訂閱。</p><p>Apple TV、iPhone、iPad 和 Mac 版計劃在 173 個國家和地區陸續上架。</p>
+      <p>第三方服務可能需要獨立帳戶或另行付費。可用功能依服務商和地區而異。</p>
     </section>
 
     <section id="cloud-files">
-      <h2>雲端檔案</h2>
-      <p>將 Google Drive、Microsoft OneDrive、百度網盤或 iCloud Drive 的檔案下載到手機或電腦。在手機上選擇本機資料夾，在電視上透過 SMB 開啟電腦共享的資料夾。</p>
-      <p>請先確認檔案已完整下載，可以離線開啟。這樣播放無須授權播放器存取雲端帳戶。</p>
-      <h3>測試版直連</h3>
-      <p>目前商店版尚未開放以下兩項直連。使用測試版時，請先確認「媒體來源」中有對應入口。</p>
+      <h2>雲端硬碟和家庭伺服器</h2>
+      <p>在 iPhone 的「設定」中選擇來源。iCloud Drive 透過系統「檔案」選取資料夾。Microsoft OneDrive 需登入個人 Microsoft 帳戶。百度網盤可在手機上直接登入百度。請核對帳戶並確認資料夾，再開啟檔案試播。授權到期後可重新登入。</p>
+      <p>連上家庭網路後，依提示允許取用區域網路。使用 SMB 時，請填寫伺服器與共享資訊，再選取資料夾。使用 Jellyfin 時，請啟用快速連線，並確認帳戶可以存取音樂影片庫。</p>
+      <p>也可以將檔案下載到 iPhone 離線播放，或先下載到電腦，再透過 SMB 分享給 Apple TV。</p>
+      <h3>Apple TV 家庭測試版</h3>
+      <p>使用以下測試連線前，請先在電視的「媒體來源」中確認對應選項。</p>
       <p><a href="/blue-bunny-play/zh-Hant/privacy/#baidu">百度網盤</a>　掃碼後，在百度確認帳號並選擇資料夾，開啟一個檔案試播。</p>
       <p><a href="/blue-bunny-play/zh-Hant/privacy/#onedrive">Microsoft OneDrive</a>　家庭測試版僅支援個人 Microsoft 帳戶。完成 Microsoft 要求的身分驗證後，先核對電視顯示的帳戶，再選資料夾。帳戶不符時請取消。</p>
     </section>
@@ -140,7 +144,8 @@
     </section>
     <section id="contact">
       <h2>聯絡我們</h2>
-      <p>請將應用程式版本、iOS 或 tvOS 版本、來源類型和重現步驟寄至 <a href="mailto:apple@wisteriasoftware.uk">apple@wisteriasoftware.uk</a>。請勿提供密碼、配對碼或私人媒體。</p>
+      <p>在 iPhone 的「設定」中點「回報錯誤」，會開啟一封收件人為 <a href="mailto:apple@wisteriasoftware.uk">apple@wisteriasoftware.uk</a> 的郵件草稿，自動填入 App 和 iOS 版本。你可以編輯或取消，確認寄出後我們才會收到。若無法開啟郵件，可分享報告並改用其他 App。</p>
+      <p>請補充媒體來源和重現步驟。回報 Apple TV 問題時，請註明 App 和 tvOS 版本。請勿傳送密碼、配對碼、授權權杖或私人媒體。</p>
     </section>
     </article>
   </div>

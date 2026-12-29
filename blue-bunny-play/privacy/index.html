@@ -59,7 +59,7 @@
     <nav aria-label="On this page">
       <a href="#iphone">Your iPhone library</a>
       <a href="#google-drive">Google Drive on iPhone</a>
-      <a href="#purchases">Purchases and support</a>
+      <a href="#purchases">iPhone support</a>
       <a href="#family">Shared TVs</a>
       <a href="#device">On your TV</a>
       <a href="#servers">Other sources</a>
@@ -73,25 +73,28 @@
     <section id="iphone">
       <h2>Your iPhone library</h2>
       <p>Your selected folder bookmark, imported copies, artwork, subtitles, favorites, history and settings are stored locally. When you play local files, the app does not send us your media, paths or listening history. If you choose files from a provider in Files, that provider may download them under its own privacy policy. The App Store build does not look up lyrics online or sync your library to our servers.</p>
+      <p>For iCloud Drive, choose a folder in Files. The player keeps an access bookmark on this iPhone and reads files inside the folder you select. iOS may download files as you open them. To replace the saved bookmark, open Settings → iCloud Drive → Change folder.</p>
     </section>
     <section id="google-drive">
       <h2>Google Drive on iPhone</h2>
-      <p>These details apply to the iPhone preview with direct Drive access. The App Store edition can play downloaded files without connecting your Google account.</p>
-      <h3>What the permission covers</h3>
+      <p>In iPhone 1.0.0, you can select multiple files with Google Picker. Google’s <code>drive.file</code> permission allows edits to files authorized for the app. The player only reads the files you choose. It does not scan folders or automatically add new files.</p>
+      <p>Your iPhone connects directly to Google over HTTPS. The player requests your display name, email and account identifier to show which account is connected and keep different accounts separate. It reads file names, types, sizes, modification dates and download permissions to list and play supported media. Wisteria Software does not receive these files, metadata or tokens on its servers.</p>
+      <p>Google sign-in opens in a system window. The player keeps the access token in memory and saves the refresh token, account label, account identifier and selected file IDs in this iPhone’s Keychain until you replace or disconnect the account. Artwork, cached file details and playback history may remain on the device. iOS can show titles, artwork and progress on the Lock Screen.</p>
+      <h3>Separate iPhone preview with read-only access</h3>
       <p>The iPhone preview lets an adult connect a Google account. Google’s <code>drive.readonly</code> permission allows the app to view and download <strong>all files in that Drive</strong>. The folder you select limits the library shown in the app. It does not narrow the Google permission. The app cannot use this permission to change, share or delete your files.</p>
-      <h3>What we read and why</h3>
+      <h3>What the preview reads and why</h3>
       <p>The app requests your display name and email address from Google Drive and uses an available value to identify the account. As you browse, it lists folders so you can choose one below the top level. When you open or refresh the library, the app reads the directory entries in the selected folder and its subfolders. This includes metadata for files that the app then filters out on your phone. Names, file and folder IDs, file types, sizes, modification dates and download permissions help build your video list, playlists and photo albums.</p>
       <p>For previews and playback, the app loads images and reads audio and video in segments directly from Google. It creates thumbnails and remembers playback progress on your device. The app does not back up your Drive or sync it in the background.</p>
       <h3>Where the data goes</h3>
       <p>In this preview, your phone connects to Google over HTTPS. Wisteria Software does not receive your Drive files, metadata or tokens on its servers. The preview does not send raw, derived or aggregated Drive data to external cloud storage, analytics, advertising, lyrics or AI services. Online lyrics lookup is disabled. The app provides iOS with the title, playlist name, artwork and playback progress for Now Playing. They may appear on the Lock Screen or a playback device you select.</p>
-      <h3>Storage and protection</h3>
+      <h3>How the preview stores data</h3>
       <p>Sign-in opens a Google page in the system authentication window. The app never receives your password. It protects sign-in with PKCE and holds short-lived access tokens in memory. The refresh token, account label and folder details stay in the encrypted Keychain on this device until you disconnect or replace the connection. App data is kept in storage protected by the operating system.</p>
       <h3 id="limited-use">Limited Use</h3>
-      <p>In this iPhone preview, Blue Bunny Player’s use and transfer of Google user data, including raw data and any derived or aggregated data, comply with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API policy</a>.</p>
+      <p>For iPhone 1.0.0 and the separate preview, Blue Bunny Player’s use and transfer of Google user data, including raw data and any derived or aggregated data, comply with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API policy</a>.</p>
       <p>We use Drive data only to provide the library and playback features you choose. We do not sell it or use it for advertising, credit decisions or general AI model training. Our staff cannot view your Drive files through our servers. If you request support, we review only the details you choose to send.</p>
       <h3 id="remove-drive">Disconnect, revoke access and delete data</h3>
       <ol>
-        <li><strong>On the device</strong> open Settings → Google Drive → Disconnect Google Drive. This removes the saved connection on that device. It does not revoke the grant at Google or clear playback records. Repeat on each connected device.</li>
+        <li><strong>On each iPhone</strong>, open Settings → Google Drive and disconnect the account. In 1.0.0, choose Disconnect on this iPhone. This removes the saved connection on that device. Google’s authorization and local playback history are separate.</li>
         <li><strong>At Google</strong> open <a href="https://myaccount.google.com/connections">Google Account connections</a>, choose Blue Bunny Player and remove its access. Revoking permission does not erase local records.</li>
         <li><strong>On your phone</strong> artwork, favorites, blocked titles, playback history and progress may remain until cleared or replaced. To remove remaining app data, disconnect first, then use Delete App in iPhone Storage. Offloading keeps data. Deleting the app also removes other local settings and in-app copies. Save anything you need first. Your originals in Drive are untouched.</li>
       </ol>
@@ -101,8 +104,8 @@
       <p>The experimental Apple TV connection and its iPhone file selector use a separate Google permission, <code>drive.file</code>. Google allows the app to manage specific files authorized for it. The player only reads those files. Connecting the iPhone library does not grant the TV access.</p>
     </section>
     <section id="purchases">
-      <h2>Purchases and support</h2>
-      <p>Apple processes purchases. The app checks signed StoreKit transactions on the device for entitlement, revocation and the original trial date. Wisteria Software does not receive your card details. There is no advertising or analytics SDK. A support email includes app and system versions only if you send it. We use your message to respond. External links open separate services.</p>
+      <h2>iPhone support</h2>
+      <p>iPhone 1.0.0 has no in-app purchases, subscriptions, advertising or analytics SDKs. Report a Problem opens a draft addressed to apple@wisteriasoftware.uk with the app and iOS versions. You can edit or cancel the draft. We receive your message only if you send it and use it to respond to your request. If email cannot open, you can share the report with another app. The app you choose handles the report under its own privacy policy. External links open separate services.</p>
     </section>
 
     <section id="family">
@@ -116,11 +119,13 @@
     <section id="servers">
       <h2>Other sources</h2>
       <h3>SMB and Jellyfin</h3>
-      <p>When you use SMB or Jellyfin, your TV connects to the server you specify. It sends authentication information and requests folders, media and playback data. The server operator controls its own logs. Connect only to servers you trust.</p>
-      <h3 id="onedrive">Microsoft OneDrive in family test builds</h3>
+      <p>When you use SMB or Jellyfin, your iPhone or Apple TV connects directly to the server you specify. It sends authentication information and requests folders, media and playback data. On iPhone, disconnecting removes the saved connection from that device. The server operator controls its own logs. Connect only to servers you trust.</p>
+      <h3 id="onedrive">Microsoft OneDrive on iPhone and in family test builds</h3>
       <p>If you connect a personal Microsoft account, <code>Files.Read</code> lets the player read your OneDrive files. The folder you choose limits the library view. The player checks the account and drive, lists folders and reads files for playback.</p>
       <p>The player requests <code>offline_access</code> to renew the connection. It stores authorization tokens in the device Keychain. Disconnect OneDrive on each device to remove its saved connection. To revoke access, remove Blue Bunny Player from the apps with access to your Microsoft account.</p>
-      <h3 id="baidu">Baidu Netdisk in test builds</h3>
+      <h3 id="baidu">Baidu Netdisk</h3>
+      <p>iPhone 1.0.0 connects directly to Baidu. The player requests <code>basic</code> and <code>netdisk</code> to browse folders, check files and obtain temporary playback links. Baidu’s permission can cover more than one folder. The player only reads data and limits the library to the folder you confirm. The access token and folder selection are stored in this iPhone’s Keychain. Wisteria Software does not receive them. Sign in again when access expires. Disconnect in Settings to remove the local connection and revoke permission at Baidu to end the grant.</p>
+      <h3>Family test builds with Baidu pairing</h3>
       <p>If you connect Baidu Netdisk, our pairing service requests folder listings and playback links. It stores the device binding, encrypted authorization credentials and the selected folder’s path and ID. To end access, revoke permission at Baidu. Contact us to request deletion of the binding. Do not send any credentials. This service does not handle Google Drive data.</p>
     </section>
     <section id="data">
