@@ -115,16 +115,20 @@
     <section id="device">
       <h2>電視上的資料</h2>
       <p>應用程式在本機儲存播放與顯示偏好、進度、評分和部分媒體快取。連線設定和授權憑證可讓電視再次連接你選擇的來源。</p>
+      <p>Apple TV 1.0.0 · 免費使用，無 App 內購買或訂閱。Apple TV 商店版不提供 Google Drive 連線。</p>
     </section>
     <section id="servers">
       <h2>其他來源</h2>
       <h3>SMB 與 Jellyfin</h3>
       <p>使用 Samba（SMB）或 Jellyfin 時，iPhone 或 Apple TV 直接連接你指定的伺服器，傳送驗證資訊並要求取得資料夾、媒體和播放資料。在 iPhone 上中斷連線會移除本機儲存的連線。伺服器管理者負責其存取紀錄。請只連接可信任的伺服器。</p>
-      <h3 id="onedrive">iPhone 版和家庭測試版的 Microsoft OneDrive</h3>
-      <p>連接個人 Microsoft 帳戶後，<code>Files.Read</code> 允許播放器讀取你在 OneDrive 中的檔案。所選資料夾限定影音庫的顯示範圍。播放器會核對帳戶與雲端硬碟，列出資料夾，並在播放時讀取檔案。</p>
+      <h3 id="onedrive">iPhone 版、Apple TV 版和家庭測試版的 Microsoft OneDrive</h3>
+      <p>連接 Apple TV 時，請在手機上的 Microsoft 登入頁面輸入電視顯示的裝置代碼。連接個人 Microsoft 帳戶後，<code>Files.Read</code> 允許播放器讀取你在 OneDrive 中的檔案。所選資料夾限定影音庫的顯示範圍。播放器會核對帳戶與雲端硬碟，列出資料夾，並在播放時讀取檔案。</p>
       <p>播放器透過 <code>offline_access</code> 更新連線，授權權杖儲存在裝置鑰匙圈中。請在每台裝置上中斷 OneDrive 以移除本機連線。若要撤銷授權，請在 Microsoft 帳戶的應用程式權限中移除 Blue Bunny Player。</p>
       <h3 id="baidu">百度網盤</h3>
       <p>iPhone 1.0.0 直接連接百度。播放器要求 <code>basic</code> 和 <code>netdisk</code> 權限，以瀏覽資料夾、核對檔案和取得暫時播放連結。百度授權可涵蓋多個資料夾。播放器只讀取資料，媒體庫限定於你確認的資料夾。授權權杖和所選資料夾儲存在這台 iPhone 的鑰匙圈中，Wisteria Software 不會收到這些資料。授權到期後需重新登入。在設定中中斷連線可移除本機連線，撤銷授權請前往百度。</p>
+      <h3>Apple TV 商店版的百度網盤</h3>
+      <p>用手機掃描百度官方 QR Code並授權後，Wisteria Software 的登入服務僅在記憶體中短暫處理授權，向百度換取權杖。服務不留存授權憑證或雲端硬碟內容。播放器只將存取權杖儲存在這台 Apple TV 的鑰匙圈中，不儲存重新整理權杖。授權到期後需重新掃碼。</p>
+      <p>Apple TV 直接向百度請求資料夾清單和播放內容。播放器只讀取所選資料夾中的檔案，部分資料會快取在本機。你可以在百度帳號中撤銷授權。</p>
       <h3>使用百度配對服務的家庭測試版</h3>
       <p>如果連接百度網盤，我們的綁定服務會要求取得目錄清單與播放連結，並儲存裝置綁定、加密的授權憑證、所選資料夾的路徑與識別碼。可在百度撤銷授權，並聯絡我們申請刪除綁定紀錄。請勿傳送憑證。此服務不處理 Google Drive 資料。</p>
     </section>

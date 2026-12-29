@@ -115,16 +115,20 @@
     <section id="device">
       <h2>On your TV</h2>
       <p>The app stores playback and display preferences, progress, ratings and some media cache data locally. Connection settings and authorization credentials let the app reconnect to sources you choose.</p>
+      <p>Apple TV 1.0.0 · Free to use, with no in-app purchases or subscriptions. The Apple TV App Store edition does not connect to Google Drive.</p>
     </section>
     <section id="servers">
       <h2>Other sources</h2>
       <h3>SMB and Jellyfin</h3>
       <p>When you use SMB or Jellyfin, your iPhone or Apple TV connects directly to the server you specify. It sends authentication information and requests folders, media and playback data. On iPhone, disconnecting removes the saved connection from that device. The server operator controls its own logs. Connect only to servers you trust.</p>
-      <h3 id="onedrive">Microsoft OneDrive on iPhone and in family test builds</h3>
-      <p>If you connect a personal Microsoft account, <code>Files.Read</code> lets the player read your OneDrive files. The folder you choose limits the library view. The player checks the account and drive, lists folders and reads files for playback.</p>
+      <h3 id="onedrive">Microsoft OneDrive on iPhone, Apple TV and in family test builds</h3>
+      <p>On Apple TV, use your phone to enter the TV’s device code on Microsoft’s sign-in page. If you connect a personal Microsoft account, <code>Files.Read</code> lets the player read your OneDrive files. The folder you choose limits the library view. The player checks the account and drive, lists folders and reads files for playback.</p>
       <p>The player requests <code>offline_access</code> to renew the connection. It stores authorization tokens in the device Keychain. Disconnect OneDrive on each device to remove its saved connection. To revoke access, remove Blue Bunny Player from the apps with access to your Microsoft account.</p>
       <h3 id="baidu">Baidu Netdisk</h3>
       <p>iPhone 1.0.0 connects directly to Baidu. The player requests <code>basic</code> and <code>netdisk</code> to browse folders, check files and obtain temporary playback links. Baidu’s permission can cover more than one folder. The player only reads data and limits the library to the folder you confirm. The access token and folder selection are stored in this iPhone’s Keychain. Wisteria Software does not receive them. Sign in again when access expires. Disconnect in Settings to remove the local connection and revoke permission at Baidu to end the grant.</p>
+      <h3>Baidu Netdisk in the Apple TV App Store edition</h3>
+      <p>After you scan Baidu’s QR code and approve access, the Wisteria Software sign-in service exchanges the authorization for a token in memory. It does not retain authorization credentials or store your cloud files. The player saves the access token only in your Apple TV Keychain. It does not save a refresh token. When access expires, scan a new code.</p>
+      <p>Your Apple TV connects directly to Baidu to list folders and play media. The player reads files in the folder you choose and may cache data locally. To revoke access, remove the authorization at Baidu.</p>
       <h3>Family test builds with Baidu pairing</h3>
       <p>If you connect Baidu Netdisk, our pairing service requests folder listings and playback links. It stores the device binding, encrypted authorization credentials and the selected folder’s path and ID. To end access, revoke permission at Baidu. Contact us to request deletion of the binding. Do not send any credentials. This service does not handle Google Drive data.</p>
     </section>
